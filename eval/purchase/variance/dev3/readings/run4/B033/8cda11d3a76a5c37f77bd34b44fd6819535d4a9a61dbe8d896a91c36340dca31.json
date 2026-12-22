@@ -1,0 +1,36 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "fridge clean",
+    "part": 2,
+    "quantity": 1,
+    "quote": "1 refrigerator cleaned out inside"
+   },
+   {
+    "item": "carpet shampoo",
+    "part": 3,
+    "quantity": 4,
+    "quote": "4 rooms to have their carpets shampooed"
+   },
+   {
+    "item": "room clean",
+    "part": 4,
+    "quantity": 4,
+    "quote": "general cleaning done for 4 rooms"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   5
+  ]
+ },
+ "task": "quotedesk_request_lines",
+ "usage": {
+  "cached_input_tokens": 0,
+  "input_tokens": 562,
+  "output_tokens": 554
+ }
+}

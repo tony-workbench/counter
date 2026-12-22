@@ -1,0 +1,16 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "answers": [
+   {
+    "item": "fruit tray",
+    "n": 1
+   },
+   {
+    "item": "juice jug",
+    "n": 2
+   }
+  ]
+ },
+ "task": "quotedesk_confirm_items"
+}

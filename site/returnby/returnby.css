@@ -1,0 +1,19 @@
+/* What only Return By's page draws. Everything else is /assets/app.css. */
+.items { width: 100%; }
+.items td .quote { margin: var(--s-1) 0 0; font-size: var(--t1); }
+.items .date { font-weight: 700; font-variant-numeric: tabular-nums; }
+.readings li, .changes li { margin: var(--s-1) 0; font-size: var(--t2); }
+.side { display: grid; gap: var(--s-2); grid-template-columns: 1fr; }
+@media (min-width: 760px) { .side { grid-template-columns: 1fr 1fr; } }
+.pre { white-space: pre-wrap; font: var(--t1) ui-monospace, Menlo, Consolas, monospace; background: var(--panel); border: 1px solid var(--line); padding: var(--s-2); border-radius: var(--r-md); }
+.scroll-x { overflow-x: auto; }
+input.days { width: 5em; }
+label.inline { display: inline; }
+textarea.short { min-height: 80px; }
+/* small screens: the item table becomes one card per item */
+@media (max-width: 640px) {
+  .items thead { display: none; }
+  .items tr { display: block; border: 1px solid var(--line); border-radius: var(--r-md); margin-bottom: var(--s-2); padding: var(--s-2); background: var(--panel); }
+  .items td { display: block; border: 0; padding: var(--s-1) var(--s-1); }
+  .items td[data-label]::before { content: attr(data-label) ": "; color: var(--muted); font-weight: 600; }
+}

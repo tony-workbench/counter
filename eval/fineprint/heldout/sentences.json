@@ -1,0 +1,542 @@
+{
+ "name": "fineprint held-out synthetic set v1",
+ "written": "Written by hand on 2026-12-13, separately from the development set in eval/fineprint/spec.py: new sentence variants for every clause type, new hard negatives and new filler, written after the clause rules were frozen and before the set was ever run. Never used to tune rules. Truth (type, key fragment, amounts in minor units, periods) is written from each sentence, not from the engine.",
+ "placeholders": "{P} provider short name, {S} support address",
+ "planted": [
+  {
+   "type": "auto_renewal",
+   "sentence": "Your membership rolls over into a new 12-month term on each anniversary unless you tell us otherwise.",
+   "key": "rolls over into a new",
+   "amounts": [],
+   "periods": [
+    [
+     12,
+     "month"
+    ]
+   ],
+   "variant": "plain"
+  },
+  {
+   "type": "auto_renewal",
+   "sentence": "When the trial ends, we will start charging you the regular monthly price and keep billing you every month.",
+   "key": "keep billing you every month",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "auto_renewal",
+   "sentence": "The agreement will be extended automatically by one year at a time.",
+   "key": "extended automatically",
+   "amounts": [],
+   "periods": [
+    [
+     1,
+     "year"
+    ]
+   ],
+   "variant": "plain"
+  },
+  {
+   "type": "auto_renewal",
+   "sentence": "Coverage continues on a month-to-month basis after the first term ends, with no action needed from you.",
+   "key": "month-to-month basis",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "auto_renewal",
+   "sentence": "Each billing cycle renews on its own, and your card on file will be charged at the start of every cycle.",
+   "key": "renews on its own",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "auto_renewal",
+   "sentence": "If neither of us ends it, this plan is renewed for a further six-month period.",
+   "key": "is renewed for a further",
+   "amounts": [],
+   "periods": [
+    [
+     6,
+     "month"
+    ]
+   ],
+   "variant": "plain"
+  },
+  {
+   "type": "cancellation",
+   "sentence": "You can stop the service by emailing {S} no fewer than 30 days before your next payment date.",
+   "key": "You can stop the service",
+   "amounts": [],
+   "periods": [
+    [
+     30,
+     "day"
+    ]
+   ],
+   "variant": "plain"
+  },
+  {
+   "type": "cancellation",
+   "sentence": "Notice of cancellation must be received in writing at our office at least two weeks before the renewal.",
+   "key": "Notice of cancellation must be received",
+   "amounts": [],
+   "periods": [
+    [
+     2,
+     "week"
+    ]
+   ],
+   "variant": "plain"
+  },
+  {
+   "type": "cancellation",
+   "sentence": "To close your account, call customer care; online cancellation is not available.",
+   "key": "To close your account",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "cancellation",
+   "sentence": "Members who wish to quit must hand in a signed form at the front desk 21 days in advance.",
+   "key": "wish to quit must hand in",
+   "amounts": [],
+   "periods": [
+    [
+     21,
+     "day"
+    ]
+   ],
+   "variant": "plain"
+  },
+  {
+   "type": "cancellation",
+   "sentence": "This agreement may be ended by you at any time by giving us one month's notice.",
+   "key": "may be ended by you",
+   "amounts": [],
+   "periods": [
+    [
+     1,
+     "month"
+    ]
+   ],
+   "variant": "plain"
+  },
+  {
+   "type": "cancellation",
+   "sentence": "If you want to opt out of the renewal, let us know by registered letter at least 60 days before the term ends.",
+   "key": "opt out of the renewal",
+   "amounts": [],
+   "periods": [
+    [
+     60,
+     "day"
+    ]
+   ],
+   "variant": "plain"
+  },
+  {
+   "type": "early_termination_fee",
+   "sentence": "Leaving before month 12 triggers a termination charge of $180.",
+   "key": "termination charge of $180",
+   "amounts": [
+    18000
+   ],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "early_termination_fee",
+   "sentence": "If you end the agreement during the commitment period, a fee equal to two months of service applies.",
+   "key": "a fee equal to two months of service",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "early_termination_fee",
+   "sentence": "Customers who cancel within the first year pay a $49.99 early cancellation fee.",
+   "key": "$49.99 early cancellation fee",
+   "amounts": [
+    4999
+   ],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "early_termination_fee",
+   "sentence": "Breaking the lease early costs one full month's rent plus a $300 re-letting fee.",
+   "key": "$300 re-letting fee",
+   "amounts": [
+    30000
+   ],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "early_termination_fee",
+   "sentence": "Should you terminate before the term ends, you agree to pay a cancellation penalty of USD 400.",
+   "key": "cancellation penalty of USD 400",
+   "amounts": [
+    40000
+   ],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "early_termination_fee",
+   "sentence": "An exit charge of 150 dollars is payable when the contract ends before its minimum period.",
+   "key": "exit charge of 150 dollars",
+   "amounts": [
+    15000
+   ],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "deposit_deduction",
+   "sentence": "Any unpaid balance will be taken out of your $1,000 security deposit.",
+   "key": "taken out of your $1,000 security deposit",
+   "amounts": [
+    100000
+   ],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "deposit_deduction",
+   "sentence": "We will hold back from the deposit whatever it costs to replace lost keys.",
+   "key": "hold back from the deposit",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "deposit_deduction",
+   "sentence": "The rental company may apply your deposit toward damage found after you return the vehicle.",
+   "key": "apply your deposit toward damage",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "deposit_deduction",
+   "sentence": "Your $200 equipment deposit will not be refunded if the router is returned broken.",
+   "key": "will not be refunded",
+   "amounts": [
+    20000
+   ],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "deposit_deduction",
+   "sentence": "Deductions for carpet cleaning may be made from the bond before it is paid back.",
+   "key": "Deductions for carpet cleaning",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "deposit_deduction",
+   "sentence": "We may retain up to $350 of the deposit to cover any outstanding charges.",
+   "key": "retain up to $350 of the deposit",
+   "amounts": [
+    35000
+   ],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "price_increase",
+   "sentence": "Your monthly rate may rise after the promotional period ends.",
+   "key": "monthly rate may rise",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "price_increase",
+   "sentence": "We can raise the subscription price with 45 days' notice.",
+   "key": "raise the subscription price",
+   "amounts": [],
+   "periods": [
+    [
+     45,
+     "day"
+    ]
+   ],
+   "variant": "plain"
+  },
+  {
+   "type": "price_increase",
+   "sentence": "Fees will be reviewed every January and may be increased in line with inflation.",
+   "key": "may be increased in line with inflation",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "price_increase",
+   "sentence": "The price you pay is not fixed and may change at renewal.",
+   "key": "may change at renewal",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "price_increase",
+   "sentence": "{P} reserves the right to modify its pricing by posting new prices on its website.",
+   "key": "modify its pricing",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "price_increase",
+   "sentence": "Rent will go up by 5% each year on the lease anniversary.",
+   "key": "Rent will go up",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "data_sharing",
+   "sentence": "We may share information about you with our business partners so they can send you offers.",
+   "key": "share information about you",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "data_sharing",
+   "sentence": "Your browsing history may be passed to advertising networks.",
+   "key": "may be passed to advertising networks",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "data_sharing",
+   "sentence": "{P} may license de-identified customer data to research companies.",
+   "key": "license de-identified customer data",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "data_sharing",
+   "sentence": "We disclose account details to debt collection agencies if a payment is missed.",
+   "key": "disclose account details",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "data_sharing",
+   "sentence": "Location data collected by the app is sold to third-party data brokers.",
+   "key": "sold to third-party data brokers",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "data_sharing",
+   "sentence": "We may give your email address and phone number to companies in our group for their marketing.",
+   "key": "give your email address",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "arbitration_waiver",
+   "sentence": "Disputes will be decided by a neutral arbitrator instead of a judge or jury.",
+   "key": "decided by a neutral arbitrator",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "arbitration_waiver",
+   "sentence": "You give up the right to sue us in court, except in small claims court.",
+   "key": "give up the right to sue us in court",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "arbitration_waiver",
+   "sentence": "Claims may only be brought on an individual basis, not as part of any class or representative proceeding.",
+   "key": "individual basis",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "arbitration_waiver",
+   "sentence": "Both parties agree to submit any controversy to final and binding arbitration administered under the rules of the arbitration provider.",
+   "key": "final and binding arbitration",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "arbitration_waiver",
+   "sentence": "By accepting these terms you waive any right to participate in a class-wide lawsuit.",
+   "key": "waive any right to participate in a class-wide lawsuit",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "arbitration_waiver",
+   "sentence": "Any dispute shall be referred to and finally resolved by arbitration.",
+   "key": "finally resolved by arbitration",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "liability_waiver",
+   "sentence": "{P} accepts no responsibility for items left in lockers.",
+   "key": "accepts no responsibility",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "liability_waiver",
+   "sentence": "Our total liability to you will never exceed the fees you paid in the last three months.",
+   "key": "total liability to you will never exceed",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "liability_waiver",
+   "sentence": "You participate at your own risk and waive any claim against the organizers for personal injury.",
+   "key": "waive any claim against the organizers",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "liability_waiver",
+   "sentence": "We shall not be responsible for delays caused by weather or other events outside our control.",
+   "key": "shall not be responsible for delays",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "liability_waiver",
+   "sentence": "You agree to indemnify {P} against any costs arising from your misuse of the service.",
+   "key": "indemnify",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "liability_waiver",
+   "sentence": "To the fullest extent allowed by law, {P} disclaims liability for damage to your vehicle while it is on the premises.",
+   "key": "disclaims liability",
+   "amounts": [],
+   "periods": [],
+   "variant": "plain"
+  },
+  {
+   "type": "data_sharing",
+   "sentence": "We never pass your details to other companies, other than to the debt collectors we use when an account is overdue.",
+   "key": "other than to the debt collectors",
+   "amounts": [],
+   "periods": [],
+   "variant": "negation_exception"
+  },
+  {
+   "type": "early_termination_fee",
+   "sentence": "There is no fee for leaving early unless you leave within the first 90 days, when a $60 fee is charged.",
+   "key": "unless you leave within the first 90 days",
+   "amounts": [
+    6000
+   ],
+   "periods": [],
+   "variant": "negation_exception"
+  },
+  {
+   "type": "price_increase",
+   "sentence": "Your price will not change during the term, except for increases in government taxes.",
+   "key": "except for increases in government taxes",
+   "amounts": [],
+   "periods": [],
+   "variant": "negation_exception"
+  }
+ ],
+ "hard_negatives": [
+  "This plan ends on the date shown and is not renewed unless you sign a new agreement.",
+  "There is no charge for ending this plan early.",
+  "We never share your personal data with advertisers.",
+  "Your deposit will be returned in full within 14 days after the lease ends.",
+  "Your monthly price is locked for the entire contract and cannot go up.",
+  "Any dispute may be taken to the local courts; there is no arbitration requirement.",
+  "The setup fee of $25 is charged once, on the first invoice.",
+  "Late payments are charged interest at the rate shown on your invoice.",
+  "Parking passes are issued by the building manager.",
+  "Refunds for overpayments are issued to the original payment method.",
+  "We are liable for losses caused by our own negligence.",
+  "Your plan includes two free guest passes each month."
+ ],
+ "filler": [
+  "Our staff will greet you at the front desk during opening hours.",
+  "Equipment is cleaned every evening after closing.",
+  "Your account page shows each payment you have made.",
+  "We will send a receipt by email for every payment.",
+  "Opening hours are posted at the entrance and on our website.",
+  "You can update your contact details from your account page.",
+  "We aim to answer support messages within one business day.",
+  "Service visits are booked in two-hour windows.",
+  "This document is written in plain language so that it is easy to read.",
+  "Please keep a copy of this agreement for your records."
+ ],
+ "section_titles": [
+  "Welcome",
+  "Your Account",
+  "Visits",
+  "Support",
+  "Payments",
+  "Using the Service",
+  "Contact",
+  "Opening Hours"
+ ],
+ "providers": [
+  [
+   "Ashgrove Pool Club",
+   "desk@ashgrove.example"
+  ],
+  [
+   "Bluefinch Internet",
+   "help@bluefinch.example"
+  ],
+  [
+   "Cedar Hollow Rentals",
+   "office@cedarhollow.example"
+  ],
+  [
+   "Dovetail Home Security",
+   "support@dovetail.example"
+  ],
+  [
+   "Elmwood Car Share",
+   "care@elmwood.example"
+  ],
+  [
+   "Foxglove Tutoring",
+   "accounts@foxglove.example"
+  ]
+ ],
+ "clean_documents": 24,
+ "seed": 20261214
+}

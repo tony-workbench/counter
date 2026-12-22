@@ -1,0 +1,28 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "wheel truing",
+    "part": 4,
+    "quantity": 4,
+    "quote": "4 wheels straightened out"
+   },
+   {
+    "item": "full safety check",
+    "part": 5,
+    "quantity": 6,
+    "quote": "6 bikes checked over from top to bottom to make sure they are completely safe to ride"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   2,
+   3,
+   6,
+   7
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

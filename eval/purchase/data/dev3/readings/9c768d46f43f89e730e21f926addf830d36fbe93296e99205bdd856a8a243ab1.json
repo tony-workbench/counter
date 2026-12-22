@@ -1,0 +1,31 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "hedge trimming",
+    "part": 2,
+    "quantity": 1,
+    "quote": "1 overgrown hedge cut back"
+   },
+   {
+    "item": "gutter clearing",
+    "part": 3,
+    "quantity": 2,
+    "quote": "2 clogged gutters cleaned out"
+   },
+   {
+    "item": "leaf collection",
+    "part": 4,
+    "quantity": 5,
+    "quote": "5 bags of fallen leaves to be hauled away"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   5
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

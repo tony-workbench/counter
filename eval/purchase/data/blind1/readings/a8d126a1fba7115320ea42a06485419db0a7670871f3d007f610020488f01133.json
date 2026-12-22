@@ -1,0 +1,37 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "weed clearing",
+    "part": 5,
+    "quantity": 6,
+    "quote": "weed clearing for 6 beds"
+   },
+   {
+    "item": "lawn mowing",
+    "part": 6,
+    "quantity": 4,
+    "quote": "lawn mowing for 4 lawns"
+   },
+   {
+    "item": "hedge trimming",
+    "part": 7,
+    "quantity": 3,
+    "quote": "hedge trimming for 3 hedges"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   2,
+   3,
+   4,
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

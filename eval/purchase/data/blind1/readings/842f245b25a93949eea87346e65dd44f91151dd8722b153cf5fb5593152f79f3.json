@@ -1,0 +1,31 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "chain replacement",
+    "part": 2,
+    "quantity": 4,
+    "quote": "4 worn chains swapped out"
+   },
+   {
+    "item": "tyre fitting",
+    "part": 3,
+    "quantity": 2,
+    "quote": "2 new tyres mounted onto the rims"
+   },
+   {
+    "item": "gear tune",
+    "part": 4,
+    "quantity": 1,
+    "quote": "the gears adjusted on 1 bike"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   5
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

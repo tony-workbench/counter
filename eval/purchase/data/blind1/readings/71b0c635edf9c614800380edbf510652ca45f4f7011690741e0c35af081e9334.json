@@ -1,0 +1,18 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "leaf collection",
+    "part": 2,
+    "quantity": 2,
+    "quote": "2 bags of leaves picked up"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

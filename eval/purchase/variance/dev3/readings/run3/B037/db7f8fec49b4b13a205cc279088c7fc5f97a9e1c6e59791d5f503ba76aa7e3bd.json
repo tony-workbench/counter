@@ -1,0 +1,31 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "cheese board",
+    "part": 3,
+    "quantity": 3,
+    "quote": "3 boards of assorted cheeses"
+   },
+   {
+    "item": "fruit tray",
+    "part": 3,
+    "quantity": 4,
+    "quote": "4 trays of fresh fruit"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   2,
+   4
+  ]
+ },
+ "task": "quotedesk_request_lines",
+ "usage": {
+  "cached_input_tokens": 0,
+  "input_tokens": 533,
+  "output_tokens": 491
+ }
+}

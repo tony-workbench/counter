@@ -1,0 +1,36 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "tree pruning",
+    "part": 4,
+    "quantity": 1,
+    "quote": "one tree cut back"
+   },
+   {
+    "item": "hedge trimming",
+    "part": 4,
+    "quantity": 1,
+    "quote": "one hedge along the driveway that needs neatening up"
+   },
+   {
+    "item": "lawn mowing",
+    "part": 5,
+    "quantity": 6,
+    "quote": "6 lawns cut"
+   }
+  ],
+  "not_on_list": [
+   6
+  ],
+  "not_requests": [
+   1,
+   2,
+   3,
+   7,
+   8
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

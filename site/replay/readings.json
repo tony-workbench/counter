@@ -1,0 +1,52 @@
+{
+ "186b17a192b9a61f9fc25e1c8265832df06e0e663b87fcc49bd58f53cbcd39ab": {
+  "model": "google/gemini-4-hydrogen",
+  "reply": {
+   "rule_id": null
+  },
+  "task": "shopdesk_pick_sentence"
+ },
+ "61ca220fe668a4479731038f91cd6f3c5c5e364dfcad5feae203f7982db46012": {
+  "model": "google/gemini-4-hydrogen",
+  "reply": {
+   "lines": [
+    {
+     "item": "room clean",
+     "part": 1,
+     "quantity": 2,
+     "quote": "tidy two bedrooms"
+    },
+    {
+     "item": "oven clean",
+     "part": 1,
+     "quantity": 1,
+     "quote": "scrub the oven"
+    }
+   ],
+   "not_on_list": [],
+   "not_requests": []
+  },
+  "task": "quotedesk_request_lines"
+ },
+ "bb4eead519bd476126725ed4a5333ea088bc4fb54f09c754b6b9195ae3b6f8c3": {
+  "model": "google/gemini-4-hydrogen",
+  "reply": {
+   "rule_id": null
+  },
+  "task": "shopdesk_pick_sentence"
+ },
+ "cf083f66474e13d00ad34de3463fd5b2f45a7581f71e459ba55b0a787f851f1d": {
+  "model": "google/gemini-4-hydrogen",
+  "reply": {
+   "rule_id": "R-pets"
+  },
+  "task": "shopdesk_pick_sentence"
+ },
+ "dd9f781aa91c1c3dd2692c73e0e617e708877f776b53ff78489b3d977e64a265": {
+  "model": "google/gemini-4-hydrogen",
+  "reply": {
+   "rule_id": null
+  },
+  "task": "shopdesk_pick_sentence"
+ }
+}

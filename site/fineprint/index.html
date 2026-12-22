@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fine Print — what this contract commits you to | Counter</title>
+<meta name="description" content="Paste a contract to see its renewals, fees and deadlines, each with its page and exact words.">
+<link rel="icon" type="image/svg+xml" href="/assets/counter.svg">
+<link rel="stylesheet" href="/assets/app.css">
+<link rel="stylesheet" href="/fineprint/fineprint.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
+  <section class="intro">
+    <h1>What does this contract commit you to?</h1>
+    <p class="lead">Paste your contract. Get the renewals, fees and deadlines, each with its page and exact words.</p>
+  </section>
+
+  <div id="out" aria-live="polite"></div>
+
+  <form id="paste" novalidate>
+    <section class="panel fill" id="contract-card" aria-labelledby="contract-h">
+      <h2 id="contract-h">Your contract</h2>
+      <label for="title">Name</label>
+      <input type="text" id="title" name="title" placeholder="What this contract is for">
+      <label for="text">The contract text</label>
+      <textarea id="text" name="text" placeholder="Paste the whole contract here"></textarea>
+      <p class="small muted">Images and PDFs are not read: copy the text. A line <code>--- page break ---</code> marks a new page.</p>
+      <details class="more" id="more"><summary>Only some pages, renewal date</summary>
+        <div class="pair">
+          <div><label for="pages">Pages to read</label><input type="text" id="pages" name="pages" inputmode="numeric" placeholder="All pages"></div>
+          <div><label for="renewal-date">Renewal date</label><input type="date" id="renewal-date" name="renewal_date"></div>
+        </div>
+      </details>
+    </section>
+    <div class="row go-row">
+      <button type="submit" id="go">Read this contract</button>
+      <button type="button" class="secondary" id="example">Try an example</button>
+    </div>
+  </form>
+
+  <details class="panel when-empty" id="docs-box">
+    <summary>Your contracts<span class="count"></span></summary>
+    <div id="docs"><p class="muted">None yet. A contract appears here once you read one.</p></div>
+    <details id="cmp-box" class="hidden">
+      <summary>Compare two versions</summary>
+      <div class="pair">
+        <div><label for="cmp-a">Older</label><select id="cmp-a"></select></div>
+        <div><label for="cmp-b">Newer</label><select id="cmp-b"></select></div>
+      </div>
+      <div class="btnrow"><button type="button" class="secondary" id="cmp-go">Compare</button></div>
+    </details>
+  </details>
+
+  <details id="todos" class="panel when-empty">
+    <summary>To do<span class="count"></span></summary>
+    <ul class="plain" id="today"></ul>
+  </details>
+
+  <details class="panel" id="file-box">
+    <summary>Save or load a file</summary>
+    <p class="small">Download what you entered to keep a copy, or to open it in another browser or on another computer.</p>
+    <div class="btnrow"><button type="button" class="secondary" id="export">Download my file</button></div>
+    <label for="import-file">Load a file</label>
+    <input type="file" id="import-file" accept=".json,application/json">
+    <div id="file-out" aria-live="polite"></div>
+  </details>
+</main>
+<script src="/assets/route.js"></script>
+<script src="/assets/app.js"></script>
+<script src="/assets/examples.js"></script>
+<script src="/fineprint/fineprint.js"></script>
+</body>
+</html>

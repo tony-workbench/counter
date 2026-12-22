@@ -1,0 +1,24 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "booklet binding",
+    "part": 2,
+    "quantity": 1,
+    "quote": "1 pamphlet bound"
+   },
+   {
+    "item": "sticker sheet",
+    "part": 3,
+    "quantity": 3,
+    "quote": "3 sheets of stickers"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

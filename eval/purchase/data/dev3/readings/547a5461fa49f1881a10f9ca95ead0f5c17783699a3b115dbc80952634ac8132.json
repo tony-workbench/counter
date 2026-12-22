@@ -1,0 +1,27 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "cupcake dozen",
+    "part": 3,
+    "quantity": 1,
+    "quote": "one dozen cupcakes"
+   },
+   {
+    "item": "soup kettle",
+    "part": 4,
+    "quantity": 5,
+    "quote": "five pots of hot soup"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   2,
+   5,
+   6
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

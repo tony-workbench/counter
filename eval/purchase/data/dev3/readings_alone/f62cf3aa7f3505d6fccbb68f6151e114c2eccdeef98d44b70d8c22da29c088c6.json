@@ -1,0 +1,7 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "rule_id": "R-pay"
+ },
+ "task": "alone_question"
+}

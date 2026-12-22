@@ -1,0 +1,25 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "tyre fitting",
+    "part": 2,
+    "quantity": 4,
+    "quote": "4 tyres put onto my rims"
+   },
+   {
+    "item": "wheel truing",
+    "part": 3,
+    "quantity": 1,
+    "quote": "1 wheel straightened out"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   4
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

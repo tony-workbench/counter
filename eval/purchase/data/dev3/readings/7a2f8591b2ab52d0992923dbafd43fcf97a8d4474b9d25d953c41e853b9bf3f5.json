@@ -1,0 +1,7 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "rule_id": "R-minimum"
+ },
+ "task": "shopdesk_pick_sentence"
+}

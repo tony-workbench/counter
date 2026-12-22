@@ -1,0 +1,37 @@
+/* What only Recall Check's page draws. Everything else is /assets/app.css. */
+/* label on the left, notices on the right */
+.grid.two > .panel { margin-bottom: 0; }
+.fields { display: grid; gap: 0 var(--s-3); grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); }
+.fields .wide { grid-column: 1 / -1; }
+.fields textarea { min-height: 84px; }
+.sub { border-top: 1px solid var(--line); margin-top: var(--s-3); padding-top: var(--s-1); }
+.sub .row, #add-row, .fields + .row { margin-top: var(--s-3); }
+.empty { border: 2px dashed var(--line); border-radius: var(--r-md); padding: var(--s-5) var(--s-4); margin: var(--s-2) 0; text-align: center; color: var(--muted); }
+.notice-list { max-height: 440px; overflow-y: auto; }
+.notice-list ul { margin: var(--s-1) 0 var(--s-2); padding-left: var(--s-4); }
+.notice-list ul li { border: 0; padding: var(--s-1) 0; }
+.check { display: flex; gap: var(--s-2); align-items: center; font-weight: 400; min-height: 44px; }
+fieldset { border: 1px solid var(--line); border-radius: var(--r-md); margin: var(--s-3) 0; }
+.remedy { border-left: 4px solid var(--edge); padding: var(--s-2) var(--s-2); background: var(--soft); margin: var(--s-2) 0; }
+.filebtn { margin: 0; font-size: inherit; position: relative; }
+.filebtn:focus-within { outline: 3px solid var(--focus); outline-offset: 2px; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.row > select { flex: 0 1 220px; width: auto; }
+.todo .button { flex: none; }
+.wide-cell { min-width: 230px; }
+summary > .small { font-weight: 400; padding-left: var(--s-4); }
+@media (max-width: 899px) {
+  .table-scroll > table:not(.items) { display: table; overflow: visible; overflow-wrap: normal; min-width: 32rem; }
+}
+@media (max-width: 640px) {
+  .todo { flex-direction: column; align-items: flex-start; }
+  /* each condition is a short block on a phone: what the notice asks, your value, and the result beside it */
+  .table-scroll > table.conditions:not(.items) { display: block; min-width: 0; }
+  .conditions thead { display: none; }
+  .conditions tbody { display: block; }
+  .conditions tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s-1) var(--s-3); padding: var(--s-3) 0; border-bottom: 1px solid var(--line); }
+  .conditions td { border: 0; padding: 0; }
+  .conditions td:nth-child(1) { font-weight: 600; }
+  .conditions td:nth-child(2), .conditions td:nth-child(3) { grid-column: 1; }
+  .conditions td:nth-child(4) { grid-column: 2; grid-row: 1 / 4; text-align: right; max-width: 130px; }
+}

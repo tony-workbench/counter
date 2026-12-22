@@ -1,0 +1,16 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "answers": [
+   {
+    "item": "room clean",
+    "n": 1
+   },
+   {
+    "item": "fridge clean",
+    "n": 2
+   }
+  ]
+ },
+ "task": "quotedesk_confirm_items"
+}

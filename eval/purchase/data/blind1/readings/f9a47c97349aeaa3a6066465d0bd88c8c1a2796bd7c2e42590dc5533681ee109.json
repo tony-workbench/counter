@@ -1,0 +1,18 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "window wash",
+    "part": 1,
+    "quantity": 4,
+    "quote": "4 windows cleaned"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   2
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

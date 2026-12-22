@@ -1,0 +1,5 @@
+.engine { position: fixed; left: 50%; bottom: var(--s-5); transform: translateX(-50%); z-index: 20; display: grid; gap: var(--s-2); width: min(400px, calc(100vw - var(--s-6)));
+  padding: var(--s-3) var(--s-4); border-radius: var(--r-lg); background: var(--accent); color: var(--accent-ink); font-size: var(--t2); font-weight: 600; }
+.engine[hidden], .engine [hidden] { display: none; }
+.engine progress { width: 100%; height: var(--s-2); accent-color: var(--band); }
+.engine button { justify-self: start; background: none; color: inherit; border-color: currentColor; }

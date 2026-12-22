@@ -1,0 +1,1345 @@
+{
+ "dataset": "real-v1 clause labels",
+ "types": [
+  "auto_renewal",
+  "cancellation",
+  "early_termination_fee",
+  "deposit_deduction",
+  "price_increase",
+  "data_sharing",
+  "arbitration_waiver",
+  "liability_waiver"
+ ],
+ "method": {
+  "annotator": "one annotator (the fixing agent), 2026-12-13; no second annotator, so inter-annotator agreement is not measured",
+  "order": "Labels were written from reading the text, after the clause rules were frozen (see eval/fineprint/heldout/freeze.json) and before any per-document product output on these files was looked at. Only the aggregate count of cards shown (119) had been seen before labeling.",
+  "reading": "Each of the 13 distinct document families was read section by section, helped by a keyword pass (renew, terminat, cancel, fee, price, increase, disclos, usage data, third part, sell, share, arbitrat, liab, harmless, waive, deposit, refund, notice, train). Near-duplicate versions reuse the family's labels after a script checked that every fragment occurs in that file's plain-text layer.",
+  "guide": {
+   "auto_renewal": "the agreement or a term renews by itself unless someone acts",
+   "cancellation": "a way for a party to end the agreement or an order (notice of non-renewal, termination on notice, termination for breach after a cure period, force majeure termination)",
+   "early_termination_fee": "a fee or payment owed for ending early",
+   "deposit_deduction": "a deposit that can be kept or reduced",
+   "price_increase": "the provider may raise prices or fees",
+   "data_sharing": "the provider may disclose, transfer, sell or use the customer's data for other purposes (usage data disclosure, model training, subprocessor transfers, transfers abroad); confidentiality obligations alone are not counted",
+   "arbitration_waiver": "disputes go to arbitration or a party waives court or class actions",
+   "liability_waiver": "a party limits or excludes its liability (caps, no lost profits, exclusive remedy, force majeure excuse) or must hold the other harmless; warranty disclaimers alone are not counted"
+  },
+  "scoring": "A labeled type counts as found when a card of that type is shown whose quoted sentence is in the same paragraph as, or overlaps, one of the labeled fragments. A card of a type labeled absent for that document is a false alarm. Values are scored only where a fragment lists periods or amounts and a matching card was found.",
+  "near_duplicates": "Several files are versions of one template; run.py groups files whose plain text is at least 90% similar and reports the distinct-document count."
+ },
+ "documents": {
+  "commonpaper-csa-1.0.md": {
+   "auto_renewal": {
+    "present": true,
+    "instances": [
+     {
+      "section": "6.1",
+      "fragment": "automatically renew for additional Subscription Periods unless one party gives notice of non-renewal"
+     }
+    ]
+   },
+   "cancellation": {
+    "present": true,
+    "instances": [
+     {
+      "section": "6.1",
+      "fragment": "gives notice of non-renewal to the other party before the Non-Renewal Notice Date"
+     },
+     {
+      "section": "6.3",
+      "fragment": "fails to cure a material breach of the Agreement within 30 days after receiving notice of the breach"
+     },
+     {
+      "section": "14.2",
+      "fragment": "Customer may terminate the Agreement or affected Order Form upon notice if the update is a material reduction"
+     }
+    ]
+   },
+   "early_termination_fee": {
+    "present": false,
+    "instances": []
+   },
+   "deposit_deduction": {
+    "present": false,
+    "instances": []
+   },
+   "price_increase": {
+    "present": false,
+    "instances": []
+   },
+   "data_sharing": {
+    "present": true,
+    "instances": [
+     {
+      "section": "1.6",
+      "fragment": "Provider may only share Usage Data with others if the Usage Data is aggregated"
+     }
+    ]
+   },
+   "arbitration_waiver": {
+    "present": false,
+    "instances": []
+   },
+   "liability_waiver": {
+    "present": true,
+    "instances": [
+     {
+      "section": "9.1",
+      "fragment": "total cumulative liability for the Increased Claims arising out of or relating to this Agreement will not be more than the Increased Cap Amount"
+     },
+     {
+      "section": "9.1",
+      "fragment": "total cumulative liability for all other claims arising out of or relating to this Agreement will not be more than the General Cap Amount"
+     },
+     {
+      "section": "9.2",
+      "fragment": "Under no circumstances will either party be liable to the other for lost profits or revenues"
+     },
+     {
+      "section": "10.1",
+      "fragment": "Provider will indemnify, defend, and hold harmless Customer"
+     },
+     {
+      "section": "10.2",
+      "fragment": "Customer will indemnify, defend, and hold harmless Provider"
+     },
+     {
+      "section": "14.11",
+      "fragment": "Neither party will be liable for a delay or failure to perform its obligations"
+     }
+    ]
+   }
+  },
+  "commonpaper-csa-2.0.md": {
+   "auto_renewal": {
+    "present": true,
+    "instances": [
+     {
+      "section": "5.1",
+      "fragment": "automatically renew for additional Subscription Periods unless one party gives notice of non-renewal"
+     }
+    ]
+   },
+   "cancellation": {
+    "present": true,
+    "instances": [
+     {
+      "section": "5.1",
+      "fragment": "gives notice of non-renewal to the other party before the Non-Renewal Notice Date"
+     },
+     {
+      "section": "5.3(a)",
+      "fragment": "fails to cure a material breach of the Framework Terms or an Order Form following 30 days notice",
+      "periods": [
+       [
+        30,
+        "day"
+       ]
+      ]
+     },
+     {
+      "section": "5.4",
+      "fragment": "Either party may terminate an affected Order Form upon notice if a Force Majeure Event"
+     }
+    ]
+   },
+   "early_termination_fee": {
+    "present": false,
+    "instances": []
+   },
+   "deposit_deduction": {
+    "present": false,
+    "instances": []
+   },
+   "price_increase": {
+    "present": false,
+    "instances": []
+   },
+   "data_sharing": {
+    "present": true,
+    "instances": [
+     {
+      "section": "1.4",
+      "fragment": "Provider may only disclose Usage Data to others if the Usage Data is aggregated"
+     },
+     {
+      "section": "1.6",
+      "fragment": "Usage Data and Customer Content may be used to develop, train, or enhance artificial intelligence or machine learning models"
+     }
+    ]
+   },
+   "arbitration_waiver": {
+    "present": false,
+    "instances": []
+   },
+   "liability_waiver": {
+    "present": true,
+    "instances": [
+     {
+      "section": "8.1",
+      "fragment": "total cumulative liability for all claims arising out of or relating to this Agreement will not be more than the General Cap Amount"
+     },
+     {
+      "section": "8.1(b)",
+      "fragment": "total cumulative liability for all Increased Claims arising out of or relating to this Agreement will not be more than the Increased Cap Amount"
+     },
+     {
+      "section": "8.2",
+      "fragment": "under no circumstances will either party be liable to the other for lost profits or revenues"
+     },
+     {
+      "section": "9",
+      "fragment": "Provider will indemnify, defend, and hold harmless Customer"
+     },
+     {
+      "section": "9",
+      "fragment": "Customer will indemnify, defend, and hold harmless Provider"
+     },
+     {
+      "section": "12",
+      "fragment": "Neither party will be liable for a delay or failure to perform its obligations"
+     }
+    ]
+   }
+  },
+  "commonpaper-csa-2.1.md": {
+   "auto_renewal": {
+    "present": true,
+    "instances": [
+     {
+      "section": "5.1",
+      "fragment": "automatically renew for additional Subscription Periods unless one party gives notice of non-renewal"
+     }
+    ]
+   },
+   "cancellation": {
+    "present": true,
+    "instances": [
+     {
+      "section": "5.1",
+      "fragment": "gives notice of non-renewal to the other party before the Non-Renewal Notice Date"
+     },
+     {
+      "section": "5.3(a)",
+      "fragment": "fails to cure a material breach of the Framework Terms or an Order Form following 30 days notice",
+      "periods": [
+       [
+        30,
+        "day"
+       ]
+      ]
+     },
+     {
+      "section": "5.4",
+      "fragment": "Either party may terminate an affected Order Form upon notice if a Force Majeure Event"
+     }
+    ]
+   },
+   "early_termination_fee": {
+    "present": false,
+    "instances": []
+   },
+   "deposit_deduction": {
+    "present": false,
+    "instances": []
+   },
+   "price_increase": {
+    "present": false,
+    "instances": []
+   },
+   "data_sharing": {
+    "present": true,
+    "instances": [
+     {
+      "section": "1.4",
+      "fragment": "Provider may only disclose Usage Data to others if the Usage Data is aggregated"
+     },
+     {
+      "section": "1.6",
+      "fragment": "Usage Data and Customer Content may be used to develop, train, or enhance artificial intelligence or machine learning models"
+     }
+    ]
+   },
+   "arbitration_waiver": {
+    "present": false,
+    "instances": []
+   },
+   "liability_waiver": {
+    "present": true,
+    "instances": [
+     {
+      "section": "8.1",
+      "fragment": "total cumulative liability for all claims arising out of or relating to this Agreement will not be more than the General Cap Amount"
+     },
+     {
+      "section": "8.1(b)",
+      "fragment": "total cumulative liability for all Increased Claims arising out of or relating to this Agreement will not be more than the Increased Cap Amount"
+     },
+     {
+      "section": "8.2",
+      "fragment": "under no circumstances will either party be liable to the other for lost profits or revenues"
+     },
+     {
+      "section": "9",
+      "fragment": "Provider will indemnify, defend, and hold harmless Customer"
+     },
+     {
+      "section": "9",
+      "fragment": "Customer will indemnify, defend, and hold harmless Provider"
+     },
+     {
+      "section": "12",
+      "fragment": "Neither party will be liable for a delay or failure to perform its obligations"
+     }
+    ]
+   }
+  },
+  "commonpaper-csa-3.0.md": {
+   "auto_renewal": {
+    "present": true,
+    "instances": [
+     {
+      "section": "5.1",
+      "fragment": "automatically renew for additional Subscription Periods unless one party gives notice of non-renewal"
+     }
+    ]
+   },
+   "cancellation": {
+    "present": true,
+    "instances": [
+     {
+      "section": "5.1",
+      "fragment": "gives notice of non-renewal to the other party before the Non-Renewal Notice Date"
+     },
+     {
+      "section": "5.3(a)",
+      "fragment": "fails to cure a material breach of the Framework Terms or an Order Form following 30 days notice",
+      "periods": [
+       [
+        30,
+        "day"
+       ]
+      ]
+     },
+     {
+      "section": "5.4",
+      "fragment": "Either party may terminate an affected Order Form upon notice if a Force Majeure Event"
+     }
+    ]
+   },
+   "early_termination_fee": {
+    "present": false,
+    "instances": []
+   },
+   "deposit_deduction": {
+    "present": false,
+    "instances": []
+   },
+   "price_increase": {
+    "present": false,
+    "instances": []
+   },
+   "data_sharing": {
+    "present": true,
+    "instances": [
+     {
+      "section": "1.4",
+      "fragment": "Provider may only disclose Usage Data to others if the Usage Data is aggregated"
+     }
+    ]
+   },
+   "arbitration_waiver": {
+    "present": false,
+    "instances": []
+   },
+   "liability_waiver": {
+    "present": true,
+    "instances": [
+     {
+      "section": "8.1",
+      "fragment": "total cumulative liability for all claims arising out of or relating to this Agreement will not be more than the General Cap Amount"
+     },
+     {
+      "section": "8.2",
+      "fragment": "under no circumstances will either party be liable to the other for lost profits or revenues"
+     },
+     {
+      "section": "9",
+      "fragment": "Provider will indemnify, defend, and hold harmless Customer"
+     },
+     {
+      "section": "9",
+      "fragment": "Customer will indemnify, defend, and hold harmless Provider"
+     },
+     {
+      "section": "12",
+      "fragment": "Neither party will be liable for a delay or failure to perform its obligations"
+     }
+    ]
+   }
+  },
+  "commonpaper-sla-1.0.md": {
+   "auto_renewal": {
+    "present": false,
+    "instances": []
+   },
+   "cancellation": {
+    "present": true,
+    "instances": [
+     {
+      "section": "2.4",
+      "fragment": "Customer may immediately terminate the affected Order Form by giving written notice to Provider"
+     }
+    ]
+   },
+   "early_termination_fee": {
+    "present": false,
+    "instances": []
+   },
+   "deposit_deduction": {
+    "present": false,
+    "instances": []
+   },
+   "price_increase": {
+    "present": false,
+    "instances": []
+   },
+   "data_sharing": {
+    "present": false,
+    "instances": []
+   },
+   "arbitration_waiver": {
+    "present": false,
+    "instances": []
+   },
+   "liability_waiver": {
+    "present": true,
+    "instances": [
+     {
+      "section": "Exclusive Remedy",
+      "fragment": "entire liability for any failure of the Cloud Service to meet the Target Uptime"
+     }
+    ]
+   }
+  },
+  "commonpaper-sla-2.0.md": {
+   "auto_renewal": {
+    "present": false,
+    "instances": []
+   },
+   "cancellation": {
+    "present": true,
+    "instances": [
+     {
+      "section": "2.4",
+      "fragment": "Customer may immediately terminate the affected Order Form by giving written notice to Provider"
+     }
+    ]
+   },
+   "early_termination_fee": {
+    "present": false,
+    "instances": []
+   },
+   "deposit_deduction": {
+    "present": false,
+    "instances": []
+   },
+   "price_increase": {
+    "present": false,
+    "instances": []
+   },
+   "data_sharing": {
+    "present": false,
+    "instances": []
+   },
+   "arbitration_waiver": {
+    "present": false,
+    "instances": []
+   },
+   "liability_waiver": {
+    "present": true,
+    "instances": [
+     {
+      "section": "Exclusive Remedy",
+      "fragment": "entire liability for any failure of the Cloud Service to meet the Target Uptime"
+     }
+    ]
+   }
+  },
+  "commonpaper-dpa-1.0.md": {
+   "auto_renewal": {
+    "present": false,
+    "instances": []
+   },
+   "cancellation": {
+    "present": false,
+    "instances": []
+   },
+   "early_termination_fee": {
+    "present": false,
+    "instances": []
+   },
+   "deposit_deduction": {
+    "present": false,
+    "instances": []
+   },
+   "price_increase": {
+    "present": false,
+    "instances": []
+   },
+   "data_sharing": {
+    "present": true,
+    "instances": [
+     {
+      "section": "1.6(a)",
+      "fragment": "Provider will not provide, transfer, or hand over any Customer Personal Data to a Subprocessor unless Customer has approved the Subprocessor"
+     },
+     {
+      "section": "3.1",
+      "fragment": "Provider may transfer Customer Personal Data outside the EEA"
+     }
+    ]
+   },
+   "arbitration_waiver": {
+    "present": false,
+    "instances": []
+   },
+   "liability_waiver": {
+    "present": true,
+    "instances": [
+     {
+      "section": "8.1",
+      "fragment": "total cumulative liability to the other party arising out of or related to this DPA will be subject to the waivers, exclusions, and limitations of liability"
+     },
+     {
+      "section": "8.2",
+      "fragment": "Any claims made against Provider or its Affiliates arising out of or related to this DPA may only be brought by the Customer entity"
+     }
+    ]
+   }
+  },
+  "commonpaper-dpa-1.1.md": {
+   "auto_renewal": {
+    "present": false,
+    "instances": []
+   },
+   "cancellation": {
+    "present": false,
+    "instances": []
+   },
+   "early_termination_fee": {
+    "present": false,
+    "instances": []
+   },
+   "deposit_deduction": {
+    "present": false,
+    "instances": []
+   },
+   "price_increase": {
+    "present": false,
+    "instances": []
+   },
+   "data_sharing": {
+    "present": true,
+    "instances": [
+     {
+      "section": "1.6(a)",
+      "fragment": "Provider will not provide, transfer, or hand over any Customer Personal Data to a Subprocessor unless Customer has approved the Subprocessor"
+     },
+     {
+      "section": "3.1",
+      "fragment": "Provider may transfer Customer Personal Data outside the EEA"
+     }
+    ]
+   },
+   "arbitration_waiver": {
+    "present": false,
+    "instances": []
+   },
+   "liability_waiver": {
+    "present": true,
+    "instances": [
+     {
+      "section": "8.1",
+      "fragment": "total cumulative liability to the other party arising out of or related to this DPA will be subject to the waivers, exclusions, and limitations of liability"
+     },
+     {
+      "section": "8.2",
+      "fragment": "Any claims made against Provider or its Affiliates arising out of or related to this DPA may only be brought by the Customer entity"
+     }
+    ]
+   }
+  },
+  "commonpaper-baa-1.0.md": {
+   "auto_renewal": {
+    "present": false,
+    "instances": []
+   },
+   "cancellation": {
+    "present": true,
+    "instances": [
+     {
+      "section": "5.2",
+      "fragment": "Either party may terminate this BAA if the other party fails to cure a material breach of the BAA within 30 days after receiving notice of the breach"
+     }
+    ]
+   },
+   "early_termination_fee": {
+    "present": false,
+    "instances": []
+   },
+   "deposit_deduction": {
+    "present": false,
+    "instances": []
+   },
+   "price_increase": {
+    "present": false,
+    "instances": []
+   },
+   "data_sharing": {
+    "present": true,
+    "instances": [
+     {
+      "section": "1.7",
+      "fragment": "Provider may disclose PHI to a Subcontractor"
+     },
+     {
+      "section": "3.1",
+      "fragment": "Provider is permitted to use and disclose PHI outside of the United States"
+     }
+    ]
+   },
+   "arbitration_waiver": {
+    "present": false,
+    "instances": []
+   },
+   "liability_waiver": {
+    "present": false,
+    "instances": []
+   }
+  },
+  "commonpaper-pilot-agreement-1.0.md": {
+   "auto_renewal": {
+    "present": false,
+    "instances": []
+   },
+   "cancellation": {
+    "present": true,
+    "instances": [
+     {
+      "section": "2.2(a)",
+      "fragment": "fails to cure a material breach of the Agreement following 30 days notice",
+      "periods": [
+       [
+        30,
+        "day"
+       ]
+      ]
+     },
+     {
+      "section": "2.2(c)",
+      "fragment": "for any or no reason following 30 days notice to the other party",
+      "periods": [
+       [
+        30,
+        "day"
+       ]
+      ]
+     }
+    ]
+   },
+   "early_termination_fee": {
+    "present": false,
+    "instances": []
+   },
+   "deposit_deduction": {
+    "present": false,
+    "instances": []
+   },
+   "price_increase": {
+    "present": false,
+    "instances": []
+   },
+   "data_sharing": {
+    "present": true,
+    "instances": [
+     {
+      "section": "1.5",
+      "fragment": "Provider may only disclose Usage Data to others if the Usage Data is aggregated"
+     }
+    ]
+   },
+   "arbitration_waiver": {
+    "present": false,
+    "instances": []
+   },
+   "liability_waiver": {
+    "present": true,
+    "instances": [
+     {
+      "section": "5.1",
+      "fragment": "total cumulative liability for all claims arising out of or relating to this Agreement will not be more than the General Cap Amount"
+     },
+     {
+      "section": "5.2",
+      "fragment": "under no circumstances will either party be liable to the other for lost profits or revenues"
+     },
+     {
+      "section": "7.11",
+      "fragment": "Neither party will be liable for a delay or failure to perform its obligations"
+     }
+    ]
+   }
+  },
+  "commonpaper-pilot-agreement-1.1.md": {
+   "auto_renewal": {
+    "present": false,
+    "instances": []
+   },
+   "cancellation": {
+    "present": true,
+    "instances": [
+     {
+      "section": "2.2(a)",
+      "fragment": "fails to cure a material breach of the Agreement following 30 days notice",
+      "periods": [
+       [
+        30,
+        "day"
+       ]
+      ]
+     },
+     {
+      "section": "2.2(c)",
+      "fragment": "for any or no reason following 30 days notice to the other party",
+      "periods": [
+       [
+        30,
+        "day"
+       ]
+      ]
+     }
+    ]
+   },
+   "early_termination_fee": {
+    "present": false,
+    "instances": []
+   },
+   "deposit_deduction": {
+    "present": false,
+    "instances": []
+   },
+   "price_increase": {
+    "present": false,
+    "instances": []
+   },
+   "data_sharing": {
+    "present": true,
+    "instances": [
+     {
+      "section": "1.5",
+      "fragment": "Provider may only disclose Usage Data to others if the Usage Data is aggregated"
+     }
+    ]
+   },
+   "arbitration_waiver": {
+    "present": false,
+    "instances": []
+   },
+   "liability_waiver": {
+    "present": true,
+    "instances": [
+     {
+      "section": "5.1",
+      "fragment": "total cumulative liability for all claims arising out of or relating to this Agreement will not be more than the General Cap Amount"
+     },
+     {
+      "section": "5.2",
+      "fragment": "under no circumstances will either party be liable to the other for lost profits or revenues"
+     },
+     {
+      "section": "7.11",
+      "fragment": "Neither party will be liable for a delay or failure to perform its obligations"
+     }
+    ]
+   }
+  },
+  "commonpaper-design-partner-agreement-1.0.md": {
+   "auto_renewal": {
+    "present": false,
+    "instances": []
+   },
+   "cancellation": {
+    "present": true,
+    "instances": [
+     {
+      "section": "3.2",
+      "fragment": "the terminating party must notify the other party about termination by giving the other party 30 days advance notice",
+      "periods": [
+       [
+        30,
+        "day"
+       ]
+      ]
+     }
+    ]
+   },
+   "early_termination_fee": {
+    "present": false,
+    "instances": []
+   },
+   "deposit_deduction": {
+    "present": false,
+    "instances": []
+   },
+   "price_increase": {
+    "present": false,
+    "instances": []
+   },
+   "data_sharing": {
+    "present": false,
+    "instances": []
+   },
+   "arbitration_waiver": {
+    "present": false,
+    "instances": []
+   },
+   "liability_waiver": {
+    "present": false,
+    "instances": []
+   }
+  },
+  "commonpaper-design-partner-agreement-1.1.md": {
+   "auto_renewal": {
+    "present": false,
+    "instances": []
+   },
+   "cancellation": {
+    "present": true,
+    "instances": [
+     {
+      "section": "3.2",
+      "fragment": "the terminating party must notify the other party about termination by giving the other party 30 days advance notice",
+      "periods": [
+       [
+        30,
+        "day"
+       ]
+      ]
+     }
+    ]
+   },
+   "early_termination_fee": {
+    "present": false,
+    "instances": []
+   },
+   "deposit_deduction": {
+    "present": false,
+    "instances": []
+   },
+   "price_increase": {
+    "present": false,
+    "instances": []
+   },
+   "data_sharing": {
+    "present": false,
+    "instances": []
+   },
+   "arbitration_waiver": {
+    "present": false,
+    "instances": []
+   },
+   "liability_waiver": {
+    "present": false,
+    "instances": []
+   }
+  },
+  "commonpaper-design-partner-agreement-main.md": {
+   "auto_renewal": {
+    "present": false,
+    "instances": []
+   },
+   "cancellation": {
+    "present": true,
+    "instances": [
+     {
+      "section": "3.2",
+      "fragment": "the terminating party must notify the other party about termination by giving the other party 30 days advance notice",
+      "periods": [
+       [
+        30,
+        "day"
+       ]
+      ]
+     }
+    ]
+   },
+   "early_termination_fee": {
+    "present": false,
+    "instances": []
+   },
+   "deposit_deduction": {
+    "present": false,
+    "instances": []
+   },
+   "price_increase": {
+    "present": false,
+    "instances": []
+   },
+   "data_sharing": {
+    "present": false,
+    "instances": []
+   },
+   "arbitration_waiver": {
+    "present": false,
+    "instances": []
+   },
+   "liability_waiver": {
+    "present": false,
+    "instances": []
+   }
+  },
+  "commonpaper-partnership-agreement-1.0.md": {
+   "auto_renewal": {
+    "present": false,
+    "instances": []
+   },
+   "cancellation": {
+    "present": true,
+    "instances": [
+     {
+      "section": "6.2(a)",
+      "fragment": "fails to cure a material breach of the Agreement upon 30 days notice",
+      "periods": [
+       [
+        30,
+        "day"
+       ]
+      ]
+     },
+     {
+      "section": "6.2(b)",
+      "fragment": "fails to cure a breach of Section 3.3(c) upon 5 days notice",
+      "periods": [
+       [
+        5,
+        "day"
+       ]
+      ]
+     },
+     {
+      "section": "6.3",
+      "fragment": "Either party may terminate the Agreement immediately on notice if a Force Majeure Event"
+     }
+    ]
+   },
+   "early_termination_fee": {
+    "present": false,
+    "instances": []
+   },
+   "deposit_deduction": {
+    "present": false,
+    "instances": []
+   },
+   "price_increase": {
+    "present": false,
+    "instances": []
+   },
+   "data_sharing": {
+    "present": false,
+    "instances": []
+   },
+   "arbitration_waiver": {
+    "present": false,
+    "instances": []
+   },
+   "liability_waiver": {
+    "present": true,
+    "instances": [
+     {
+      "section": "9.1(a)",
+      "fragment": "total cumulative liability for all claims arising out of or relating to this Agreement will not be more than the General Cap Amount"
+     },
+     {
+      "section": "9.1(b)",
+      "fragment": "total cumulative liability for the Increased Claims arising out of or relating to this Agreement will not be more than the Increased Cap Amount"
+     },
+     {
+      "section": "9.2",
+      "fragment": "under no circumstances will either party be liable to the other for lost profits or revenues"
+     },
+     {
+      "section": "10.1",
+      "fragment": "Company will indemnify, defend, and hold harmless Partner"
+     },
+     {
+      "section": "10.2",
+      "fragment": "Partner will indemnify, defend, and hold harmless Company"
+     },
+     {
+      "section": "12.10",
+      "fragment": "Neither party will be liable for a delay or failure to perform its obligations"
+     }
+    ]
+   }
+  },
+  "commonpaper-partnership-agreement-1.1.md": {
+   "auto_renewal": {
+    "present": false,
+    "instances": []
+   },
+   "cancellation": {
+    "present": true,
+    "instances": [
+     {
+      "section": "6.2(a)",
+      "fragment": "fails to cure a material breach of the Agreement upon 30 days notice",
+      "periods": [
+       [
+        30,
+        "day"
+       ]
+      ]
+     },
+     {
+      "section": "6.2(b)",
+      "fragment": "fails to cure a breach of Section 3.3(c) upon 5 days notice",
+      "periods": [
+       [
+        5,
+        "day"
+       ]
+      ]
+     },
+     {
+      "section": "6.3",
+      "fragment": "Either party may terminate the Agreement immediately on notice if a Force Majeure Event"
+     }
+    ]
+   },
+   "early_termination_fee": {
+    "present": false,
+    "instances": []
+   },
+   "deposit_deduction": {
+    "present": false,
+    "instances": []
+   },
+   "price_increase": {
+    "present": false,
+    "instances": []
+   },
+   "data_sharing": {
+    "present": false,
+    "instances": []
+   },
+   "arbitration_waiver": {
+    "present": false,
+    "instances": []
+   },
+   "liability_waiver": {
+    "present": true,
+    "instances": [
+     {
+      "section": "9.1(a)",
+      "fragment": "total cumulative liability for all claims arising out of or relating to this Agreement will not be more than the General Cap Amount"
+     },
+     {
+      "section": "9.1(b)",
+      "fragment": "total cumulative liability for the Increased Claims arising out of or relating to this Agreement will not be more than the Increased Cap Amount"
+     },
+     {
+      "section": "9.2",
+      "fragment": "under no circumstances will either party be liable to the other for lost profits or revenues"
+     },
+     {
+      "section": "10.1",
+      "fragment": "Company will indemnify, defend, and hold harmless Partner"
+     },
+     {
+      "section": "10.2",
+      "fragment": "Partner will indemnify, defend, and hold harmless Company"
+     },
+     {
+      "section": "12.10",
+      "fragment": "Neither party will be liable for a delay or failure to perform its obligations"
+     }
+    ]
+   }
+  },
+  "commonpaper-software-license-agreement-1.1.md": {
+   "auto_renewal": {
+    "present": true,
+    "instances": [
+     {
+      "section": "4.1",
+      "fragment": "automatically renew for additional Subscription Periods unless one party gives notice of non-renewal"
+     }
+    ]
+   },
+   "cancellation": {
+    "present": true,
+    "instances": [
+     {
+      "section": "4.1",
+      "fragment": "gives notice of non-renewal to the other party before the Non-Renewal Notice Date"
+     },
+     {
+      "section": "4.3(a)",
+      "fragment": "fails to cure a material breach of the Framework Terms or an Order Form following 30 days notice",
+      "periods": [
+       [
+        30,
+        "day"
+       ]
+      ]
+     },
+     {
+      "section": "4.4",
+      "fragment": "Either party may terminate an affected Order Form upon notice if a Force Majeure Event"
+     }
+    ]
+   },
+   "early_termination_fee": {
+    "present": false,
+    "instances": []
+   },
+   "deposit_deduction": {
+    "present": false,
+    "instances": []
+   },
+   "price_increase": {
+    "present": false,
+    "instances": []
+   },
+   "data_sharing": {
+    "present": true,
+    "instances": [
+     {
+      "section": "1.3",
+      "fragment": "Provider may only disclose Usage Data to others if the Usage Data is aggregated"
+     },
+     {
+      "section": "1.4",
+      "fragment": "Usage Data may be used and processed to develop, train, or enhance artificial intelligence or machine learning models"
+     }
+    ]
+   },
+   "arbitration_waiver": {
+    "present": false,
+    "instances": []
+   },
+   "liability_waiver": {
+    "present": true,
+    "instances": [
+     {
+      "section": "5.3",
+      "fragment": "nor will Provider be responsible or liable for, any issues arising from"
+     },
+     {
+      "section": "7.1(a)",
+      "fragment": "total cumulative liability for all claims arising out of or relating to this Agreement will not be more than the General Cap Amount"
+     },
+     {
+      "section": "7.1(b)",
+      "fragment": "total cumulative liability for all Increased Claims arising out of or relating to this Agreement will not be more than the Increased Cap Amount"
+     },
+     {
+      "section": "7.2",
+      "fragment": "under no circumstances will either party be liable to the other for lost profits or revenues"
+     },
+     {
+      "section": "8.1",
+      "fragment": "Provider will indemnify, defend, and hold harmless Customer"
+     },
+     {
+      "section": "8.2",
+      "fragment": "Customer will indemnify, defend, and hold harmless Provider"
+     },
+     {
+      "section": "4.4",
+      "fragment": "Neither party will be liable for a delay or failure to perform its obligations"
+     }
+    ]
+   }
+  },
+  "commonpaper-software-license-agreement-main.md": {
+   "auto_renewal": {
+    "present": true,
+    "instances": [
+     {
+      "section": "4.1",
+      "fragment": "automatically renew for additional Subscription Periods unless one party gives notice of non-renewal"
+     }
+    ]
+   },
+   "cancellation": {
+    "present": true,
+    "instances": [
+     {
+      "section": "4.1",
+      "fragment": "gives notice of non-renewal to the other party before the Non-Renewal Notice Date"
+     },
+     {
+      "section": "4.3(a)",
+      "fragment": "fails to cure a material breach of the Framework Terms or an Order Form following 30 days notice",
+      "periods": [
+       [
+        30,
+        "day"
+       ]
+      ]
+     },
+     {
+      "section": "4.4",
+      "fragment": "Either party may terminate an affected Order Form upon notice if a Force Majeure Event"
+     }
+    ]
+   },
+   "early_termination_fee": {
+    "present": false,
+    "instances": []
+   },
+   "deposit_deduction": {
+    "present": false,
+    "instances": []
+   },
+   "price_increase": {
+    "present": false,
+    "instances": []
+   },
+   "data_sharing": {
+    "present": true,
+    "instances": [
+     {
+      "section": "1.3",
+      "fragment": "Provider may only disclose Usage Data to others if the Usage Data is aggregated"
+     },
+     {
+      "section": "1.4",
+      "fragment": "Usage Data may be used and processed to develop, train, or enhance artificial intelligence or machine learning models"
+     }
+    ]
+   },
+   "arbitration_waiver": {
+    "present": false,
+    "instances": []
+   },
+   "liability_waiver": {
+    "present": true,
+    "instances": [
+     {
+      "section": "5.3",
+      "fragment": "nor will Provider be responsible or liable for, any issues arising from"
+     },
+     {
+      "section": "7.1(a)",
+      "fragment": "total cumulative liability for all claims arising out of or relating to this Agreement will not be more than the General Cap Amount"
+     },
+     {
+      "section": "7.1(b)",
+      "fragment": "total cumulative liability for all Increased Claims arising out of or relating to this Agreement will not be more than the Increased Cap Amount"
+     },
+     {
+      "section": "7.2",
+      "fragment": "under no circumstances will either party be liable to the other for lost profits or revenues"
+     },
+     {
+      "section": "8.1",
+      "fragment": "Provider will indemnify, defend, and hold harmless Customer"
+     },
+     {
+      "section": "8.2",
+      "fragment": "Customer will indemnify, defend, and hold harmless Provider"
+     },
+     {
+      "section": "4.4",
+      "fragment": "Neither party will be liable for a delay or failure to perform its obligations"
+     }
+    ]
+   }
+  },
+  "commonpaper-ai-addendum-1.0.md": {
+   "auto_renewal": {
+    "present": false,
+    "instances": []
+   },
+   "cancellation": {
+    "present": false,
+    "instances": []
+   },
+   "early_termination_fee": {
+    "present": false,
+    "instances": []
+   },
+   "deposit_deduction": {
+    "present": false,
+    "instances": []
+   },
+   "price_increase": {
+    "present": false,
+    "instances": []
+   },
+   "data_sharing": {
+    "present": true,
+    "instances": [
+     {
+      "section": "1.1",
+      "fragment": "Provider may copy, display, modify, distribute, and use Input"
+     },
+     {
+      "section": "1.3",
+      "fragment": "Provider may copy, modify, distribute, and use Training Data for the Training Purposes"
+     }
+    ]
+   },
+   "arbitration_waiver": {
+    "present": false,
+    "instances": []
+   },
+   "liability_waiver": {
+    "present": false,
+    "instances": []
+   }
+  },
+  "commonpaper-mutual-nda-main.md": {
+   "auto_renewal": {
+    "present": false,
+    "instances": []
+   },
+   "cancellation": {
+    "present": true,
+    "instances": [
+     {
+      "section": "5",
+      "fragment": "Either party may terminate this MNDA for any or no reason upon written notice to the other party"
+     }
+    ]
+   },
+   "early_termination_fee": {
+    "present": false,
+    "instances": []
+   },
+   "deposit_deduction": {
+    "present": false,
+    "instances": []
+   },
+   "price_increase": {
+    "present": false,
+    "instances": []
+   },
+   "data_sharing": {
+    "present": false,
+    "instances": []
+   },
+   "arbitration_waiver": {
+    "present": false,
+    "instances": []
+   },
+   "liability_waiver": {
+    "present": false,
+    "instances": []
+   }
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "cheese board",
+    "part": 2,
+    "quantity": 5,
+    "quote": "5 cheese platters"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   3
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

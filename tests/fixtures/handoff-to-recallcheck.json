@@ -1,0 +1,14 @@
+{
+  "accepted_by_user": true,
+  "fields": {
+    "brand": "Brewlane",
+    "item_title": "Brewlane CM-4410 coffee machine with 2-year service plan",
+    "model": "CM-4410",
+    "product_name": "coffee machine"
+  },
+  "fields_digest": "sha256:b50f1e15c541f62f068e4927915804e00dfe41ece495dfa19764373f6e127222",
+  "format": "counter-handoff/1",
+  "from_product": "returnby",
+  "purchase_title": "Coffee machine with a 2-year service plan",
+  "to_product": "recallcheck"
+}

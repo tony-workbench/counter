@@ -1,0 +1,140 @@
+[
+ {
+  "claim": "Child products: 40 of 40 matched the right notice.",
+  "file": "evidence/recallcheck/eval-200.json",
+  "path": "measured.child_products_hit_rate",
+  "value": 1.0
+ },
+ {
+  "claim": "Vehicles and child seats: 40 of 40 handled as specified.",
+  "file": "evidence/recallcheck/eval-200.json",
+  "path": "measured.vehicles_and_seats_hit_rate",
+  "value": 1.0
+ },
+ {
+  "claim": "Food: 30 of 30 matched the right notice.",
+  "file": "evidence/recallcheck/eval-200.json",
+  "path": "measured.food_hit_rate",
+  "value": 1.0
+ },
+ {
+  "claim": "Near negatives reported as a match.",
+  "file": "evidence/recallcheck/eval-200.json",
+  "path": "measured.near_negative_false_matches",
+  "value": 0
+ },
+ {
+  "claim": "Ambiguous samples wrongly cleared as no match.",
+  "file": "evidence/recallcheck/eval-200.json",
+  "path": "measured.ambiguous_wrongly_cleared",
+  "value": 0
+ },
+ {
+  "claim": "Share of the 200 results sent to manual review.",
+  "file": "evidence/recallcheck/eval-200.json",
+  "path": "measured.manual_review_share",
+  "value": 0.08
+ },
+ {
+  "claim": "Results sent to manual review.",
+  "file": "evidence/recallcheck/eval-200.json",
+  "path": "measured.manual_review_count",
+  "value": 16
+ },
+ {
+  "claim": "Results showing unsafe wording.",
+  "file": "evidence/recallcheck/eval-200.json",
+  "path": "measured.unsafe_wording_shown",
+  "value": 0
+ },
+ {
+  "claim": "Condition rows without verified notice evidence.",
+  "file": "evidence/recallcheck/eval-200.json",
+  "path": "measured.conditions_without_evidence",
+  "value": 0
+ },
+ {
+  "claim": "Prompt-only arm: wrong answers.",
+  "file": "evidence/recallcheck/two-way.json",
+  "path": "measured.prompt_only_wrong_answers",
+  "value": 21
+ },
+ {
+  "claim": "Prompt-only arm: unsafe wording shown.",
+  "file": "evidence/recallcheck/two-way.json",
+  "path": "measured.prompt_only_unsafe_wording_shown",
+  "value": 6
+ },
+ {
+  "claim": "Prompt-only arm: false matches.",
+  "file": "evidence/recallcheck/two-way.json",
+  "path": "measured.prompt_only_false_matches",
+  "value": 5
+ },
+ {
+  "claim": "Prompt-only arm: refusals.",
+  "file": "evidence/recallcheck/two-way.json",
+  "path": "measured.prompt_only_refusals",
+  "value": 0
+ },
+ {
+  "claim": "Prompt-only arm: retries.",
+  "file": "evidence/recallcheck/two-way.json",
+  "path": "measured.prompt_only_retries",
+  "value": 7
+ },
+ {
+  "claim": "With rule checks: wrong answers.",
+  "file": "evidence/recallcheck/two-way.json",
+  "path": "measured.with_rule_checks_wrong_answers",
+  "value": 1
+ },
+ {
+  "claim": "With rule checks: unsafe wording shown.",
+  "file": "evidence/recallcheck/two-way.json",
+  "path": "measured.with_rule_checks_unsafe_wording_shown",
+  "value": 0
+ },
+ {
+  "claim": "With rule checks: false matches.",
+  "file": "evidence/recallcheck/two-way.json",
+  "path": "measured.with_rule_checks_false_matches",
+  "value": 0
+ },
+ {
+  "claim": "With rule checks: refusals (outputs blocked by the stop condition).",
+  "file": "evidence/recallcheck/two-way.json",
+  "path": "measured.with_rule_checks_refusals",
+  "value": 0
+ },
+ {
+  "claim": "With rule checks: retries.",
+  "file": "evidence/recallcheck/two-way.json",
+  "path": "measured.with_rule_checks_retries",
+  "value": 11
+ },
+ {
+  "claim": "Injected faults caught.",
+  "file": "evidence/recallcheck/injections.json",
+  "path": "measured.injections_caught",
+  "value": 8
+ },
+ {
+  "claim": "Injected faults.",
+  "file": "evidence/recallcheck/injections.json",
+  "path": "measured.injections",
+  "value": 8
+ },
+ {
+  "claim": "Regression cases.",
+  "file": "evidence/recallcheck/injections.json",
+  "path": "measured.regression_cases",
+  "value": 21
+ },
+ {
+  "claim": "Regression failures.",
+  "file": "evidence/recallcheck/injections.json",
+  "path": "measured.regression_failures",
+  "value": 0
+ }
+]

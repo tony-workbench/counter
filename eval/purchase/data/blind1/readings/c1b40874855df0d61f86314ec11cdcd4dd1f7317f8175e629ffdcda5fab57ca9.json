@@ -1,0 +1,33 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "booklet binding",
+    "part": 4,
+    "quantity": 3,
+    "quote": "3 little booklets bound together"
+   },
+   {
+    "item": "flyer bundle",
+    "part": 5,
+    "quantity": 6,
+    "quote": "6 packs of flyers"
+   },
+   {
+    "item": "banner print",
+    "part": 6,
+    "quantity": 3,
+    "quote": "3 large banners printed up"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   2,
+   3,
+   7
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

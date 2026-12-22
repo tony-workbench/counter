@@ -1,0 +1,31 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "wheel truing",
+    "part": 2,
+    "quantity": 2,
+    "quote": "2 wheel truing"
+   },
+   {
+    "item": "chain replacement",
+    "part": 3,
+    "quantity": 3,
+    "quote": "3 chain replacement"
+   },
+   {
+    "item": "gear tune",
+    "part": 4,
+    "quantity": 2,
+    "quote": "2 gear tune"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   5
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

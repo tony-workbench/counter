@@ -1,0 +1,27 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "wheel truing",
+    "part": 4,
+    "quantity": 2,
+    "quote": "the wobbles straightened out of 2 wheels"
+   },
+   {
+    "item": "brake service",
+    "part": 5,
+    "quantity": 2,
+    "quote": "the brakes thoroughly checked and adjusted on 2 bikes"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   2,
+   3,
+   6
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

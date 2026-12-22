@@ -1,0 +1,31 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "weed clearing",
+    "part": 2,
+    "quantity": 6,
+    "quote": "the weeds pulled in 6 flower beds"
+   },
+   {
+    "item": "hedge trimming",
+    "part": 3,
+    "quantity": 3,
+    "quote": "3 hedges cut back"
+   },
+   {
+    "item": "leaf collection",
+    "part": 3,
+    "quantity": 6,
+    "quote": "6 bags of leaves hauled away"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   4
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

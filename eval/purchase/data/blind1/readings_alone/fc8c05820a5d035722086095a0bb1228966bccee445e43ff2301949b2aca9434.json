@@ -1,0 +1,8 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "approve": true,
+  "total_minor": 18050
+ },
+ "task": "alone_seller"
+}

@@ -1,0 +1,215 @@
+/* The two-sided pages: the recorded purchase on the home page and the live page. Builds on app.css.
+   Three colors carry the meaning: blue is the buyer, green is the shop, amber is a person deciding.
+   Buttons keep the one fill of app.css; a side is told by its coloured edge and name, and only a person's own yes is amber. */
+:root {
+  --buyer: #1f5f8b; --buyer-bg: #e6f0f7; --shop: #1e6b3a; --shop-bg: #e5f2e9;
+  --person: #7a4a00; --person-bg: #fdefc8; --person-line: #e0a100;
+  --on: #ffffff;      /* text on a button or mark filled with one of the three colors */
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --buyer: #9cc8ee; --buyer-bg: #15293b; --shop: #7fd6a0; --shop-bg: #173423;
+    --person: #ffc766; --person-bg: #3a2a08; --person-line: #b98a1f;
+    --on: #16150f;
+  }
+}
+/* the header, the page width and the title come from app.css, the same as on every other page */
+.ico { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.nowrap { white-space: nowrap; }
+[hidden] { display: none !important; }
+
+/* ---------------------------------------------------------------- home: the one message */
+.home h1 em { font-style: normal; color: var(--person); background: linear-gradient(transparent 62%, var(--person-bg) 62%); }
+
+/* ---------------------------------------------------------------- the stages of the purchase */
+.stages { list-style: none; display: flex; margin: 0 0 var(--s-2); padding: 0; }
+.stages li { flex: 1 1 0; min-width: 0; position: relative; }
+.stages li + li::before { content: ""; position: absolute; top: 9px; right: 50%; width: 100%; height: 2px; background: var(--line); }
+.stages li:has(button.done) + li:has(button.done)::before { background: var(--ink); }
+.stages button { position: relative; width: 100%; min-height: 44px; padding: 0 var(--s-1); border-radius: 0; border: 0; background: none; color: var(--muted); display: flex;
+  flex-direction: column; align-items: center; justify-content: flex-start; gap: var(--s-1); font-size: var(--t1); font-weight: 600; }
+.stages .dot { width: 12px; height: 12px; margin-top: var(--s-1); border-radius: 50%; background: var(--bg); border: 2px solid var(--line); z-index: 1; }
+.stages button.done { color: var(--ink); }
+.stages button.done .dot { background: var(--ink); border-color: var(--ink); }
+.stages button[aria-current] .dot { box-shadow: 0 0 0 4px var(--person-bg), 0 0 0 5px var(--person-line); }
+.stages button:disabled { opacity: 1; }
+
+/* ---------------------------------------------------------------- the step line and its buttons */
+.stepbar { display: flex; align-items: center; gap: var(--s-3); padding: var(--s-2) 0; position: sticky; top: var(--head-h); z-index: 4; background: var(--bg); }
+.stepbar #step { flex: 1; min-width: 0; margin: 0; font-size: var(--t4); font-weight: 700; line-height: 1.25; }
+.controls { display: flex; gap: var(--s-2); }
+.controls button { min-width: 72px; justify-content: center; padding: var(--s-2) var(--s-3); }
+
+/* ---------------------------------------------------------------- the two sides and the deal between them */
+.stage { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) minmax(0, 1fr); gap: 0; align-items: stretch;
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--r-lg); overflow: hidden; }
+.side { padding: var(--s-4) var(--s-4) var(--s-4); display: flex; flex-direction: column; gap: var(--s-2); min-width: 0; transition: background-color .3s; }
+.side h2 { margin: 0; font-size: var(--t5); }
+.side.buyer h2 { color: var(--buyer); }
+.side.shop h2 { color: var(--shop); }
+.side.buyer.active { background: var(--buyer-bg); }
+.side.shop.active { background: var(--shop-bg); }
+.actors { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+.actor { display: inline-flex; align-items: center; gap: var(--s-1); padding: var(--s-1) var(--s-2) var(--s-1) var(--s-2); border-radius: var(--r-pill); border: 1px solid var(--line); background: var(--panel);
+  color: var(--muted); font-size: var(--t1); font-weight: 600; transition: background-color .3s, color .3s; }
+.buyer .actor.agent.lit { background: var(--buyer); border-color: var(--buyer); color: var(--on); }
+.shop .actor.agent.lit { background: var(--shop); border-color: var(--shop); color: var(--on); }
+.actor.person.lit { background: var(--person-bg); border-color: var(--person-line); color: var(--person); }
+.private { border: 1.5px dashed color-mix(in srgb, var(--muted) 55%, transparent); border-radius: var(--r-md); padding: var(--s-2) var(--s-3) var(--s-2); background: color-mix(in srgb, var(--panel) 72%, transparent); flex: 1; }
+.private h3 { display: flex; align-items: center; gap: var(--s-2); margin: 0 0 var(--s-2); font-size: var(--t1); font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.facts { list-style: none; margin: 0; padding: 0; font-size: var(--t2); color: var(--muted); }
+.facts strong { color: var(--ink); }
+.checks { list-style: none; margin: var(--s-2) 0 0; padding: 0; display: grid; gap: var(--s-2); }
+.check { display: grid; gap: var(--s-1); font-size: var(--t2); line-height: 1.35; }
+.check .tool { font-size: var(--t1); font-weight: 700; letter-spacing: .02em; }
+.buyer .check .tool { color: var(--buyer); }
+.shop .check .tool { color: var(--shop); }
+.meter { position: relative; height: 12px; border-radius: var(--r-pill); background: var(--line); }
+.meter .fill { position: absolute; inset: 0 auto 0 0; border-radius: var(--r-pill); background: var(--ok); }
+.meter.over .fill { background: var(--bad); }
+.meter .limit { position: absolute; top: -4px; bottom: -4px; width: 3px; transform: translateX(-1px); background: var(--ink); border-radius: var(--r-sm); }
+.blind { display: flex; align-items: center; gap: var(--s-2); margin: 0; font-size: var(--t1); color: var(--muted); }
+.decision:empty { display: none; }
+.stamp { display: flex; align-items: center; gap: var(--s-2); margin: 0; padding: var(--s-2) var(--s-3); border-radius: var(--r-md); font-weight: 700; font-size: var(--t2); line-height: 1.25; color: var(--person); }
+.stamp > span { flex: 1; min-width: 0; text-wrap: balance; }
+.stamp.wait { border: 2px dashed var(--person-line); background: var(--panel); }
+
+.thread { border-left: 1px solid var(--line); border-right: 1px solid var(--line); background: var(--soft); min-width: 0; display: flex; flex-direction: column; }
+.thread h2 { margin: 0; padding: var(--s-3) var(--s-4) var(--s-2); border-bottom: 1px solid var(--line); font-size: var(--t1); font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; text-align: center; }
+.msgs { list-style: none; margin: 0; padding: var(--s-2) var(--s-4) var(--s-4); display: flex; flex-direction: column; gap: var(--s-2); overflow-y: auto; height: 400px; scroll-behavior: smooth; }
+.msgs .quiet { color: var(--muted); font-size: var(--t2); text-align: center; margin-top: var(--s-4); }
+.msg { flex: none; max-width: 86%; padding: var(--s-2) var(--s-2); border-radius: var(--r-md); background: var(--panel); border: 1px solid var(--line); font-size: var(--t2); min-width: 0; }
+.msg.from-buyer { align-self: flex-start; border-left: 4px solid var(--buyer); }
+.msg.from-shop { align-self: flex-end; border-right: 4px solid var(--shop); }
+.msg .head { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s-1) var(--s-2); }
+.msg .who { font-size: var(--t1); font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+.msg.from-buyer .who { color: var(--buyer); }
+.msg.from-shop .who { color: var(--shop); }
+.msg .label { font-weight: 600; }
+.msg .big { margin-left: auto; font-weight: 700; font-variant-numeric: tabular-nums; }
+.msg .text { margin: var(--s-1) 0 0; overflow-wrap: anywhere; }
+.msg .tag, .msg .by { display: flex; align-items: center; gap: var(--s-1); margin: var(--s-1) 0 0; font-size: var(--t1); color: var(--muted); }
+.msg .by { color: var(--person); font-weight: 700; background: var(--person-bg); border: 1.5px solid var(--person-line); border-radius: var(--r-md); padding: var(--s-1) var(--s-2); width: fit-content; }
+.msg .ico { width: 15px; height: 15px; }
+.lines { width: 100%; margin-top: var(--s-1); font-size: var(--t1); }
+.lines th, .lines td { padding: var(--s-1) 0; border: 0; font-weight: 400; color: var(--ink); white-space: normal; }
+.lines .how { color: var(--muted); padding: var(--s-1) var(--s-2); }
+.lines .amt { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.lines .sum th, .lines .sum td { color: var(--muted); }
+.slots { display: flex; flex-wrap: wrap; gap: var(--s-1); margin-top: var(--s-1); }
+.slot { padding: var(--s-1) var(--s-2); border-radius: var(--r-pill); border: 1px solid var(--line); background: var(--bg); font-size: var(--t1); white-space: nowrap; }
+.slot.picked { border-color: var(--person-line); background: var(--person-bg); color: var(--person); font-weight: 700; }
+/* in the replay only the step's own messages are opened up; what came before stays as one quiet line each */
+.replay .msg:not(.now) { color: var(--muted); padding: var(--s-1) var(--s-2); }
+.replay .msg:not(.now) .lines, .replay .msg:not(.now) .tag, .replay .msg:not(.now) .by, .replay .msg:not(.now) .slots { display: none; }
+.replay .msg:not(.now) .text { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.replay .msg.now { padding: var(--s-2) var(--s-3); font-size: var(--t2); border-color: var(--edge); }
+.replay .msg.now .big { font-size: var(--t5); line-height: 1.1; }
+.replay .msg.now .lines { font-size: var(--t2); }
+.msg.enter.from-buyer { animation: from-left .45s cubic-bezier(.2, .8, .2, 1) both; }
+.msg.enter.from-shop { animation: from-right .45s cubic-bezier(.2, .8, .2, 1) both; }
+@keyframes from-left { from { opacity: 0; transform: translateX(-70px); } }
+@keyframes from-right { from { opacity: 0; transform: translateX(70px); } }
+
+.source { color: var(--muted); font-size: var(--t1); margin: var(--s-2) 0 0; }
+.more { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-5); margin: var(--s-5) 0 var(--s-6); padding-top: var(--s-4); border-top: 1px solid var(--line); }
+.more a { color: var(--muted); font-size: var(--t2); padding: var(--s-2) 0; }
+.more a { display: inline-flex; align-items: center; min-height: 44px; }
+.more a:hover { color: var(--ink); }
+.replay:not(.ready) .stage, .replay:not(.ready) .controls { visibility: hidden; }
+
+/* ---------------------------------------------------------------- one column on a phone */
+@media (max-width: 820px) {
+  .stages { margin-bottom: var(--s-1); }
+  .stages .name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .stepbar { flex-wrap: wrap; gap: var(--s-2) var(--s-2); padding: var(--s-2) var(--s-4); margin: 0 calc(-1 * var(--s-4)); border-bottom: 1px solid var(--line); }
+  .stepbar #step { flex: 1 0 100%; font-size: var(--t3); min-height: 2.5em; }
+  .stage { grid-template-columns: minmax(0, 1fr); margin-top: var(--s-2); }
+  .thread { order: -1; border: 0; border-bottom: 1px solid var(--line); }
+  .msgs { height: 236px; }
+  .side.active { order: 0; }
+  .side { order: 1; }
+  .side { padding: var(--s-3) var(--s-4); }
+  .side + .side, .thread + .side { border-top: 1px solid var(--line); }
+  .home .side:not(.active) .actors, .home .side:not(.active) .checks, .home .side:not(.active) .decision { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .msg.enter { animation: none; }
+  .msgs { scroll-behavior: auto; }
+  .side, .actor { transition: none; }
+}
+
+/* ---------------------------------------------------------------- the live page: both sides of one real deal */
+.nextbar { position: sticky; top: calc(var(--head-h) + var(--s-2)); z-index: 4; display: flex; align-items: center; gap: var(--s-3); padding: var(--s-2) var(--s-4); margin-bottom: var(--s-4); border-radius: var(--r-lg);
+  background: var(--person-bg); border: 2px solid var(--person-line); color: var(--person); }
+.nextbar p { flex: 1; margin: 0; font-size: var(--t4); font-weight: 700; line-height: 1.25; }
+.nextbar button { white-space: nowrap; }
+.live .stage { align-items: start; overflow: visible; }
+.live .side { gap: var(--s-3); }
+.live .side.turn.buyer { background: var(--buyer-bg); }
+.live .side.turn.shop { background: var(--shop-bg); }
+.live .side.buyer { border-radius: var(--r-lg) 0 0 var(--r-lg); border-left: 4px solid var(--buyer); }
+.live .side.shop { border-radius: 0 var(--r-lg) var(--r-lg) 0; border-left: 4px solid var(--shop); }
+.live .thread { align-self: stretch; }
+.live .msgs { height: auto; min-height: 300px; max-height: 72vh; }
+.live .msg { max-width: 92%; }
+.live .side h3 { margin: 0 0 var(--s-1); font-size: var(--t2); }
+.live .side form, .live .side .block { display: grid; gap: var(--s-2); }
+.live .side label { margin: var(--s-1) 0 0; }
+.live .side button { justify-content: center; }
+/* the one amber fill on the page: the person's own approval */
+.live .side button.yes { background: var(--person); border-color: var(--person); color: var(--on); }
+.live .wantrow { display: grid; grid-template-columns: minmax(0, 1fr) 76px; gap: var(--s-2); }
+.live .sheet { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1fr); gap: var(--s-2); align-items: end; }
+.live .sheet span { font-size: var(--t1); font-weight: 600; color: var(--muted); }
+.live .code { font: 600 var(--t2) ui-monospace, SFMono-Regular, Menlo, monospace; padding: var(--s-2) var(--s-2); border-radius: var(--r-md); background: var(--panel); border: 1px solid var(--line);
+  overflow-wrap: anywhere; white-space: normal; }
+.live .draft { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r-md); padding: var(--s-2) var(--s-2); display: grid; gap: var(--s-2); }
+.live .draft .msg { max-width: none; align-self: stretch; list-style: none; }
+.live .draft ul { list-style: none; margin: 0; padding: 0; }
+.live .why { margin: 0; font-size: var(--t2); color: var(--muted); }
+.live .private { flex: none; }
+.live .private .checks { margin-top: 0; }
+.live .view { display: flex; justify-content: center; gap: 0; padding: var(--s-2) var(--s-4) 0; }
+.live .view button { min-height: 44px; padding: var(--s-1) var(--s-4); font-size: var(--t2); background: var(--panel); color: var(--ink); border-color: var(--line); border-radius: 0; }
+.live .view button:first-child { border-radius: var(--r-md) 0 0 var(--r-md); }
+.live .view button:last-child { border-radius: 0 var(--r-md) var(--r-md) 0; border-left: 0; }
+.live .view button[aria-pressed=true] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.live .seen { margin: 0; padding: var(--s-2) var(--s-4) var(--s-3); font-size: var(--t1); color: var(--muted); text-align: center; }
+.live .slotpick { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+.live .over { display: flex; justify-content: flex-end; margin-top: var(--s-2); }
+.live .over button { border: 0; background: none; color: var(--muted); font-weight: 400; text-decoration: underline; }
+@media (max-width: 820px) {
+  .live .side.buyer, .live .side.shop, .live .thread { border-radius: 0; }
+  .live .stage > :first-child { border-radius: var(--r-lg) var(--r-lg) 0 0; }
+  .live .stage > :last-child { border-radius: 0 0 var(--r-lg) var(--r-lg); }
+  /* no reordering here: live.js puts the three parts in the order they are shown, so Tab follows the eye */
+  .live .thread, .live .side, .live .side.turn { order: 0; }
+  .live .thread { border-top: 1px solid var(--line); border-bottom: 0; }
+  .live .msgs { height: auto; max-height: none; min-height: 120px; }
+  .nextbar { margin: 0 calc(-1 * var(--s-2)) var(--s-3); padding: var(--s-2) var(--s-2); }
+  .nextbar p { font-size: var(--t3); }
+}
+
+/* the live page: chips, the buyer's other checks, the question box */
+.live .check .route { margin: 0; }
+.live .check .open strong { color: var(--warn); }
+.live .side textarea { min-height: 84px; }
+.live .askshop { border-top: 1px solid var(--line); padding-top: var(--s-2); }
+.morechecks { border-top: 1px solid var(--line); padding-top: var(--s-2); }
+.morechecks > summary { color: var(--ink); font-size: var(--t2); }
+.morechecks .morecheck { display: grid; gap: var(--s-2); margin-top: var(--s-2); }
+.live .side .morecheck > button.secondary { justify-content: flex-start; font-weight: 400; border-color: var(--line); color: var(--ink); background: var(--panel); }
+.live .side .morecheck > button[aria-expanded=true] { font-weight: 700; }
+.live .side .morecheck form { padding: var(--s-2) var(--s-2); border: 1px solid var(--line); border-radius: var(--r-md); background: var(--panel); }
+.live .side label.tick { display: flex; }
+
+/* the home page opens on the finished purchase: what it came to, big */
+.outcome { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s-1) var(--s-4); margin: 0 0 var(--s-3); color: var(--muted); font-size: var(--t2); }
+.outcome strong { font-family: var(--font-display); font-weight: 800; font-size: clamp(24px, 3vw, 30px); line-height: 1; letter-spacing: -.02em; color: var(--ink); font-variant-numeric: tabular-nums; }
+.outcome .how { font-size: var(--t4); font-weight: 700; color: var(--ink); }
+.home h1 { margin: var(--s-4) 0 var(--s-3); }
+.home main > .lead { margin-bottom: var(--s-6); }
+.live h1 { margin: var(--s-4) 0 var(--s-6); }      /* the hint bar starts clear of the coloured top */
+@media (min-width: 1081px) { .live img.art { width: 104px; height: 104px; top: calc(var(--head-h) - var(--s-2)); } }

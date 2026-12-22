@@ -1,0 +1,22 @@
+{
+ "frozen_on": "2026-12-13",
+ "rule_version": "fineprint-rules-1.1.0",
+ "rule_files_sha256": {
+  "counter/fineprint/rules.py": "7e75128e707f9789efb0219622fc2221c0b2cc5009a83ebe9c84c4bcff788726",
+  "counter/fineprint/engine.py": "fc781a824d4d07804205ce5671de4de869729f200f50a6cde26ab6914f0b9fec",
+  "counter/fineprint/textdoc.py": "d937b5bf53570cef7c59442c772335b311e743f118fc069df9b5c6683a20a8ee"
+ },
+ "heldout_sentences_sha256": "fbd4a7d41555d5d8e651987856d82bd0f98cd75b948decabb24e48f67723941d",
+ "real_labels_sha256": "4e98116f669680f83833d26e8e795d2bab38b7c12d3bd82ee5b8d916c4966ecf",
+ "statement": "The clause rules (rules.py, engine.py, textdoc.py) were frozen at these digests before the held-out set was first run and before the real-document labels were scored. Verbatim copies are kept in eval/fineprint/heldout/frozen_rules/ and run.py scores the held-out set with them, after checking their digests, so the published held-out numbers are always those of the frozen rules. Neither set is used to tune rules; a held-out miss stays a miss until a new held-out set is written after a rule change.",
+ "order": [
+  "P4.7 negation-exception rule and amounts-in-words reading added (development work, tested on the development set and unit tests)",
+  "rule logic frozen",
+  "real-document labels written from the text",
+  "real labels scored (misses listed, not tuned)",
+  "held-out sentences written",
+  "RULE_VERSION string changed to fineprint-rules-1.1.0 (no logic change); digests above recorded",
+  "held-out set scored",
+  "after held-out scoring: a development-set injection case (a price sentence 'will not increase ..., other than ...') failed because negated price sentences never reached the classifier; the price trigger was widened (rules.py) and RULE_VERSION set to fineprint-rules-1.1.1. Held-out numbers stay scored with the frozen copies in frozen_rules/, so this change does not move them; the current rules' result on the held-out set is reported separately as no longer held-out."
+ ]
+}

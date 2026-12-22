@@ -1,0 +1,31 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "full safety check",
+    "part": 2,
+    "quantity": 3,
+    "quote": "3 full safety check services"
+   },
+   {
+    "item": "gear tune",
+    "part": 3,
+    "quantity": 4,
+    "quote": "4 gear tune services"
+   },
+   {
+    "item": "wheel truing",
+    "part": 4,
+    "quantity": 2,
+    "quote": "2 wheel truing services"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   5
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

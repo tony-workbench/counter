@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Counter — two agents work one purchase, people decide</title>
+<meta name="description" content="A program that runs on your own computer: a buyer's agent and a shop's agent work one purchase, and people make every decision.">
+<link rel="icon" type="image/svg+xml" href="/assets/counter.svg">
+<link rel="stylesheet" href="/assets/app.css">
+<link rel="stylesheet" href="/assets/counter.css">
+</head>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
+  <h1>Two agents work one purchase. <em>People make the decisions.</em></h1>
+  <p class="lead">A program that runs on your own computer.</p>
+  <section id="replay" class="replay" aria-label="One recorded purchase, step by step">
+    <p class="outcome" id="outcome"></p>
+    <ol class="stages" id="stages" aria-label="Stages of the purchase"></ol>
+    <div class="stepbar">
+      <p id="step" aria-live="polite">Loading the recorded purchase</p>
+      <p id="count" class="sr-only"></p>
+      <div class="controls">
+        <button type="button" class="secondary" id="back" aria-label="Back one step" aria-keyshortcuts="ArrowLeft">Back</button>
+        <button type="button" id="play" aria-pressed="false">Play it step by step</button>
+        <button type="button" class="secondary" id="next" aria-label="Next step" aria-keyshortcuts="ArrowRight">Next</button>
+      </div>
+    </div>
+    <div class="stage">
+      <section class="side buyer" id="side-buyer" aria-labelledby="buyer-h">
+        <h2 id="buyer-h">Buyer</h2>
+        <div class="actors">
+          <span class="actor person"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>Buyer</span>
+          <span class="actor agent"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 8V4"/><circle cx="12" cy="3.5" r="1"/><path d="M9.5 13v1.5M14.5 13v1.5"/></svg>Buyer's agent</span>
+        </div>
+        <div class="private">
+          <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Only the buyer sees</h3>
+          <ul class="facts" id="buyer-facts"></ul>
+          <ul class="checks" id="buyer-checks"></ul>
+        </div>
+        <p class="blind"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.6 6.2A9.7 9.7 0 0 1 12 6c5 0 8.5 4 9.5 6a13 13 0 0 1-2.7 3.4M6.3 7.7A13 13 0 0 0 2.5 12c1 2 4.5 6 9.5 6 1.3 0 2.5-.3 3.6-.7"/></svg>Never sees the shop's lowest prices</p>
+        <div class="decision" id="buyer-decision"></div>
+      </section>
+      <section class="thread" aria-labelledby="deal-h">
+        <h2 id="deal-h">The deal both sides see</h2>
+        <ol class="msgs" id="thread" tabindex="0" aria-labelledby="deal-h"></ol>
+      </section>
+      <section class="side shop" id="side-shop" aria-labelledby="shop-h">
+        <h2 id="shop-h">Shop</h2>
+        <div class="actors">
+          <span class="actor person"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>Owner</span>
+          <span class="actor agent"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 8V4"/><circle cx="12" cy="3.5" r="1"/><path d="M9.5 13v1.5M14.5 13v1.5"/></svg>Shop's agent</span>
+        </div>
+        <div class="private">
+          <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Only the shop sees</h3>
+          <ul class="facts" id="shop-facts"></ul>
+          <ul class="checks" id="shop-checks"></ul>
+        </div>
+        <p class="blind" id="shop-blind"></p>
+        <div class="decision" id="shop-decision"></div>
+      </section>
+    </div>
+    <p class="source" id="source"></p>
+  </section>
+  <nav class="more" aria-label="More">
+    <a href="/tools/">The tools</a>
+    <a href="/under-the-hood/">Under the hood</a>
+    <a href="/measured/">How it was measured</a>
+  </nav>
+</main>
+<script src="/assets/app.js"></script>
+<script src="/assets/counter.js"></script>
+</body>
+</html>

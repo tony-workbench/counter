@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tools — which tool reads what you have | Counter</title>
+<meta name="description" content="Paste a quote, a contract, an order or a label and pick the tool that reads it.">
+<link rel="icon" type="image/svg+xml" href="/assets/counter.svg">
+<link rel="stylesheet" href="/assets/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
+  <section class="intro" aria-labelledby="ask-h">
+    <h1 id="ask-h">What do you have?</h1>
+    <p class="lead">Paste it and pick the tool.</p>
+    <form id="capture" class="panel">
+      <label for="paste">What you have</label>
+      <textarea id="paste" name="paste" placeholder="An order email, a quote, a contract, a store's policy, a product label"></textarea>
+      <div class="go-row"><button type="submit">Which tool?</button></div>
+    </form>
+    <div id="route" aria-live="polite"></div>
+  </section>
+  <section aria-labelledby="tools-h">
+    <h2 id="tools-h">The five buyer tools</h2>
+    <ul class="tools">
+      <li><a href="/haggle/"><span class="pic"><img src="/assets/haggle.svg" alt="" width="190" height="190"></span><strong>Haggle</strong></a><span>Is this quote within my budget?</span></li>
+      <li><a href="/fineprint/"><span class="pic"><img src="/assets/fineprint.svg" alt="" width="190" height="190"></span><strong>Fine Print</strong></a><span>What is hiding in this contract?</span></li>
+      <li><a href="/policybook/"><span class="pic"><img src="/assets/policybook.svg" alt="" width="190" height="190"></span><strong>Store Policy Book</strong></a><span>What is this store's return rule on the day I bought?</span></li>
+      <li><a href="/returnby/"><span class="pic"><img src="/assets/returnby.svg" alt="" width="190" height="190"></span><strong>Return By</strong></a><span>Until when can I still return it?</span></li>
+      <li><a href="/recallcheck/"><span class="pic"><img src="/assets/recallcheck.svg" alt="" width="190" height="190"></span><strong>Recall Check</strong></a><span>Does a recall notice I entered match my label?</span></li>
+    </ul>
+    <p class="muted">A result passes a few fields to the next tool only after your yes, on <a href="/dossier/">Your purchases and links</a>.</p>
+  </section>
+  <section id="home" class="when-empty" aria-labelledby="home-h">
+    <h2 id="home-h">Your to-do list</h2>
+    <div class="grid two">
+      <div class="panel" id="today-box"><h3>To handle today</h3><ul class="plain" id="today"><li class="muted">Reading your to-do list</li></ul></div>
+      <div class="panel" id="handled-box"><h3>Already handled</h3><ul class="plain" id="handled"></ul></div>
+    </div>
+  </section>
+</main>
+<script src="/assets/app.js"></script>
+<script src="/assets/home.js"></script>
+</body>
+</html>

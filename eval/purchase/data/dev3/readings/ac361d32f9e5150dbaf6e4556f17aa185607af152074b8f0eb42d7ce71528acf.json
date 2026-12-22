@@ -1,0 +1,19 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "poster print",
+    "part": 1,
+    "quantity": 1,
+    "quote": "1 big wall poster printed up"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   2,
+   3
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

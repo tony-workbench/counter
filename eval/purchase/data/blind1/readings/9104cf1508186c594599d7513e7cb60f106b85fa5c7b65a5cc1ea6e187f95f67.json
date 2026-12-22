@@ -1,0 +1,12 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "answers": [
+   {
+    "item": "gear tune",
+    "n": 1
+   }
+  ]
+ },
+ "task": "quotedesk_confirm_items"
+}

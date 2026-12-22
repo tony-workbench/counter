@@ -1,0 +1,28 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "gutter clearing",
+    "part": 4,
+    "quantity": 2,
+    "quote": "clean all the leaves out of 2 gutters"
+   },
+   {
+    "item": "weed clearing",
+    "part": 5,
+    "quantity": 2,
+    "quote": "pull all the weeds out of two beds"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   2,
+   3,
+   6,
+   7
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

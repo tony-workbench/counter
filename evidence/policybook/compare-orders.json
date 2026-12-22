@@ -1,0 +1,29 @@
+{
+ "batch": "compare-orders",
+ "dataset_version": "policybook-synthetic-150-v2",
+ "denominator": 300,
+ "failures": [],
+ "generated_by": "eval/policybook/run.py",
+ "measured": {
+  "baseline_exact": 21,
+  "orders": 300,
+  "policybook_exact": 234,
+  "policybook_no_date": 66,
+  "policybook_wrong": 0,
+  "truth_has_date": 234
+ },
+ "met": {
+  "better_than_baseline": true,
+  "policybook_wrong": true
+ },
+ "notes": "Orders whose store has no dated policy, or no stated return window, have no date to compare; the program gives none for them.",
+ "product": "policybook",
+ "rule_version": "policybook-rules-2026.12.2",
+ "sample_source": "synthetic pages written by eval/policybook/gen.py, seed 20261213",
+ "simulated_model": false,
+ "targets": {
+  "better_than_baseline": "more right dates than the flat rule",
+  "policybook_wrong": "no wrong date"
+ },
+ "undecidable": 66
+}

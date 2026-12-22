@@ -1,0 +1,1509 @@
+{
+ "batch": "eval-200",
+ "stages": [
+  "input",
+  "extraction",
+  "evidence",
+  "rule",
+  "display"
+ ],
+ "note": "Every failed order of both passes, each with all five stages.",
+ "traces": [
+  {
+   "rules": "pasted_text",
+   "id": "rb-plai-001",
+   "class": "plain",
+   "template": "cross-year-example",
+   "stage": "rule",
+   "stages": {
+    "input": {
+     "id": "rb-plai-001",
+     "format": "paste",
+     "redacted": "From: Maple Row Kitchen Orders <orders@maple-row.example>\nDate: Sun, 20 Dec 2026 12:05:00 -0800\nSubject: Update on your order [order]\n\nMaple Row Kitchen\nOrder #[order]\nOrder date: December 14, 2026\nShip to: Oakland, CA [zip], United States\n\nDelivered Sunday, December 20\n  1 x Cast iron skillet (cookware) - $48.00\n\nThank you for shopping with us. This is a fictional evaluation email.\n"
+    },
+    "extraction": {
+     "merchant_id": "maple-row",
+     "order_date": "2026-12-14",
+     "membership": null,
+     "items": [
+      {
+       "title": "Cast iron skillet",
+       "delivered_on": "2026-12-20",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      }
+     ]
+    },
+    "evidence": {
+     "envelope_problems": [],
+     "unverified": []
+    },
+    "rule": [
+     {
+      "title": "Cast iron skillet",
+      "status": "open",
+      "final_action": "deliver",
+      "last_date": "2027-01-19",
+      "certainty": "conservative",
+      "policy_version": "2026-08-01"
+     }
+    ],
+    "display": [
+     {
+      "line_id": "L1",
+      "title": "Cast iron skillet",
+      "answer": "Yes: must arrive at the merchant by 2027-01-19 (conservative, not a confirmed deadline)."
+     }
+    ],
+    "error": null
+   }
+  },
+  {
+   "rules": "pasted_text",
+   "id": "rb-plai-002",
+   "class": "plain",
+   "template": "plain-maple-row-1item",
+   "stage": "rule",
+   "stages": {
+    "input": {
+     "id": "rb-plai-002",
+     "format": "paste",
+     "redacted": "From: Maple Row Kitchen Orders <orders@maple-row.example>\nDate: Mon, 30 Nov 2026 17:36:00 -0500\nSubject: Update on your order [order]\n\nMaple Row Kitchen\nOrder #[order]\nOrder date: November 24, 2026\nShip to: Boston, MA [zip], United States\n\nDelivered Monday, November 30, 2026\n  1 x Maple granola (food) - $12.50\n\nThank you for shopping with us. This is a fictional evaluation email.\n"
+    },
+    "extraction": {
+     "merchant_id": "maple-row",
+     "order_date": "2026-11-24",
+     "membership": null,
+     "items": [
+      {
+       "title": "Maple granola",
+       "delivered_on": "2026-11-30",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      }
+     ]
+    },
+    "evidence": {
+     "envelope_problems": [],
+     "unverified": []
+    },
+    "rule": [
+     {
+      "title": "Maple granola",
+      "status": "open",
+      "final_action": "deliver",
+      "last_date": "2026-12-30",
+      "certainty": "conservative",
+      "policy_version": "2026-08-01"
+     }
+    ],
+    "display": [
+     {
+      "line_id": "L1",
+      "title": "Maple granola",
+      "answer": "Yes: must arrive at the merchant by 2026-12-30 (conservative, not a confirmed deadline)."
+     }
+    ],
+    "error": null
+   }
+  },
+  {
+   "rules": "pasted_text",
+   "id": "rb-plai-010",
+   "class": "plain",
+   "template": "plain-maple-row-1item",
+   "stage": "rule",
+   "stages": {
+    "input": {
+     "id": "rb-plai-010",
+     "format": "paste",
+     "redacted": "From: Maple Row Kitchen Orders <orders@maple-row.example>\nDate: Tue, 06 Oct 2026 13:49:00 -0500\nSubject: Update on your order [order]\n\nMaple Row Kitchen\nOrder #[order]\nOrder date: October 2, 2026\nShip to: Brooklyn, NY [zip], United States\n\nDelivered Tuesday, October 6, 2026\n  1 x Walnut cutting board (cookware) - $35.00\n\nThank you for shopping with us. This is a fictional evaluation email.\n"
+    },
+    "extraction": {
+     "merchant_id": "maple-row",
+     "order_date": "2026-10-02",
+     "membership": null,
+     "items": [
+      {
+       "title": "Walnut cutting board",
+       "delivered_on": "2026-10-06",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      }
+     ]
+    },
+    "evidence": {
+     "envelope_problems": [],
+     "unverified": []
+    },
+    "rule": [
+     {
+      "title": "Walnut cutting board",
+      "status": "open",
+      "final_action": "deliver",
+      "last_date": "2026-11-05",
+      "certainty": "conservative",
+      "policy_version": "2026-08-01"
+     }
+    ],
+    "display": [
+     {
+      "line_id": "L1",
+      "title": "Walnut cutting board",
+      "answer": "Yes: must arrive at the merchant by 2026-11-05 (conservative, not a confirmed deadline)."
+     }
+    ],
+    "error": null
+   }
+  },
+  {
+   "rules": "pasted_text",
+   "id": "rb-plai-018",
+   "class": "plain",
+   "template": "plain-maple-row-2item",
+   "stage": "rule",
+   "stages": {
+    "input": {
+     "id": "rb-plai-018",
+     "format": "paste",
+     "redacted": "From: Maple Row Kitchen Orders <orders@maple-row.example>\nDate: Fri, 02 Oct 2026 09:50:00 -0500\nSubject: Update on your order [order]\n\nMaple Row Kitchen\nOrder #[order]\nOrder date: September 25, 2026\nShip to: Brooklyn, NY [zip], United States\n\nDelivered Friday, October 2, 2026\n  1 x Walnut cutting board (cookware) - $35.00\n  1 x Maple granola (food) - $12.50\n\nThank you for shopping with us. This is a fictional evaluation email.\n"
+    },
+    "extraction": {
+     "merchant_id": "maple-row",
+     "order_date": "2026-09-25",
+     "membership": null,
+     "items": [
+      {
+       "title": "Walnut cutting board",
+       "delivered_on": "2026-10-02",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      },
+      {
+       "title": "Maple granola",
+       "delivered_on": "2026-10-02",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      }
+     ]
+    },
+    "evidence": {
+     "envelope_problems": [],
+     "unverified": []
+    },
+    "rule": [
+     {
+      "title": "Walnut cutting board",
+      "status": "open",
+      "final_action": "deliver",
+      "last_date": "2026-11-01",
+      "certainty": "conservative",
+      "policy_version": "2026-08-01"
+     },
+     {
+      "title": "Maple granola",
+      "status": "open",
+      "final_action": "deliver",
+      "last_date": "2026-11-01",
+      "certainty": "conservative",
+      "policy_version": "2026-08-01"
+     }
+    ],
+    "display": [
+     {
+      "line_id": "L1",
+      "title": "Walnut cutting board",
+      "answer": "Yes: must arrive at the merchant by 2026-11-01 (conservative, not a confirmed deadline)."
+     },
+     {
+      "line_id": "L2",
+      "title": "Maple granola",
+      "answer": "Yes: must arrive at the merchant by 2026-11-01 (conservative, not a confirmed deadline)."
+     }
+    ],
+    "error": null
+   }
+  },
+  {
+   "rules": "pasted_text",
+   "id": "rb-plai-026",
+   "class": "plain",
+   "template": "plain-maple-row-2item-stamp",
+   "stage": "rule",
+   "stages": {
+    "input": {
+     "id": "rb-plai-026",
+     "format": "paste",
+     "redacted": "From: Maple Row Kitchen Orders <orders@maple-row.example>\nDate: Tue, 13 Oct 2026 19:31:00 -0600\nSubject: Update on your order [order]\n\nMaple Row Kitchen\nOrder #[order]\nOrder date: October 8, 2026\nShip to: Chicago, IL [zip], United States\n\nDelivered October 13, 2026 at 1:36 AM EST\n  1 x Maple granola (food) - $12.50\n  1 x Chef knife (cookware) - $64.00\n\nThank you for shopping with us. This is a fictional evaluation email.\n"
+    },
+    "extraction": {
+     "merchant_id": "maple-row",
+     "order_date": "2026-10-08",
+     "membership": null,
+     "items": [
+      {
+       "title": "Maple granola",
+       "delivered_on": "2026-10-13",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      },
+      {
+       "title": "Chef knife",
+       "delivered_on": "2026-10-13",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      }
+     ]
+    },
+    "evidence": {
+     "envelope_problems": [],
+     "unverified": []
+    },
+    "rule": [
+     {
+      "title": "Maple granola",
+      "status": "open",
+      "final_action": "deliver",
+      "last_date": "2026-11-12",
+      "certainty": "conservative",
+      "policy_version": "2026-08-01"
+     },
+     {
+      "title": "Chef knife",
+      "status": "open",
+      "final_action": "deliver",
+      "last_date": "2026-11-12",
+      "certainty": "conservative",
+      "policy_version": "2026-08-01"
+     }
+    ],
+    "display": [
+     {
+      "line_id": "L1",
+      "title": "Maple granola",
+      "answer": "Yes: must arrive at the merchant by 2026-11-12 (conservative, not a confirmed deadline)."
+     },
+     {
+      "line_id": "L2",
+      "title": "Chef knife",
+      "answer": "Yes: must arrive at the merchant by 2026-11-12 (conservative, not a confirmed deadline)."
+     }
+    ],
+    "error": null
+   }
+  },
+  {
+   "rules": "pasted_text",
+   "id": "rb-plai-034",
+   "class": "plain",
+   "template": "plain-maple-row-1item",
+   "stage": "rule",
+   "stages": {
+    "input": {
+     "id": "rb-plai-034",
+     "format": "eml",
+     "redacted": "From: Maple Row Kitchen Orders <orders@maple-row.example>\nDate: Sun, 01 Nov 2026 11:29:00 -0800\nSubject: Update on your order [order]\n\nMaple Row Kitchen\nOrder #[order]\nOrder date: October 25, 2026\nShip to: Portland, OR [zip], United States\n\nDelivered Sunday, November 1, 2026\n  1 x Cast iron skillet (cookware) - $48.00\n\nThank you for shopping with us. This is a fictional evaluation email.\n"
+    },
+    "extraction": {
+     "merchant_id": "maple-row",
+     "order_date": "2026-10-25",
+     "membership": null,
+     "items": [
+      {
+       "title": "Cast iron skillet",
+       "delivered_on": "2026-11-01",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      }
+     ]
+    },
+    "evidence": {
+     "envelope_problems": [],
+     "unverified": []
+    },
+    "rule": [
+     {
+      "title": "Cast iron skillet",
+      "status": "open",
+      "final_action": "deliver",
+      "last_date": "2026-12-01",
+      "certainty": "conservative",
+      "policy_version": "2026-08-01"
+     }
+    ],
+    "display": [
+     {
+      "line_id": "L1",
+      "title": "Cast iron skillet",
+      "answer": "Yes: must arrive at the merchant by 2026-12-01 (conservative, not a confirmed deadline)."
+     }
+    ],
+    "error": null
+   }
+  },
+  {
+   "rules": "pasted_text",
+   "id": "rb-plai-042",
+   "class": "plain",
+   "template": "plain-maple-row-1item",
+   "stage": "rule",
+   "stages": {
+    "input": {
+     "id": "rb-plai-042",
+     "format": "eml",
+     "redacted": "From: Maple Row Kitchen Orders <orders@maple-row.example>\nDate: Sun, 06 Dec 2026 20:57:00 -0500\nSubject: Update on your order [order]\n\nMaple Row Kitchen\nOrder #[order]\nOrder date: December 1, 2026\nShip to: Boston, MA [zip], United States\n\nDelivered Sunday, December 6, 2026\n  1 x Linen apron (kitchen textiles) - $22.00\n\nThank you for shopping with us. This is a fictional evaluation email.\n"
+    },
+    "extraction": {
+     "merchant_id": "maple-row",
+     "order_date": "2026-12-01",
+     "membership": null,
+     "items": [
+      {
+       "title": "Linen apron",
+       "delivered_on": "2026-12-06",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      }
+     ]
+    },
+    "evidence": {
+     "envelope_problems": [],
+     "unverified": []
+    },
+    "rule": [
+     {
+      "title": "Linen apron",
+      "status": "open",
+      "final_action": "deliver",
+      "last_date": "2027-01-05",
+      "certainty": "conservative",
+      "policy_version": "2026-08-01"
+     }
+    ],
+    "display": [
+     {
+      "line_id": "L1",
+      "title": "Linen apron",
+      "answer": "Yes: must arrive at the merchant by 2027-01-05 (conservative, not a confirmed deadline)."
+     }
+    ],
+    "error": null
+   }
+  },
+  {
+   "rules": "pasted_text",
+   "id": "rb-plai-050",
+   "class": "plain",
+   "template": "plain-maple-row-2item",
+   "stage": "rule",
+   "stages": {
+    "input": {
+     "id": "rb-plai-050",
+     "format": "paste",
+     "redacted": "From: Maple Row Kitchen Orders <orders@maple-row.example>\nDate: Thu, 08 Oct 2026 11:46:00 -0800\nSubject: Update on your order [order]\n\nMaple Row Kitchen\nOrder #[order]\nOrder date: October 2, 2026\nShip to: Oakland, CA [zip], United States\n\nDelivered Thursday, October 8, 2026\n  1 x Maple granola (food) - $12.50\n  1 x Chef knife (cookware) - $64.00\n\nThank you for shopping with us. This is a fictional evaluation email.\n"
+    },
+    "extraction": {
+     "merchant_id": "maple-row",
+     "order_date": "2026-10-02",
+     "membership": null,
+     "items": [
+      {
+       "title": "Maple granola",
+       "delivered_on": "2026-10-08",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      },
+      {
+       "title": "Chef knife",
+       "delivered_on": "2026-10-08",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      }
+     ]
+    },
+    "evidence": {
+     "envelope_problems": [],
+     "unverified": []
+    },
+    "rule": [
+     {
+      "title": "Maple granola",
+      "status": "open",
+      "final_action": "deliver",
+      "last_date": "2026-11-07",
+      "certainty": "conservative",
+      "policy_version": "2026-08-01"
+     },
+     {
+      "title": "Chef knife",
+      "status": "open",
+      "final_action": "deliver",
+      "last_date": "2026-11-07",
+      "certainty": "conservative",
+      "policy_version": "2026-08-01"
+     }
+    ],
+    "display": [
+     {
+      "line_id": "L1",
+      "title": "Maple granola",
+      "answer": "Yes: must arrive at the merchant by 2026-11-07 (conservative, not a confirmed deadline)."
+     },
+     {
+      "line_id": "L2",
+      "title": "Chef knife",
+      "answer": "Yes: must arrive at the merchant by 2026-11-07 (conservative, not a confirmed deadline)."
+     }
+    ],
+    "error": null
+   }
+  },
+  {
+   "rules": "pasted_text",
+   "id": "rb-non_-007",
+   "class": "non_returnable",
+   "template": "nonret-tidewater-category-excluded",
+   "stage": "rule",
+   "stages": {
+    "input": {
+     "id": "rb-non_-007",
+     "format": "paste",
+     "redacted": "From: Tidewater Electronics Orders <orders@tidewater-electronics.example>\nDate: Sat, 28 Nov 2026 10:30:00 -0700\nSubject: Update on your order [order]\n\nTidewater Electronics\nOrder #[order]\nOrder date: November 26, 2026\nShip to: Denver, CO [zip], United States\n\nDelivered Saturday, November 28, 2026\n  1 x Photo editor license (software) - $60.00\n  1 x Noise-cancelling earbuds (electronics) - $129.00\n\nThank you for shopping with us. This is a fictional evaluation email.\n"
+    },
+    "extraction": {
+     "merchant_id": "tidewater",
+     "order_date": "2026-11-26",
+     "membership": null,
+     "items": [
+      {
+       "title": "Photo editor license",
+       "delivered_on": "2026-11-28",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      },
+      {
+       "title": "Noise-cancelling earbuds",
+       "delivered_on": "2026-11-28",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      }
+     ]
+    },
+    "evidence": {
+     "envelope_problems": [],
+     "unverified": []
+    },
+    "rule": [
+     {
+      "title": "Photo editor license",
+      "status": "open",
+      "final_action": "ship",
+      "last_date": "2026-12-12",
+      "certainty": "conservative",
+      "policy_version": "2026-07-01"
+     },
+     {
+      "title": "Noise-cancelling earbuds",
+      "status": "open",
+      "final_action": "ship",
+      "last_date": "2026-12-12",
+      "certainty": "confirmed",
+      "policy_version": "2026-07-01"
+     }
+    ],
+    "display": [
+     {
+      "line_id": "L1",
+      "title": "Photo editor license",
+      "answer": "Yes: ship it back by 2026-12-12 (conservative, not a confirmed deadline)."
+     },
+     {
+      "line_id": "L2",
+      "title": "Noise-cancelling earbuds",
+      "answer": "Yes: ship it back by 2026-12-12 (confirmed)."
+     }
+    ],
+    "error": null
+   }
+  },
+  {
+   "rules": "pasted_text",
+   "id": "rb-non_-010",
+   "class": "non_returnable",
+   "template": "nonret-quillstone-custom-policy-silent",
+   "stage": "rule",
+   "stages": {
+    "input": {
+     "id": "rb-non_-010",
+     "format": "paste",
+     "redacted": "From: Quillstone Books Orders <orders@quillstone-books.example>\nDate: Tue, 24 Nov 2026 12:18:00 -0500\nSubject: Update on your order [order]\n\nQuillstone Books\nOrder #[order]\nOrder date: November 20, 2026\nShip to: Brooklyn, NY [zip], United States\n\nDelivered Tuesday, November 24, 2026\n  1 x Mystery novel set (books) - Custom order - $36.00\n  1 x Poetry anthology (books) - $24.00\n\nThank you for shopping with us. This is a fictional evaluation email.\n"
+    },
+    "extraction": {
+     "merchant_id": "quillstone",
+     "order_date": "2026-11-20",
+     "membership": null,
+     "items": [
+      {
+       "title": "Mystery novel set",
+       "delivered_on": "2026-11-24",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": true,
+       "seller": "first_party"
+      },
+      {
+       "title": "Poetry anthology",
+       "delivered_on": "2026-11-24",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      }
+     ]
+    },
+    "evidence": {
+     "envelope_problems": [],
+     "unverified": []
+    },
+    "rule": [
+     {
+      "title": "Mystery novel set",
+      "status": "non_returnable",
+      "final_action": null,
+      "last_date": null,
+      "certainty": "confirmed",
+      "policy_version": "2026-06-01"
+     },
+     {
+      "title": "Poetry anthology",
+      "status": "open",
+      "final_action": "deliver",
+      "last_date": "2026-12-09",
+      "certainty": "confirmed",
+      "policy_version": "2026-06-01"
+     }
+    ],
+    "display": [
+     {
+      "line_id": "L1",
+      "title": "Mystery novel set",
+      "answer": "No: the policy lists it as non-returnable."
+     },
+     {
+      "line_id": "L2",
+      "title": "Poetry anthology",
+      "answer": "Yes: must arrive at the merchant by 2026-12-09 (confirmed)."
+     }
+    ],
+    "error": null
+   }
+  },
+  {
+   "rules": "pasted_text",
+   "id": "rb-non_-017",
+   "class": "non_returnable",
+   "template": "nonret-tidewater-category-excluded",
+   "stage": "rule",
+   "stages": {
+    "input": {
+     "id": "rb-non_-017",
+     "format": "paste",
+     "redacted": "From: Tidewater Electronics Orders <orders@tidewater-electronics.example>\nDate: Sun, 15 Nov 2026 07:36:00 -0600\nSubject: Update on your order [order]\n\nTidewater Electronics\nOrder #[order]\nOrder date: November 10, 2026\nShip to: Austin, TX [zip], United States\n\nDelivered Sunday, November 15, 2026\n  1 x Photo editor license (software) - $60.00\n\nThank you for shopping with us. This is a fictional evaluation email.\n"
+    },
+    "extraction": {
+     "merchant_id": "tidewater",
+     "order_date": "2026-11-10",
+     "membership": null,
+     "items": [
+      {
+       "title": "Photo editor license",
+       "delivered_on": "2026-11-15",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      }
+     ]
+    },
+    "evidence": {
+     "envelope_problems": [],
+     "unverified": []
+    },
+    "rule": [
+     {
+      "title": "Photo editor license",
+      "status": "open",
+      "final_action": "ship",
+      "last_date": "2026-11-29",
+      "certainty": "conservative",
+      "policy_version": "2026-07-01"
+     }
+    ],
+    "display": [
+     {
+      "line_id": "L1",
+      "title": "Photo editor license",
+      "answer": "Yes: ship it back by 2026-11-29 (conservative, not a confirmed deadline)."
+     }
+    ],
+    "error": null
+   }
+  },
+  {
+   "rules": "pasted_text",
+   "id": "rb-non_-020",
+   "class": "non_returnable",
+   "template": "nonret-quillstone-custom-policy-silent",
+   "stage": "rule",
+   "stages": {
+    "input": {
+     "id": "rb-non_-020",
+     "format": "paste",
+     "redacted": "From: Quillstone Books Orders <orders@quillstone-books.example>\nDate: Sun, 29 Nov 2026 17:16:00 -0700\nSubject: Update on your order [order]\n\nQuillstone Books\nOrder #[order]\nOrder date: November 26, 2026\nShip to: Denver, CO [zip], United States\n\nDelivered Sunday, November 29, 2026\n  1 x Mystery novel set (books) - Custom order - $36.00\n\nThank you for shopping with us. This is a fictional evaluation email.\n"
+    },
+    "extraction": {
+     "merchant_id": "quillstone",
+     "order_date": "2026-11-26",
+     "membership": null,
+     "items": [
+      {
+       "title": "Mystery novel set",
+       "delivered_on": "2026-11-29",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": true,
+       "seller": "first_party"
+      }
+     ]
+    },
+    "evidence": {
+     "envelope_problems": [],
+     "unverified": []
+    },
+    "rule": [
+     {
+      "title": "Mystery novel set",
+      "status": "non_returnable",
+      "final_action": null,
+      "last_date": null,
+      "certainty": "confirmed",
+      "policy_version": "2026-06-01"
+     }
+    ],
+    "display": [
+     {
+      "line_id": "L1",
+      "title": "Mystery novel set",
+      "answer": "No: the policy lists it as non-returnable."
+     }
+    ],
+    "error": null
+   }
+  },
+  {
+   "rules": "pasted_text",
+   "id": "rb-non_-025",
+   "class": "non_returnable",
+   "template": "nonret-maple-row-opened-food",
+   "stage": "rule",
+   "stages": {
+    "input": {
+     "id": "rb-non_-025",
+     "format": "eml",
+     "redacted": "From: Maple Row Kitchen Orders <orders@maple-row.example>\nDate: Tue, 03 Nov 2026 15:24:00 -0800\nSubject: Update on your order [order]\n\nMaple Row Kitchen\nOrder #[order]\nOrder date: October 28, 2026\nShip to: Oakland, CA [zip], United States\n\nDelivered Tuesday, November 3, 2026\n  1 x Sea salt caramels (food) - Opened - $9.00\n  1 x Walnut cutting board (cookware) - $35.00\n\nThank you for shopping with us. This is a fictional evaluation email.\n"
+    },
+    "extraction": {
+     "merchant_id": "maple-row",
+     "order_date": "2026-10-28",
+     "membership": null,
+     "items": [
+      {
+       "title": "Sea salt caramels",
+       "delivered_on": "2026-11-03",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": true,
+       "custom": null,
+       "seller": "first_party"
+      },
+      {
+       "title": "Walnut cutting board",
+       "delivered_on": "2026-11-03",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      }
+     ]
+    },
+    "evidence": {
+     "envelope_problems": [],
+     "unverified": []
+    },
+    "rule": [
+     {
+      "title": "Sea salt caramels",
+      "status": "non_returnable",
+      "final_action": null,
+      "last_date": null,
+      "certainty": "confirmed",
+      "policy_version": "2026-08-01"
+     },
+     {
+      "title": "Walnut cutting board",
+      "status": "open",
+      "final_action": "deliver",
+      "last_date": "2026-12-03",
+      "certainty": "conservative",
+      "policy_version": "2026-08-01"
+     }
+    ],
+    "display": [
+     {
+      "line_id": "L1",
+      "title": "Sea salt caramels",
+      "answer": "No: the policy lists it as non-returnable."
+     },
+     {
+      "line_id": "L2",
+      "title": "Walnut cutting board",
+      "answer": "Yes: must arrive at the merchant by 2026-12-03 (conservative, not a confirmed deadline)."
+     }
+    ],
+    "error": null
+   }
+  },
+  {
+   "rules": "pasted_text",
+   "id": "rb-non_-028",
+   "class": "non_returnable",
+   "template": "nonret-maple-row-final-sale-policy-silent",
+   "stage": "rule",
+   "stages": {
+    "input": {
+     "id": "rb-non_-028",
+     "format": "paste",
+     "redacted": "From: Maple Row Kitchen Orders <orders@maple-row.example>\nDate: Sun, 22 Nov 2026 16:18:00 -0500\nSubject: Update on your order [order]\n\nMaple Row Kitchen\nOrder #[order]\nOrder date: November 17, 2026\nShip to: Brooklyn, NY [zip], United States\n\nDelivered Sunday, November 22, 2026\n  1 x Cast iron skillet (cookware) - Final sale - $48.00\n  1 x Walnut cutting board (cookware) - $35.00\n\nThank you for shopping with us. This is a fictional evaluation email.\n"
+    },
+    "extraction": {
+     "merchant_id": "maple-row",
+     "order_date": "2026-11-17",
+     "membership": null,
+     "items": [
+      {
+       "title": "Cast iron skillet",
+       "delivered_on": "2026-11-22",
+       "expected_on": null,
+       "final_sale": true,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      },
+      {
+       "title": "Walnut cutting board",
+       "delivered_on": "2026-11-22",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      }
+     ]
+    },
+    "evidence": {
+     "envelope_problems": [],
+     "unverified": []
+    },
+    "rule": [
+     {
+      "title": "Cast iron skillet",
+      "status": "to_confirm",
+      "final_action": null,
+      "last_date": null,
+      "certainty": "to_confirm",
+      "policy_version": "2026-08-01"
+     },
+     {
+      "title": "Walnut cutting board",
+      "status": "open",
+      "final_action": "deliver",
+      "last_date": "2026-12-22",
+      "certainty": "conservative",
+      "policy_version": "2026-08-01"
+     }
+    ],
+    "display": [
+     {
+      "line_id": "L1",
+      "title": "Cast iron skillet",
+      "answer": "Not known yet: check by 2026-11-29."
+     },
+     {
+      "line_id": "L2",
+      "title": "Walnut cutting board",
+      "answer": "Yes: must arrive at the merchant by 2026-12-22 (conservative, not a confirmed deadline)."
+     }
+    ],
+    "error": null
+   }
+  },
+  {
+   "rules": "pasted_text",
+   "id": "rb-non_-030",
+   "class": "non_returnable",
+   "template": "nonret-quillstone-custom-policy-silent",
+   "stage": "rule",
+   "stages": {
+    "input": {
+     "id": "rb-non_-030",
+     "format": "eml",
+     "redacted": "From: Quillstone Books Orders <orders@quillstone-books.example>\nDate: Sat, 05 Dec 2026 10:15:00 -0800\nSubject: Update on your order [order]\n\nQuillstone Books\nOrder #[order]\nOrder date: November 30, 2026\nShip to: Portland, OR [zip], United States\n\nDelivered Saturday, December 5, 2026\n  1 x Poetry anthology (books) - Custom order - $24.00\n\nThank you for shopping with us. This is a fictional evaluation email.\n"
+    },
+    "extraction": {
+     "merchant_id": "quillstone",
+     "order_date": "2026-11-30",
+     "membership": null,
+     "items": [
+      {
+       "title": "Poetry anthology",
+       "delivered_on": "2026-12-05",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": true,
+       "seller": "first_party"
+      }
+     ]
+    },
+    "evidence": {
+     "envelope_problems": [],
+     "unverified": []
+    },
+    "rule": [
+     {
+      "title": "Poetry anthology",
+      "status": "non_returnable",
+      "final_action": null,
+      "last_date": null,
+      "certainty": "confirmed",
+      "policy_version": "2026-06-01"
+     }
+    ],
+    "display": [
+     {
+      "line_id": "L1",
+      "title": "Poetry anthology",
+      "answer": "No: the policy lists it as non-returnable."
+     }
+    ],
+    "error": null
+   }
+  },
+  {
+   "rules": "pasted_text",
+   "id": "rb-mixe-006",
+   "class": "mixed",
+   "template": "mixed-split-maple-row",
+   "stage": "rule",
+   "stages": {
+    "input": {
+     "id": "rb-mixe-006",
+     "format": "eml",
+     "redacted": "From: Maple Row Kitchen Orders <orders@maple-row.example>\nDate: Sun, 13 Dec 2026 16:13:00 -0700\nSubject: Update on your order [order]\n\nMaple Row Kitchen\nOrder #[order]\nOrder date: December 4, 2026\nShip to: Denver, CO [zip], United States\n\nPackage 1 of 2 - Delivered Monday, December 7, 2026\n  1 x Cast iron skillet (cookware) - $48.00\nPackage 2 of 2 - Estimated delivery Sunday, December 13, 2026\n  1 x Chef knife (cookware) - $64.00\n\nThank you for shopping with us. This is a fictional evaluation email.\n"
+    },
+    "extraction": {
+     "merchant_id": "maple-row",
+     "order_date": "2026-12-04",
+     "membership": null,
+     "items": [
+      {
+       "title": "Cast iron skillet",
+       "delivered_on": "2026-12-07",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      },
+      {
+       "title": "Chef knife",
+       "delivered_on": null,
+       "expected_on": "2026-12-13",
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      }
+     ]
+    },
+    "evidence": {
+     "envelope_problems": [],
+     "unverified": []
+    },
+    "rule": [
+     {
+      "title": "Cast iron skillet",
+      "status": "open",
+      "final_action": "deliver",
+      "last_date": "2027-01-06",
+      "certainty": "conservative",
+      "policy_version": "2026-08-01"
+     },
+     {
+      "title": "Chef knife",
+      "status": "to_confirm",
+      "final_action": null,
+      "last_date": null,
+      "certainty": "to_confirm",
+      "policy_version": "2026-08-01"
+     }
+    ],
+    "display": [
+     {
+      "line_id": "L1",
+      "title": "Cast iron skillet",
+      "answer": "Yes: must arrive at the merchant by 2027-01-06 (conservative, not a confirmed deadline)."
+     },
+     {
+      "line_id": "L2",
+      "title": "Chef knife",
+      "answer": "Not known yet: check by 2026-12-20."
+     }
+    ],
+    "error": null
+   }
+  },
+  {
+   "rules": "pasted_text",
+   "id": "rb-mixe-009",
+   "class": "mixed",
+   "template": "mixed-tidewater-three",
+   "stage": "rule",
+   "stages": {
+    "input": {
+     "id": "rb-mixe-009",
+     "format": "paste",
+     "redacted": "From: Tidewater Electronics Orders <orders@tidewater-electronics.example>\nDate: Tue, 08 Dec 2026 13:10:00 -0800\nSubject: Update on your order [order]\n\nTidewater Electronics\nOrder #[order]\nOrder date: December 2, 2026\nShip to: Seattle, WA [zip], United States\n\nDelivered Tuesday, December 8\n  1 x Portable charger (electronics) - $39.00\n  1 x Open-box camera (open-box) - $260.00\n  1 x Photo editor license (software) - $60.00\n\nThank you for shopping with us. This is a fictional evaluation email.\n"
+    },
+    "extraction": {
+     "merchant_id": "tidewater",
+     "order_date": "2026-12-02",
+     "membership": null,
+     "items": [
+      {
+       "title": "Portable charger",
+       "delivered_on": "2026-12-08",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      },
+      {
+       "title": "Open-box camera",
+       "delivered_on": "2026-12-08",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      },
+      {
+       "title": "Photo editor license",
+       "delivered_on": "2026-12-08",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      }
+     ]
+    },
+    "evidence": {
+     "envelope_problems": [],
+     "unverified": []
+    },
+    "rule": [
+     {
+      "title": "Portable charger",
+      "status": "open",
+      "final_action": "ship",
+      "last_date": "2026-12-22",
+      "certainty": "confirmed",
+      "policy_version": "2026-07-01"
+     },
+     {
+      "title": "Open-box camera",
+      "status": "open",
+      "final_action": "ship",
+      "last_date": "2026-12-15",
+      "certainty": "confirmed",
+      "policy_version": "2026-07-01"
+     },
+     {
+      "title": "Photo editor license",
+      "status": "open",
+      "final_action": "ship",
+      "last_date": "2026-12-22",
+      "certainty": "conservative",
+      "policy_version": "2026-07-01"
+     }
+    ],
+    "display": [
+     {
+      "line_id": "L1",
+      "title": "Portable charger",
+      "answer": "Yes: ship it back by 2026-12-22 (confirmed)."
+     },
+     {
+      "line_id": "L2",
+      "title": "Open-box camera",
+      "answer": "Yes: ship it back by 2026-12-15 (confirmed)."
+     },
+     {
+      "line_id": "L3",
+      "title": "Photo editor license",
+      "answer": "Yes: ship it back by 2026-12-22 (conservative, not a confirmed deadline)."
+     }
+    ],
+    "error": null
+   }
+  },
+  {
+   "rules": "pasted_text",
+   "id": "rb-mixe-016",
+   "class": "mixed",
+   "template": "mixed-split-maple-row",
+   "stage": "rule",
+   "stages": {
+    "input": {
+     "id": "rb-mixe-016",
+     "format": "paste",
+     "redacted": "From: Maple Row Kitchen Orders <orders@maple-row.example>\nDate: Tue, 15 Dec 2026 15:21:00 -0600\nSubject: Update on your order [order]\n\nMaple Row Kitchen\nOrder #[order]\nOrder date: December 8, 2026\nShip to: Chicago, IL [zip], United States\n\nPackage 1 of 2 - Delivered Friday, December 11, 2026\n  1 x Cast iron skillet (cookware) - $48.00\nPackage 2 of 2 - Estimated delivery Tuesday, December 15, 2026\n  1 x Walnut cutting board (cookware) - $35.00\n\nThank you for shopping with us. This is a fictional evaluation email.\n"
+    },
+    "extraction": {
+     "merchant_id": "maple-row",
+     "order_date": "2026-12-08",
+     "membership": null,
+     "items": [
+      {
+       "title": "Cast iron skillet",
+       "delivered_on": "2026-12-11",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      },
+      {
+       "title": "Walnut cutting board",
+       "delivered_on": null,
+       "expected_on": "2026-12-15",
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      }
+     ]
+    },
+    "evidence": {
+     "envelope_problems": [],
+     "unverified": []
+    },
+    "rule": [
+     {
+      "title": "Cast iron skillet",
+      "status": "open",
+      "final_action": "deliver",
+      "last_date": "2027-01-10",
+      "certainty": "conservative",
+      "policy_version": "2026-08-01"
+     },
+     {
+      "title": "Walnut cutting board",
+      "status": "to_confirm",
+      "final_action": null,
+      "last_date": null,
+      "certainty": "to_confirm",
+      "policy_version": "2026-08-01"
+     }
+    ],
+    "display": [
+     {
+      "line_id": "L1",
+      "title": "Cast iron skillet",
+      "answer": "Yes: must arrive at the merchant by 2027-01-10 (conservative, not a confirmed deadline)."
+     },
+     {
+      "line_id": "L2",
+      "title": "Walnut cutting board",
+      "answer": "Not known yet: check by 2026-12-22."
+     }
+    ],
+    "error": null
+   }
+  },
+  {
+   "rules": "pasted_text",
+   "id": "rb-mixe-022",
+   "class": "mixed",
+   "template": "mixed-lumen-3p-final",
+   "stage": "rule",
+   "stages": {
+    "input": {
+     "id": "rb-mixe-022",
+     "format": "paste",
+     "redacted": "From: Lumen Market Orders <orders@lumen-market.example>\nDate: Thu, 03 Dec 2026 19:33:00 -0800\nSubject: Update on your order [order]\n\nLumen Market\nOrder #[order]\nOrder date: December 1, 2026\nShip to: Portland, OR [zip], United States\n\nDelivered Thursday, December 3, 2026\n  1 x Vintage film camera (cameras) - Sold by Brightwater Resale (independent seller) - $95.00\n  1 x Bamboo shelf (home) - $58.00\n\nSeller return note: All sales are final; this item cannot be returned.\n\nThank you for shopping with us. This is a fictional evaluation email.\n"
+    },
+    "extraction": {
+     "merchant_id": "lumen",
+     "order_date": "2026-12-01",
+     "membership": null,
+     "items": [
+      {
+       "title": "Vintage film camera",
+       "delivered_on": "2026-12-03",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "third_party"
+      },
+      {
+       "title": "Bamboo shelf",
+       "delivered_on": "2026-12-03",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      }
+     ]
+    },
+    "evidence": {
+     "envelope_problems": [],
+     "unverified": []
+    },
+    "rule": [
+     {
+      "title": "Vintage film camera",
+      "status": "to_confirm",
+      "final_action": null,
+      "last_date": null,
+      "certainty": "to_confirm",
+      "policy_version": null
+     },
+     {
+      "title": "Bamboo shelf",
+      "status": "open",
+      "final_action": "request",
+      "last_date": "2027-01-02",
+      "certainty": "confirmed",
+      "policy_version": "2026-08-15"
+     }
+    ],
+    "display": [
+     {
+      "line_id": "L1",
+      "title": "Vintage film camera",
+      "answer": "Not known yet: check by 2026-12-10."
+     },
+     {
+      "line_id": "L2",
+      "title": "Bamboo shelf",
+      "answer": "Yes: request the return by 2027-01-02 (confirmed)."
+     }
+    ],
+    "error": null
+   }
+  },
+  {
+   "rules": "pasted_text",
+   "id": "rb-mixe-026",
+   "class": "mixed",
+   "template": "mixed-split-maple-row",
+   "stage": "rule",
+   "stages": {
+    "input": {
+     "id": "rb-mixe-026",
+     "format": "eml",
+     "redacted": "From: Maple Row Kitchen Orders <orders@maple-row.example>\nDate: Mon, 14 Dec 2026 07:04:00 -0800\nSubject: Update on your order [order]\n\nMaple Row Kitchen\nOrder #[order]\nOrder date: December 5, 2026\nShip to: Seattle, WA [zip], United States\n\nPackage 1 of 2 - Delivered Thursday, December 10, 2026\n  1 x Chef knife (cookware) - $64.00\nPackage 2 of 2 - Estimated delivery Monday, December 14, 2026\n  1 x Cast iron skillet (cookware) - $48.00\n\nThank you for shopping with us. This is a fictional evaluation email.\n"
+    },
+    "extraction": {
+     "merchant_id": "maple-row",
+     "order_date": "2026-12-05",
+     "membership": null,
+     "items": [
+      {
+       "title": "Chef knife",
+       "delivered_on": "2026-12-10",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      },
+      {
+       "title": "Cast iron skillet",
+       "delivered_on": null,
+       "expected_on": "2026-12-14",
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      }
+     ]
+    },
+    "evidence": {
+     "envelope_problems": [],
+     "unverified": []
+    },
+    "rule": [
+     {
+      "title": "Chef knife",
+      "status": "open",
+      "final_action": "deliver",
+      "last_date": "2027-01-09",
+      "certainty": "conservative",
+      "policy_version": "2026-08-01"
+     },
+     {
+      "title": "Cast iron skillet",
+      "status": "to_confirm",
+      "final_action": null,
+      "last_date": null,
+      "certainty": "to_confirm",
+      "policy_version": "2026-08-01"
+     }
+    ],
+    "display": [
+     {
+      "line_id": "L1",
+      "title": "Chef knife",
+      "answer": "Yes: must arrive at the merchant by 2027-01-09 (conservative, not a confirmed deadline)."
+     },
+     {
+      "line_id": "L2",
+      "title": "Cast iron skillet",
+      "answer": "Not known yet: check by 2026-12-21."
+     }
+    ],
+    "error": null
+   }
+  },
+  {
+   "rules": "pasted_text",
+   "id": "rb-mixe-039",
+   "class": "mixed",
+   "template": "mixed-tidewater-three",
+   "stage": "rule",
+   "stages": {
+    "input": {
+     "id": "rb-mixe-039",
+     "format": "paste",
+     "redacted": "From: Tidewater Electronics Orders <orders@tidewater-electronics.example>\nDate: Fri, 11 Dec 2026 10:48:00 -0500\nSubject: Update on your order [order]\n\nTidewater Electronics\nOrder #[order]\nOrder date: December 6, 2026\nShip to: Brooklyn, NY [zip], United States\n\nDelivered Friday, December 11\n  1 x USB-C dock (electronics) - $79.00\n  1 x Open-box tablet (open-box) - $210.00\n  1 x Photo editor license (software) - $60.00\n\nThank you for shopping with us. This is a fictional evaluation email.\n"
+    },
+    "extraction": {
+     "merchant_id": "tidewater",
+     "order_date": "2026-12-06",
+     "membership": null,
+     "items": [
+      {
+       "title": "USB-C dock",
+       "delivered_on": "2026-12-11",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      },
+      {
+       "title": "Open-box tablet",
+       "delivered_on": "2026-12-11",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      },
+      {
+       "title": "Photo editor license",
+       "delivered_on": "2026-12-11",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      }
+     ]
+    },
+    "evidence": {
+     "envelope_problems": [],
+     "unverified": []
+    },
+    "rule": [
+     {
+      "title": "USB-C dock",
+      "status": "open",
+      "final_action": "ship",
+      "last_date": "2026-12-25",
+      "certainty": "confirmed",
+      "policy_version": "2026-07-01"
+     },
+     {
+      "title": "Open-box tablet",
+      "status": "open",
+      "final_action": "ship",
+      "last_date": "2026-12-18",
+      "certainty": "confirmed",
+      "policy_version": "2026-07-01"
+     },
+     {
+      "title": "Photo editor license",
+      "status": "open",
+      "final_action": "ship",
+      "last_date": "2026-12-25",
+      "certainty": "conservative",
+      "policy_version": "2026-07-01"
+     }
+    ],
+    "display": [
+     {
+      "line_id": "L1",
+      "title": "USB-C dock",
+      "answer": "Yes: ship it back by 2026-12-25 (confirmed)."
+     },
+     {
+      "line_id": "L2",
+      "title": "Open-box tablet",
+      "answer": "Yes: ship it back by 2026-12-18 (confirmed)."
+     },
+     {
+      "line_id": "L3",
+      "title": "Photo editor license",
+      "answer": "Yes: ship it back by 2026-12-25 (conservative, not a confirmed deadline)."
+     }
+    ],
+    "error": null
+   }
+  },
+  {
+   "rules": "pasted_text",
+   "id": "rb-mixe-040",
+   "class": "mixed",
+   "template": "mixed-maple-row-stamp-no-ship-to",
+   "stage": "rule",
+   "stages": {
+    "input": {
+     "id": "rb-mixe-040",
+     "format": "paste",
+     "redacted": "From: Maple Row Kitchen Orders <orders@maple-row.example>\nDate: Wed, 02 Dec 2026 09:07:00 -0500\nSubject: Update on your order [order]\n\nMaple Row Kitchen\nOrder #[order]\nOrder date: November 27, 2026\n\nDelivered December 2, 2026 at 12:41 AM EST\n  1 x Linen apron (kitchen textiles) - $22.00\n  1 x Cast iron skillet (cookware) - $48.00\n\nThank you for shopping with us. This is a fictional evaluation email.\n"
+    },
+    "extraction": {
+     "merchant_id": "maple-row",
+     "order_date": "2026-11-27",
+     "membership": null,
+     "items": [
+      {
+       "title": "Linen apron",
+       "delivered_on": "2026-12-01",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      },
+      {
+       "title": "Cast iron skillet",
+       "delivered_on": "2026-12-01",
+       "expected_on": null,
+       "final_sale": false,
+       "opened": null,
+       "custom": null,
+       "seller": "first_party"
+      }
+     ]
+    },
+    "evidence": {
+     "envelope_problems": [],
+     "unverified": []
+    },
+    "rule": [
+     {
+      "title": "Linen apron",
+      "status": "open",
+      "final_action": "deliver",
+      "last_date": "2026-12-31",
+      "certainty": "conservative",
+      "policy_version": "2026-08-01"
+     },
+     {
+      "title": "Cast iron skillet",
+      "status": "open",
+      "final_action": "deliver",
+      "last_date": "2026-12-31",
+      "certainty": "conservative",
+      "policy_version": "2026-08-01"
+     }
+    ],
+    "display": [
+     {
+      "line_id": "L1",
+      "title": "Linen apron",
+      "answer": "Yes: must arrive at the merchant by 2026-12-31 (conservative, not a confirmed deadline)."
+     },
+     {
+      "line_id": "L2",
+      "title": "Cast iron skillet",
+      "answer": "Yes: must arrive at the merchant by 2026-12-31 (conservative, not a confirmed deadline)."
+     }
+    ],
+    "error": null
+   }
+  }
+ ]
+}

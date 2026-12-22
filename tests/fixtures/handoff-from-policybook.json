@@ -1,0 +1,13 @@
+{
+  "accepted_by_user": true,
+  "fields": {
+    "channel": "online",
+    "merchant_id": "loop-market",
+    "policy_version": "2026-09-01"
+  },
+  "fields_digest": "sha256:c61558ee93a565b795baaf3c34cbe404bf7a63ad3482770e542db1ec40371e97",
+  "format": "counter-handoff/1",
+  "from_product": "policybook",
+  "purchase_title": "Coffee machine with a 2-year service plan",
+  "to_product": "returnby"
+}

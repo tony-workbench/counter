@@ -1,0 +1,19 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "wheel truing",
+    "part": 2,
+    "quantity": 1,
+    "quote": "1 wheel truing"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   3
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

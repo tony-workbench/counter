@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recall Check — is mine recalled | Counter</title>
+<meta name="description" content="Compare the label on your product with the recall notices you add, value by value.">
+<link rel="icon" type="image/svg+xml" href="/assets/counter.svg">
+<link rel="stylesheet" href="/assets/app.css">
+<link rel="stylesheet" href="/recallcheck/recallcheck.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
+  <section class="intro">
+    <h1>Is mine recalled?</h1>
+    <p class="lead">Enter your label and the recall notices to compare it with.</p>
+  </section>
+
+  <div class="grid two">
+    <section class="panel" aria-labelledby="label-h">
+      <h2 id="label-h">1. Your label</h2>
+      <form id="label-form">
+        <label for="category">Kind of product</label>
+        <select id="category" name="category">
+          <option value="child_product">Children's product</option>
+          <option value="consumer_product">Other consumer product</option>
+          <option value="child_car_seat">Child car seat</option>
+          <option value="vehicle">Vehicle</option>
+          <option value="food">Food</option>
+          <option value="drug">Medicine</option>
+        </select>
+        <details class="more" id="paste-box"><summary>Paste the label's text</summary>
+          <label for="label_text" class="sr-only">Text on the label</label>
+          <textarea id="label_text" name="label_text" rows="4" maxlength="2000" placeholder="One line per value, as printed"></textarea>
+        </details>
+        <div class="fields" id="label-fields"></div>
+        <div class="row"><button type="button" class="link" id="clear-label">Clear the label</button></div>
+      </form>
+    </section>
+
+    <section class="panel" aria-labelledby="notices-h">
+      <h2 id="notices-h">2. Recall notices</h2>
+      <p class="small" id="where"></p>
+      <div id="notices" aria-live="polite"><p class="muted">Reading your notices</p></div>
+      <div class="row" id="add-row">
+        <button type="button" class="secondary" id="add-form">Type a notice</button>
+        <button type="button" class="secondary" id="add-json">Add a saved notice</button>
+      </div>
+      <form id="notice-form" class="sub hidden" aria-labelledby="nf-h">
+        <h3 id="nf-h"></h3>
+        <div class="fields" id="notice-fields"></div>
+        <div class="row"><button type="submit" id="notice-go">Save notice</button><button type="button" class="secondary" data-close>Cancel</button></div>
+      </form>
+      <form id="json-form" class="sub hidden" aria-labelledby="jf-h">
+        <h3 id="jf-h"></h3>
+        <p class="small muted">A record or response from the official CPSC, NHTSA or openFDA interface, or a file saved here.</p>
+        <label for="json-text">JSON</label>
+        <textarea id="json-text" rows="6" spellcheck="false"></textarea>
+        <label for="json-file">or choose a file</label>
+        <input type="file" id="json-file" accept=".json,application/json">
+        <div class="row"><button type="submit" id="json-go">Add notices</button><button type="button" class="secondary" data-close>Cancel</button></div>
+      </form>
+      <div id="notice-msg" aria-live="polite"></div>
+    </section>
+  </div>
+  <div class="go-row"><button type="button" id="check-btn">Check my label</button>
+    <button type="button" class="secondary" id="example">Try an example</button></div>
+
+  <section id="result" aria-live="polite"></section>
+  <section id="save" class="panel hidden" aria-labelledby="save-h"></section>
+  <details id="saved" class="panel when-empty">
+    <summary>Saved labels and to-dos<span class="count"></span></summary>
+    <div id="items"></div>
+    <h3>To do</h3>
+    <ul class="plain" id="today"></ul>
+    <details class="more"><summary>Done</summary><ul class="plain" id="handled"></ul></details>
+  </details>
+
+  <details class="panel" id="batch-details">
+    <summary>Check many labels at once</summary>
+    <form id="batch-form">
+      <p class="small muted" id="batch-help">One label per line: <code>ref, category, brand, model, lot, serial, production_date, product_name</code>.
+        For anything else write <code>name=value</code>, such as <code>best_by=</code>, <code>upc=</code> or <code>year=</code>.
+        Categories: child_product, consumer_product, child_car_seat, vehicle (the brand is the make), food, drug. Up to 50 lines.</p>
+      <label for="batch-text">Labels</label>
+      <textarea id="batch-text" name="batch" rows="5" aria-describedby="batch-help" spellcheck="false"></textarea>
+      <label class="check"><input type="checkbox" id="batch-save"> Save every label</label>
+      <div class="row"><button type="submit" id="batch-go">Check these labels</button></div>
+    </form>
+    <div id="batch-out" aria-live="polite"></div>
+  </details>
+  <details class="panel" id="data-details">
+    <summary>Your data</summary>
+    <p>Everything you enter stays in a private workspace that only this browser can open.
+      Save it to a file to keep a copy or to move it to another browser.</p>
+    <div class="row">
+      <button type="button" class="secondary" id="export">Save to a file</button>
+      <label class="button secondary filebtn" for="import">Open a file<input type="file" id="import" accept=".json,application/json" class="sr-file"></label>
+      <button type="button" class="danger" id="delete-notices">Delete all notices</button>
+    </div>
+    <div id="data-msg" aria-live="polite"></div>
+    <p class="small muted"><a href="/help.html#delete-h">Delete everything</a> also removes results, saved labels and to-dos.</p>
+  </details>
+  <details class="panel" id="evaluation">
+    <summary>How well it works</summary>
+    <p class="small muted">Measured on made-up labels and notices, not on real ones.</p>
+    <div id="eval-lines" class="small">Pending evaluation</div>
+  </details>
+</main>
+<script src="/assets/route.js"></script>
+<script src="/assets/app.js"></script>
+<script src="/assets/examples.js"></script>
+<script src="/recallcheck/recallcheck.js"></script>
+</body>
+</html>

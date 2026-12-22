@@ -1,0 +1,20 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "answers": [
+   {
+    "item": "brake service",
+    "n": 1
+   },
+   {
+    "item": "full safety check",
+    "n": 2
+   },
+   {
+    "item": "tyre fitting",
+    "n": 3
+   }
+  ]
+ },
+ "task": "quotedesk_confirm_items"
+}

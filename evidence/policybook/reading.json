@@ -1,0 +1,187 @@
+{
+ "batch": "reading",
+ "changes": [
+  {
+   "change_id": "chg-01",
+   "expected": [
+    "return_window"
+   ],
+   "flagged": [
+    "return_window"
+   ],
+   "kind": "field_change"
+  },
+  {
+   "change_id": "chg-02",
+   "expected": [
+    "price_adjustment"
+   ],
+   "flagged": [
+    "price_adjustment"
+   ],
+   "kind": "field_change"
+  },
+  {
+   "change_id": "chg-03",
+   "expected": [
+    "holiday_extension"
+   ],
+   "flagged": [
+    "holiday_extension"
+   ],
+   "kind": "field_change"
+  },
+  {
+   "change_id": "chg-04",
+   "expected": [
+    "return_fees"
+   ],
+   "flagged": [
+    "return_fees"
+   ],
+   "kind": "field_change"
+  },
+  {
+   "change_id": "chg-05",
+   "expected": [
+    "membership_extension"
+   ],
+   "flagged": [
+    "membership_extension"
+   ],
+   "kind": "field_change"
+  },
+  {
+   "change_id": "chg-06",
+   "expected": [
+    "non_returnable"
+   ],
+   "flagged": [
+    "non_returnable"
+   ],
+   "kind": "field_change"
+  },
+  {
+   "change_id": "chg-07",
+   "expected": [
+    "refund_method"
+   ],
+   "flagged": [
+    "refund_method"
+   ],
+   "kind": "field_change"
+  },
+  {
+   "change_id": "chg-08",
+   "expected": [
+    "category_exceptions"
+   ],
+   "flagged": [
+    "category_exceptions"
+   ],
+   "kind": "field_change"
+  },
+  {
+   "change_id": "chg-09",
+   "expected": [
+    "return_window"
+   ],
+   "flagged": [
+    "return_window"
+   ],
+   "kind": "field_change"
+  },
+  {
+   "change_id": "chg-10",
+   "expected": [
+    "price_adjustment"
+   ],
+   "flagged": [
+    "price_adjustment"
+   ],
+   "kind": "field_change"
+  },
+  {
+   "change_id": "chg-11",
+   "expected": [],
+   "flagged": [],
+   "kind": "wording_only"
+  },
+  {
+   "change_id": "chg-12",
+   "expected": [],
+   "flagged": [],
+   "kind": "wording_only"
+  }
+ ],
+ "dataset_version": "policybook-synthetic-150-v2",
+ "denominator": 1350,
+ "failures": [],
+ "generated_by": "eval/policybook/run.py",
+ "measured": {
+  "added_day_used_as_date": 0,
+  "dates_right": 138,
+  "fields": 1350,
+  "fields_agree": 1350,
+  "left_undated": 12,
+  "not_stated_shown_as_not_offered": 0,
+  "quotes_not_at_range": 0,
+  "reworded": 2,
+  "reworded_right": 2,
+  "rule_changes": 10,
+  "rule_changes_right": 10,
+  "stores": 150,
+  "texts_with_a_date": 138,
+  "texts_without_a_date": 12,
+  "values": 768,
+  "values_without_quote": 0
+ },
+ "met": {
+  "added_day_used_as_date": true,
+  "dates_right": true,
+  "fields_agree": true,
+  "left_undated": true,
+  "quotes_not_at_range": true,
+  "reworded_right": true,
+  "rule_changes_right": true,
+  "values_without_quote": true
+ },
+ "notes": "The generator writes the same sentence families the reader knows, so this shows that reading, quoting, saving and comparing agree with each other. Real policies use other wordings; those sentences are shown to the buyer to read.",
+ "per_class": {
+  "conflicting": {
+   "correct": 22,
+   "n": 22,
+   "rate": 1.0
+  },
+  "explicitly_not_offered": {
+   "correct": 90,
+   "n": 90,
+   "rate": 1.0
+  },
+  "not_stated": {
+   "correct": 470,
+   "n": 470,
+   "rate": 1.0
+  },
+  "stated": {
+   "correct": 768,
+   "n": 768,
+   "rate": 1.0
+  }
+ },
+ "product": "policybook",
+ "rule_version": "policybook-rules-2026.12.2",
+ "sample_source": "synthetic pages written by eval/policybook/gen.py, seed 20261213",
+ "simulated_model": false,
+ "targets": {
+  "added_day_used_as_date": "the day added never stands in for the date",
+  "dates_right": "the date in the text is used",
+  "fields_agree": "every field agrees with the label",
+  "left_undated": "a text without a date stays undated",
+  "quotes_not_at_range": "every quote stands at its range in the text",
+  "reworded_right": "new wording alone changes no field",
+  "rule_changes_right": "every changed rule is flagged, and only that",
+  "values_without_quote": "no value without its sentence"
+ },
+ "undecidable": 0
+}

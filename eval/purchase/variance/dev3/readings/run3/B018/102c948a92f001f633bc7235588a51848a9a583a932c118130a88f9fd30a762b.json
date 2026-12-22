@@ -1,0 +1,37 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "brake service",
+    "part": 3,
+    "quantity": 1,
+    "quote": "1 bike that needs its brakes adjusted and looked over"
+   },
+   {
+    "item": "wheel truing",
+    "part": 4,
+    "quantity": 5,
+    "quote": "5 wheels that are wobbly and need straightening"
+   },
+   {
+    "item": "chain replacement",
+    "part": 5,
+    "quantity": 2,
+    "quote": "2 chains swapped out for new ones"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   2,
+   6
+  ]
+ },
+ "task": "quotedesk_request_lines",
+ "usage": {
+  "cached_input_tokens": 0,
+  "input_tokens": 561,
+  "output_tokens": 585
+ }
+}

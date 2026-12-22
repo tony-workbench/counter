@@ -1,0 +1,27 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "room clean",
+    "part": 4,
+    "quantity": 1,
+    "quote": "1 guest bedroom cleaned"
+   },
+   {
+    "item": "oven clean",
+    "part": 5,
+    "quantity": 5,
+    "quote": "5 ovens scrubbed out"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   2,
+   3,
+   6
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

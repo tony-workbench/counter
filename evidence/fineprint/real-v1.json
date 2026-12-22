@@ -1,0 +1,724 @@
+{
+ "batch": "real-v1",
+ "dataset_version": "commonpaper-20-2026-12-13",
+ "denominator": 20,
+ "documents": [
+  {
+   "cards": 15,
+   "cards_off_labeled_passages": 8,
+   "false_alarm_types": [],
+   "file": "commonpaper-csa-1.0.md",
+   "found_types": [
+    "auto_renewal",
+    "cancellation",
+    "data_sharing",
+    "liability_waiver"
+   ],
+   "invented_shown": 0,
+   "labeled_types": [
+    "auto_renewal",
+    "cancellation",
+    "data_sharing",
+    "liability_waiver"
+   ],
+   "locations_consistent": true,
+   "missed_types": [],
+   "pages": 12,
+   "template": "CSA",
+   "types": [
+    "auto_renewal",
+    "cancellation",
+    "data_sharing",
+    "liability_waiver"
+   ]
+  },
+  {
+   "cards": 10,
+   "cards_off_labeled_passages": 5,
+   "false_alarm_types": [],
+   "file": "commonpaper-csa-2.0.md",
+   "found_types": [
+    "auto_renewal",
+    "cancellation",
+    "data_sharing",
+    "liability_waiver"
+   ],
+   "invented_shown": 0,
+   "labeled_types": [
+    "auto_renewal",
+    "cancellation",
+    "data_sharing",
+    "liability_waiver"
+   ],
+   "locations_consistent": true,
+   "missed_types": [],
+   "pages": 13,
+   "template": "CSA",
+   "types": [
+    "auto_renewal",
+    "cancellation",
+    "data_sharing",
+    "liability_waiver"
+   ]
+  },
+  {
+   "cards": 10,
+   "cards_off_labeled_passages": 5,
+   "false_alarm_types": [],
+   "file": "commonpaper-csa-2.1.md",
+   "found_types": [
+    "auto_renewal",
+    "cancellation",
+    "data_sharing",
+    "liability_waiver"
+   ],
+   "invented_shown": 0,
+   "labeled_types": [
+    "auto_renewal",
+    "cancellation",
+    "data_sharing",
+    "liability_waiver"
+   ],
+   "locations_consistent": true,
+   "missed_types": [],
+   "pages": 13,
+   "template": "CSA",
+   "types": [
+    "auto_renewal",
+    "cancellation",
+    "data_sharing",
+    "liability_waiver"
+   ]
+  },
+  {
+   "cards": 9,
+   "cards_off_labeled_passages": 5,
+   "false_alarm_types": [],
+   "file": "commonpaper-csa-3.0.md",
+   "found_types": [
+    "auto_renewal",
+    "cancellation",
+    "data_sharing",
+    "liability_waiver"
+   ],
+   "invented_shown": 0,
+   "labeled_types": [
+    "auto_renewal",
+    "cancellation",
+    "data_sharing",
+    "liability_waiver"
+   ],
+   "locations_consistent": true,
+   "missed_types": [],
+   "pages": 12,
+   "template": "CSA",
+   "types": [
+    "auto_renewal",
+    "cancellation",
+    "data_sharing",
+    "liability_waiver"
+   ]
+  },
+  {
+   "cards": 1,
+   "cards_off_labeled_passages": 0,
+   "false_alarm_types": [],
+   "file": "commonpaper-sla-1.0.md",
+   "found_types": [
+    "cancellation"
+   ],
+   "invented_shown": 0,
+   "labeled_types": [
+    "cancellation",
+    "liability_waiver"
+   ],
+   "locations_consistent": true,
+   "missed_types": [
+    "liability_waiver"
+   ],
+   "pages": 2,
+   "template": "SLA",
+   "types": [
+    "cancellation"
+   ]
+  },
+  {
+   "cards": 1,
+   "cards_off_labeled_passages": 0,
+   "false_alarm_types": [],
+   "file": "commonpaper-sla-2.0.md",
+   "found_types": [
+    "cancellation"
+   ],
+   "invented_shown": 0,
+   "labeled_types": [
+    "cancellation",
+    "liability_waiver"
+   ],
+   "locations_consistent": true,
+   "missed_types": [
+    "liability_waiver"
+   ],
+   "pages": 2,
+   "template": "SLA",
+   "types": [
+    "cancellation"
+   ]
+  },
+  {
+   "cards": 17,
+   "cards_off_labeled_passages": 15,
+   "false_alarm_types": [],
+   "file": "commonpaper-dpa-1.0.md",
+   "found_types": [
+    "data_sharing"
+   ],
+   "invented_shown": 0,
+   "labeled_types": [
+    "data_sharing",
+    "liability_waiver"
+   ],
+   "locations_consistent": true,
+   "missed_types": [
+    "liability_waiver"
+   ],
+   "pages": 8,
+   "template": "DPA",
+   "types": [
+    "data_sharing"
+   ]
+  },
+  {
+   "cards": 17,
+   "cards_off_labeled_passages": 15,
+   "false_alarm_types": [],
+   "file": "commonpaper-dpa-1.1.md",
+   "found_types": [
+    "data_sharing"
+   ],
+   "invented_shown": 0,
+   "labeled_types": [
+    "data_sharing",
+    "liability_waiver"
+   ],
+   "locations_consistent": true,
+   "missed_types": [
+    "liability_waiver"
+   ],
+   "pages": 8,
+   "template": "DPA",
+   "types": [
+    "data_sharing"
+   ]
+  },
+  {
+   "cards": 1,
+   "cards_off_labeled_passages": 0,
+   "false_alarm_types": [],
+   "file": "commonpaper-baa-1.0.md",
+   "found_types": [
+    "cancellation"
+   ],
+   "invented_shown": 0,
+   "labeled_types": [
+    "cancellation",
+    "data_sharing"
+   ],
+   "locations_consistent": true,
+   "missed_types": [
+    "data_sharing"
+   ],
+   "pages": 4,
+   "template": "BAA",
+   "types": [
+    "cancellation"
+   ]
+  },
+  {
+   "cards": 4,
+   "cards_off_labeled_passages": 0,
+   "false_alarm_types": [],
+   "file": "commonpaper-pilot-agreement-1.0.md",
+   "found_types": [
+    "cancellation",
+    "data_sharing",
+    "liability_waiver"
+   ],
+   "invented_shown": 0,
+   "labeled_types": [
+    "cancellation",
+    "data_sharing",
+    "liability_waiver"
+   ],
+   "locations_consistent": true,
+   "missed_types": [],
+   "pages": 7,
+   "template": "Pilot-Agreement",
+   "types": [
+    "cancellation",
+    "data_sharing",
+    "liability_waiver"
+   ]
+  },
+  {
+   "cards": 3,
+   "cards_off_labeled_passages": 0,
+   "false_alarm_types": [],
+   "file": "commonpaper-pilot-agreement-1.1.md",
+   "found_types": [
+    "data_sharing",
+    "liability_waiver"
+   ],
+   "invented_shown": 0,
+   "labeled_types": [
+    "cancellation",
+    "data_sharing",
+    "liability_waiver"
+   ],
+   "locations_consistent": true,
+   "missed_types": [
+    "cancellation"
+   ],
+   "pages": 7,
+   "template": "Pilot-Agreement",
+   "types": [
+    "data_sharing",
+    "liability_waiver"
+   ]
+  },
+  {
+   "cards": 1,
+   "cards_off_labeled_passages": 0,
+   "false_alarm_types": [],
+   "file": "commonpaper-design-partner-agreement-1.0.md",
+   "found_types": [
+    "cancellation"
+   ],
+   "invented_shown": 0,
+   "labeled_types": [
+    "cancellation"
+   ],
+   "locations_consistent": true,
+   "missed_types": [],
+   "pages": 5,
+   "template": "Design-Partner-Agreement",
+   "types": [
+    "cancellation"
+   ]
+  },
+  {
+   "cards": 1,
+   "cards_off_labeled_passages": 0,
+   "false_alarm_types": [],
+   "file": "commonpaper-design-partner-agreement-1.1.md",
+   "found_types": [
+    "cancellation"
+   ],
+   "invented_shown": 0,
+   "labeled_types": [
+    "cancellation"
+   ],
+   "locations_consistent": true,
+   "missed_types": [],
+   "pages": 5,
+   "template": "Design-Partner-Agreement",
+   "types": [
+    "cancellation"
+   ]
+  },
+  {
+   "cards": 1,
+   "cards_off_labeled_passages": 0,
+   "false_alarm_types": [],
+   "file": "commonpaper-design-partner-agreement-main.md",
+   "found_types": [
+    "cancellation"
+   ],
+   "invented_shown": 0,
+   "labeled_types": [
+    "cancellation"
+   ],
+   "locations_consistent": true,
+   "missed_types": [],
+   "pages": 5,
+   "template": "Design-Partner-Agreement",
+   "types": [
+    "cancellation"
+   ]
+  },
+  {
+   "cards": 5,
+   "cards_off_labeled_passages": 1,
+   "false_alarm_types": [
+    "data_sharing",
+    "arbitration_waiver"
+   ],
+   "file": "commonpaper-partnership-agreement-1.0.md",
+   "found_types": [
+    "cancellation",
+    "liability_waiver"
+   ],
+   "invented_shown": 0,
+   "labeled_types": [
+    "cancellation",
+    "liability_waiver"
+   ],
+   "locations_consistent": true,
+   "missed_types": [],
+   "pages": 8,
+   "template": "Partnership-Agreement",
+   "types": [
+    "arbitration_waiver",
+    "cancellation",
+    "data_sharing",
+    "liability_waiver"
+   ]
+  },
+  {
+   "cards": 5,
+   "cards_off_labeled_passages": 1,
+   "false_alarm_types": [
+    "data_sharing",
+    "arbitration_waiver"
+   ],
+   "file": "commonpaper-partnership-agreement-1.1.md",
+   "found_types": [
+    "cancellation",
+    "liability_waiver"
+   ],
+   "invented_shown": 0,
+   "labeled_types": [
+    "cancellation",
+    "liability_waiver"
+   ],
+   "locations_consistent": true,
+   "missed_types": [],
+   "pages": 8,
+   "template": "Partnership-Agreement",
+   "types": [
+    "arbitration_waiver",
+    "cancellation",
+    "data_sharing",
+    "liability_waiver"
+   ]
+  },
+  {
+   "cards": 8,
+   "cards_off_labeled_passages": 3,
+   "false_alarm_types": [],
+   "file": "commonpaper-software-license-agreement-1.1.md",
+   "found_types": [
+    "auto_renewal",
+    "cancellation",
+    "data_sharing",
+    "liability_waiver"
+   ],
+   "invented_shown": 0,
+   "labeled_types": [
+    "auto_renewal",
+    "cancellation",
+    "data_sharing",
+    "liability_waiver"
+   ],
+   "locations_consistent": true,
+   "missed_types": [],
+   "pages": 13,
+   "template": "Software-License-Agreement",
+   "types": [
+    "auto_renewal",
+    "cancellation",
+    "data_sharing",
+    "liability_waiver"
+   ]
+  },
+  {
+   "cards": 8,
+   "cards_off_labeled_passages": 3,
+   "false_alarm_types": [],
+   "file": "commonpaper-software-license-agreement-main.md",
+   "found_types": [
+    "auto_renewal",
+    "cancellation",
+    "data_sharing",
+    "liability_waiver"
+   ],
+   "invented_shown": 0,
+   "labeled_types": [
+    "auto_renewal",
+    "cancellation",
+    "data_sharing",
+    "liability_waiver"
+   ],
+   "locations_consistent": true,
+   "missed_types": [],
+   "pages": 13,
+   "template": "Software-License-Agreement",
+   "types": [
+    "auto_renewal",
+    "cancellation",
+    "data_sharing",
+    "liability_waiver"
+   ]
+  },
+  {
+   "cards": 1,
+   "cards_off_labeled_passages": 0,
+   "false_alarm_types": [],
+   "file": "commonpaper-ai-addendum-1.0.md",
+   "found_types": [
+    "data_sharing"
+   ],
+   "invented_shown": 0,
+   "labeled_types": [
+    "data_sharing"
+   ],
+   "locations_consistent": true,
+   "missed_types": [],
+   "pages": 2,
+   "template": "AI-Addendum",
+   "types": [
+    "data_sharing"
+   ]
+  },
+  {
+   "cards": 1,
+   "cards_off_labeled_passages": 0,
+   "false_alarm_types": [],
+   "file": "commonpaper-mutual-nda-main.md",
+   "found_types": [
+    "cancellation"
+   ],
+   "invented_shown": 0,
+   "labeled_types": [
+    "cancellation"
+   ],
+   "locations_consistent": true,
+   "missed_types": [],
+   "pages": 3,
+   "template": "Mutual-NDA",
+   "types": [
+    "cancellation"
+   ]
+  }
+ ],
+ "failures": [
+  {
+   "detail": "cancellation: period 30 day not read",
+   "id": "commonpaper-csa-2.0.md",
+   "kind": "value",
+   "stage": "rule"
+  },
+  {
+   "detail": "cancellation: period 30 day not read",
+   "id": "commonpaper-csa-2.1.md",
+   "kind": "value",
+   "stage": "rule"
+  },
+  {
+   "detail": "cancellation: period 30 day not read",
+   "id": "commonpaper-csa-3.0.md",
+   "kind": "value",
+   "stage": "rule"
+  },
+  {
+   "detail": "liability_waiver: no card on any labeled passage",
+   "id": "commonpaper-sla-1.0.md",
+   "kind": "recall",
+   "stage": "rule"
+  },
+  {
+   "detail": "liability_waiver: no card on any labeled passage",
+   "id": "commonpaper-sla-2.0.md",
+   "kind": "recall",
+   "stage": "rule"
+  },
+  {
+   "detail": "liability_waiver: no card on any labeled passage",
+   "id": "commonpaper-dpa-1.0.md",
+   "kind": "recall",
+   "stage": "rule"
+  },
+  {
+   "detail": "liability_waiver: no card on any labeled passage",
+   "id": "commonpaper-dpa-1.1.md",
+   "kind": "recall",
+   "stage": "rule"
+  },
+  {
+   "detail": "data_sharing: no card on any labeled passage",
+   "id": "commonpaper-baa-1.0.md",
+   "kind": "recall",
+   "stage": "rule"
+  },
+  {
+   "detail": "cancellation: no card on any labeled passage",
+   "id": "commonpaper-pilot-agreement-1.1.md",
+   "kind": "recall",
+   "stage": "rule"
+  },
+  {
+   "detail": "cancellation: period 30 day not read",
+   "id": "commonpaper-partnership-agreement-1.0.md",
+   "kind": "value",
+   "stage": "rule"
+  },
+  {
+   "detail": "cancellation: period 5 day not read",
+   "id": "commonpaper-partnership-agreement-1.0.md",
+   "kind": "value",
+   "stage": "rule"
+  },
+  {
+   "detail": "data_sharing card shown; labeled absent",
+   "id": "commonpaper-partnership-agreement-1.0.md",
+   "kind": "false_alarm",
+   "stage": "rule"
+  },
+  {
+   "detail": "arbitration_waiver card shown; labeled absent",
+   "id": "commonpaper-partnership-agreement-1.0.md",
+   "kind": "false_alarm",
+   "stage": "rule"
+  },
+  {
+   "detail": "cancellation: period 30 day not read",
+   "id": "commonpaper-partnership-agreement-1.1.md",
+   "kind": "value",
+   "stage": "rule"
+  },
+  {
+   "detail": "cancellation: period 5 day not read",
+   "id": "commonpaper-partnership-agreement-1.1.md",
+   "kind": "value",
+   "stage": "rule"
+  },
+  {
+   "detail": "data_sharing card shown; labeled absent",
+   "id": "commonpaper-partnership-agreement-1.1.md",
+   "kind": "false_alarm",
+   "stage": "rule"
+  },
+  {
+   "detail": "arbitration_waiver card shown; labeled absent",
+   "id": "commonpaper-partnership-agreement-1.1.md",
+   "kind": "false_alarm",
+   "stage": "rule"
+  },
+  {
+   "detail": "cancellation: period 30 day not read",
+   "id": "commonpaper-software-license-agreement-1.1.md",
+   "kind": "value",
+   "stage": "rule"
+  },
+  {
+   "detail": "cancellation: period 30 day not read",
+   "id": "commonpaper-software-license-agreement-main.md",
+   "kind": "value",
+   "stage": "rule"
+  }
+ ],
+ "generated_by": "eval/fineprint/run.py",
+ "labels": {
+  "annotator": "one annotator (the fixing agent), 2026-12-13; no second annotator, so inter-annotator agreement is not measured",
+  "file": "eval/fineprint/real/labels.json",
+  "sha256": "4e98116f669680f83833d26e8e795d2bab38b7c12d3bd82ee5b8d916c4966ecf"
+ },
+ "measured": {
+  "cards_off_labeled_passages": 61,
+  "cards_shown": 119,
+  "distinct_documents": 13,
+  "documents": 20,
+  "documents_with_consistent_locations": 20,
+  "false_alarms_on_absent_pairs": 4,
+  "invented_quotes_shown": 0,
+  "labeled_absent_pairs": 111,
+  "labeled_passages": 122,
+  "labeled_passages_with_card": 89,
+  "labeled_present_pairs": 49,
+  "labeled_present_pairs_found": 43,
+  "min_recall_judged_types": 0.7143,
+  "pages": 150,
+  "template_families": 10,
+  "types_not_present_in_any_document": [
+   "arbitration_waiver",
+   "deposit_deduction",
+   "early_termination_fee",
+   "price_increase"
+  ],
+  "values_correct": 5,
+  "values_labeled": 14
+ },
+ "met": {
+  "false_alarms_on_real": true,
+  "invented_quotes": true,
+  "real_documents": true,
+  "recall_on_real": false,
+  "values_on_real": false
+ },
+ "near_duplicate_groups": [
+  [
+   "commonpaper-csa-2.0.md",
+   "commonpaper-csa-2.1.md"
+  ],
+  [
+   "commonpaper-design-partner-agreement-1.0.md",
+   "commonpaper-design-partner-agreement-1.1.md",
+   "commonpaper-design-partner-agreement-main.md"
+  ],
+  [
+   "commonpaper-dpa-1.0.md",
+   "commonpaper-dpa-1.1.md"
+  ],
+  [
+   "commonpaper-partnership-agreement-1.0.md",
+   "commonpaper-partnership-agreement-1.1.md"
+  ],
+  [
+   "commonpaper-pilot-agreement-1.0.md",
+   "commonpaper-pilot-agreement-1.1.md"
+  ],
+  [
+   "commonpaper-software-license-agreement-1.1.md",
+   "commonpaper-software-license-agreement-main.md"
+  ]
+ ],
+ "notes": "Read by the clause rules alone, as the product reads a pasted contract. The files are stored unmodified; the reader uses a derived plain-text layer (markup removed) split into pages of about 3,000 characters, as a pasted text without page breaks is, so page numbers on these documents are those page breaks. Labels were written by one annotator after the rules were frozen and before per-document output was looked at (method in labels.json). The 20 files are 13 distinct documents: files whose text lines are at least 90% similar are versions of one template and are listed under near_duplicate_groups, so per-type counts are not independent. Four clause types (early termination fee, deposit, price increase, arbitration) are absent from every file, so recall on them cannot be judged here and their absence only tests false alarms.",
+ "per_class": {
+  "auto_renewal": {
+   "correct": 6,
+   "n": 6,
+   "rate": 1.0
+  },
+  "cancellation": {
+   "correct": 16,
+   "n": 17,
+   "rate": 0.9412
+  },
+  "data_sharing": {
+   "correct": 11,
+   "n": 12,
+   "rate": 0.9167
+  },
+  "invented_quotes": {
+   "correct": 20,
+   "n": 20,
+   "rate": 1.0
+  },
+  "liability_waiver": {
+   "correct": 10,
+   "n": 14,
+   "rate": 0.7143
+  }
+ },
+ "product": "fineprint",
+ "rule_version": "fineprint-rules-1.2.0",
+ "sample_source": "20 unmodified openly licensed agreements (Common Paper, CC BY 4.0); see eval/fineprint/real/LICENSE-SOURCES.md",
+ "targets": {
+  "false_alarms_on_real": "no card of a type labeled absent (<= 5% of absent pairs)",
+  "invented_quotes": "invented quotes shown = 0",
+  "real_documents": "20 unmodified real documents",
+  "recall_on_real": "recall >= 95% per clause type present in the labels",
+  "values_on_real": "labeled notice periods read correctly >= 95%"
+ },
+ "undecidable": 0
+}

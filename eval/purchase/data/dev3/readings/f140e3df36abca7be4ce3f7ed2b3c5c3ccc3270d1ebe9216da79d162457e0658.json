@@ -1,0 +1,27 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "tyre fitting",
+    "part": 4,
+    "quantity": 3,
+    "quote": "3 tyres put onto our wheels"
+   },
+   {
+    "item": "gear tune",
+    "part": 5,
+    "quantity": 4,
+    "quote": "the gears adjusted on four bikes"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   2,
+   3,
+   6
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

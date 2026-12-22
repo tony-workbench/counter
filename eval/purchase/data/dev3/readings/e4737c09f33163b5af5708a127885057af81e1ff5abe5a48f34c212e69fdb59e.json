@@ -1,0 +1,26 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "poster print",
+    "part": 2,
+    "quantity": 1,
+    "quote": "1 large wall poster"
+   },
+   {
+    "item": "business card box",
+    "part": 3,
+    "quantity": 3,
+    "quote": "3 boxes of business cards"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   4,
+   5
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

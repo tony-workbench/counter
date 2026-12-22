@@ -1,0 +1,8 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "quote": true,
+  "total_minor": 3135
+ },
+ "task": "alone_buyer"
+}

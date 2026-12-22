@@ -1,0 +1,31 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "sandwich platter",
+    "part": 2,
+    "quantity": 2,
+    "quote": "2 platters of assorted sandwiches"
+   },
+   {
+    "item": "juice jug",
+    "part": 3,
+    "quantity": 4,
+    "quote": "4 jugs of fruit juice"
+   },
+   {
+    "item": "cheese board",
+    "part": 4,
+    "quantity": 1,
+    "quote": "1 board of cheeses"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   5
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

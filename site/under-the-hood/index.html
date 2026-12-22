@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Under the hood — what left this computer | Counter</title>
+<meta name="description" content="Every request that left this computer, word for word, and the switch that asks you before anything is sent.">
+<link rel="icon" type="image/svg+xml" href="/assets/counter.svg">
+<link rel="stylesheet" href="/assets/app.css">
+</head>
+<body class="hood">
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
+  <h1 id="count" aria-live="polite">Counting what left this computer</h1>
+  <p class="lead" id="reader"></p>
+  <div class="hood-bar">
+    <div class="switch" id="picker" role="group" aria-label="Whose workspace" hidden></div>
+    <label class="tick" for="ask-first"><input type="checkbox" id="ask-first" disabled> Ask me before anything is sent to a reader</label>
+  </div>
+  <div id="error" aria-live="assertive"></div>
+  <section id="waiting" aria-labelledby="waiting-h" hidden>
+    <h2 id="waiting-h">Waiting for your yes</h2>
+    <ul class="reqs" id="waiting-list"></ul>
+    <p class="muted small">A yes covers these exact words once. Run the step again to send it.</p>
+  </section>
+  <section id="sent" aria-labelledby="sent-h" hidden>
+    <h2 id="sent-h" class="sr-only">Requests, newest first</h2>
+    <ul class="reqs" id="sent-list"></ul>
+  </section>
+  <section id="stored" aria-labelledby="stored-h" hidden>
+    <h2 id="stored-h">Answered from replies stored on this computer</h2>
+    <p class="muted small">Nothing was sent for these, so they are not counted.</p>
+    <ul class="reqs" id="stored-list"></ul>
+  </section>
+</main>
+<script src="/assets/route.js"></script>
+<script src="/assets/app.js"></script>
+<script src="/under-the-hood/hood.js"></script>
+</body>
+</html>

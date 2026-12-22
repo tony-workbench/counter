@@ -1,0 +1,34 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "carpet shampoo",
+    "part": 4,
+    "quantity": 2,
+    "quote": "deep wash the carpets in two rooms"
+   },
+   {
+    "item": "oven clean",
+    "part": 5,
+    "quantity": 1,
+    "quote": "1 oven scrubbed out"
+   }
+  ],
+  "not_on_list": [
+   6
+  ],
+  "not_requests": [
+   1,
+   2,
+   3,
+   7
+  ]
+ },
+ "task": "quotedesk_request_lines",
+ "usage": {
+  "cached_input_tokens": 0,
+  "input_tokens": 601,
+  "output_tokens": 703
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "leaf collection",
+    "part": 2,
+    "quantity": 3,
+    "quote": "3 bags of leaves taken away"
+   },
+   {
+    "item": "gutter clearing",
+    "part": 2,
+    "quantity": 1,
+    "quote": "1 gutter that needs cleaning out"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   3
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

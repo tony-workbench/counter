@@ -1,0 +1,12 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "rule_id": "R-cancel"
+ },
+ "task": "shopdesk_pick_sentence",
+ "usage": {
+  "cached_input_tokens": 0,
+  "input_tokens": 405,
+  "output_tokens": 78
+ }
+}

@@ -1,0 +1,663 @@
+{
+ "_fixture": {
+  "fictional": true,
+  "label": "FICTIONAL notices for the evaluation and the tests. Brands, models and notice numbers are invented; the JSON layout follows the real API response so the adapter code is the same.",
+  "live": false,
+  "records": 11,
+  "shape_of": "https://www.saferproducts.gov/RestWebServices/Recall?format=json",
+  "snapshot_at": "2026-12-12T00:00:00Z",
+  "source": "cpsc_recalls",
+  "version": "fixture-2026-12-12.2"
+ },
+ "response": [
+  {
+   "ConsumerContact": "Pebblecart Goods Co. (fictional) at support@pebblecart.example",
+   "Description": "This recall involves Pebblecart Trail strollers (fictional product). Recalled units have lot codes 2307 through 2312. The model number and codes are printed on a label under the seat.",
+   "Distributors": [],
+   "Hazards": [
+    {
+     "HazardType": "",
+     "HazardTypeID": "",
+     "Name": "The folding hinge can release while in use, posing a fall hazard to children."
+    }
+   ],
+   "Images": [],
+   "Importers": [],
+   "Inconjunctions": [],
+   "Injuries": [
+    {
+     "Name": "None reported (fictional notice)"
+    }
+   ],
+   "LastPublishDate": "2026-11-20T00:00:00",
+   "ManufacturerCountries": [
+    {
+     "Country": "United States"
+    }
+   ],
+   "Manufacturers": [
+    {
+     "CompanyID": "",
+     "Name": "Pebblecart Goods Co. (fictional)"
+    }
+   ],
+   "ProductUPCs": [],
+   "Products": [
+    {
+     "CategoryID": "",
+     "Description": "Pebblecart Trail strollers (fictional product)",
+     "Model": "PB-310, PB-310X",
+     "Name": "Pebblecart Trail strollers (fictional product)",
+     "NumberOfUnits": "About 4,100",
+     "Type": "Strollers"
+    }
+   ],
+   "RecallDate": "2026-11-20T00:00:00",
+   "RecallID": 900001,
+   "RecallNumber": "FICT-CPSC-26C-001",
+   "Remedies": [
+    {
+     "Name": "Consumers should immediately stop using the recalled strollers and contact Pebblecart for a free hinge repair kit."
+    }
+   ],
+   "RemedyOptions": [
+    {
+     "Option": "See remedy text"
+    }
+   ],
+   "Retailers": [],
+   "Title": "Pebblecart (fictional) Recalls Strollers Due to Hazard",
+   "URL": "https://recalls.example/cpsc/FICT-CPSC-26C-001"
+  },
+  {
+   "ConsumerContact": "Sprout & Co Home (fictional) at support@sproutco.example",
+   "Description": "This recall involves Sprout & Co Perch high chairs (fictional product). Recalled units were manufactured between January 1, 2026 and March 31, 2026. The model number and codes are printed on the back of the seat.",
+   "Distributors": [],
+   "Hazards": [
+    {
+     "HazardType": "",
+     "HazardTypeID": "",
+     "Name": "The tray lock can disengage, posing a fall hazard."
+    }
+   ],
+   "Images": [],
+   "Importers": [],
+   "Inconjunctions": [],
+   "Injuries": [
+    {
+     "Name": "None reported (fictional notice)"
+    }
+   ],
+   "LastPublishDate": "2026-10-02T00:00:00",
+   "ManufacturerCountries": [
+    {
+     "Country": "United States"
+    }
+   ],
+   "Manufacturers": [
+    {
+     "CompanyID": "",
+     "Name": "Sprout & Co Home (fictional)"
+    }
+   ],
+   "ProductUPCs": [],
+   "Products": [
+    {
+     "CategoryID": "",
+     "Description": "Sprout & Co Perch high chairs (fictional product)",
+     "Model": "HC-22, HC-22B",
+     "Name": "Sprout & Co Perch high chairs (fictional product)",
+     "NumberOfUnits": "About 9,800",
+     "Type": "High Chairs"
+    }
+   ],
+   "RecallDate": "2026-10-02T00:00:00",
+   "RecallID": 900002,
+   "RecallNumber": "FICT-CPSC-26C-002",
+   "Remedies": [
+    {
+     "Name": "Consumers should stop using the high chairs and contact Sprout & Co for a free replacement tray lock."
+    }
+   ],
+   "RemedyOptions": [
+    {
+     "Option": "See remedy text"
+    }
+   ],
+   "Retailers": [],
+   "Title": "Sprout & Co (fictional) Recalls High Chairs Due to Hazard",
+   "URL": "https://recalls.example/cpsc/FICT-CPSC-26C-002"
+  },
+  {
+   "ConsumerContact": "Tidepool Baby Supply (fictional) at support@tidepool.example",
+   "Description": "This recall involves Tidepool Float baby bath seats (fictional product). Recalled units have lot codes 0457, 0458 and 0460. The model number and codes are printed under the suction cups.",
+   "Distributors": [],
+   "Hazards": [
+    {
+     "HazardType": "",
+     "HazardTypeID": "",
+     "Name": "The suction cups can detach, posing a drowning hazard."
+    }
+   ],
+   "Images": [],
+   "Importers": [],
+   "Inconjunctions": [],
+   "Injuries": [
+    {
+     "Name": "None reported (fictional notice)"
+    }
+   ],
+   "LastPublishDate": "2026-09-15T00:00:00",
+   "ManufacturerCountries": [
+    {
+     "Country": "United States"
+    }
+   ],
+   "Manufacturers": [
+    {
+     "CompanyID": "",
+     "Name": "Tidepool Baby Supply (fictional)"
+    }
+   ],
+   "ProductUPCs": [],
+   "Products": [
+    {
+     "CategoryID": "",
+     "Description": "Tidepool Float baby bath seats (fictional product)",
+     "Model": "BB-07",
+     "Name": "Tidepool Float baby bath seats (fictional product)",
+     "NumberOfUnits": "About 2,300",
+     "Type": "Bath Seats"
+    }
+   ],
+   "RecallDate": "2026-09-15T00:00:00",
+   "RecallID": 900003,
+   "RecallNumber": "FICT-CPSC-26C-003",
+   "Remedies": [
+    {
+     "Name": "Consumers should immediately stop using the bath seats and contact Tidepool for a full refund."
+    }
+   ],
+   "RemedyOptions": [
+    {
+     "Option": "See remedy text"
+    }
+   ],
+   "Retailers": [],
+   "Title": "Tidepool (fictional) Recalls Bath Seats Due to Hazard",
+   "URL": "https://recalls.example/cpsc/FICT-CPSC-26C-003"
+  },
+  {
+   "ConsumerContact": "Kitewing Nursery (fictional) at support@kitewing.example",
+   "Description": "This recall involves Kitewing Drift crib mobiles (fictional product). Recalled units have serial numbers 100001 through 109999. The model number and codes are printed on the battery cover.",
+   "Distributors": [],
+   "Hazards": [
+    {
+     "HazardType": "",
+     "HazardTypeID": "",
+     "Name": "Small parts can detach, posing a choking hazard."
+    }
+   ],
+   "Images": [],
+   "Importers": [],
+   "Inconjunctions": [],
+   "Injuries": [
+    {
+     "Name": "None reported (fictional notice)"
+    }
+   ],
+   "LastPublishDate": "2026-11-05T00:00:00",
+   "ManufacturerCountries": [
+    {
+     "Country": "United States"
+    }
+   ],
+   "Manufacturers": [
+    {
+     "CompanyID": "",
+     "Name": "Kitewing Nursery (fictional)"
+    }
+   ],
+   "ProductUPCs": [],
+   "Products": [
+    {
+     "CategoryID": "",
+     "Description": "Kitewing Drift crib mobiles (fictional product)",
+     "Model": "KX-200",
+     "Name": "Kitewing Drift crib mobiles (fictional product)",
+     "NumberOfUnits": "About 12,000",
+     "Type": "Crib Mobiles"
+    }
+   ],
+   "RecallDate": "2026-11-05T00:00:00",
+   "RecallID": 900004,
+   "RecallNumber": "FICT-CPSC-26C-004",
+   "Remedies": [
+    {
+     "Name": "Consumers should remove the mobiles from cribs and contact Kitewing for a free replacement arm."
+    }
+   ],
+   "RemedyOptions": [
+    {
+     "Option": "See remedy text"
+    }
+   ],
+   "Retailers": [],
+   "Title": "Kitewing (fictional) Recalls Crib Mobiles Due to Hazard",
+   "URL": "https://recalls.example/cpsc/FICT-CPSC-26C-004"
+  },
+  {
+   "ConsumerContact": "Nimbletoy Works (fictional) at support@nimbletoy.example",
+   "Description": "This recall involves Nimbletoy stacking block sets (fictional product). Recalled units were manufactured from 11/2025 through 02/2026. The model number and codes are printed inside the lid.",
+   "Distributors": [],
+   "Hazards": [
+    {
+     "HazardType": "",
+     "HazardTypeID": "",
+     "Name": "A block can break into small pieces, posing a choking hazard."
+    }
+   ],
+   "Images": [],
+   "Importers": [],
+   "Inconjunctions": [],
+   "Injuries": [
+    {
+     "Name": "None reported (fictional notice)"
+    }
+   ],
+   "LastPublishDate": "2026-08-21T00:00:00",
+   "ManufacturerCountries": [
+    {
+     "Country": "United States"
+    }
+   ],
+   "Manufacturers": [
+    {
+     "CompanyID": "",
+     "Name": "Nimbletoy Works (fictional)"
+    }
+   ],
+   "ProductUPCs": [],
+   "Products": [
+    {
+     "CategoryID": "",
+     "Description": "Nimbletoy stacking block sets (fictional product)",
+     "Model": "NT-55A",
+     "Name": "Nimbletoy stacking block sets (fictional product)",
+     "NumberOfUnits": "About 30,500",
+     "Type": "Toys"
+    }
+   ],
+   "RecallDate": "2026-08-21T00:00:00",
+   "RecallID": 900005,
+   "RecallNumber": "FICT-CPSC-26C-005",
+   "Remedies": [
+    {
+     "Name": "Consumers should take the block sets away from children and contact Nimbletoy for a refund."
+    }
+   ],
+   "RemedyOptions": [
+    {
+     "Option": "See remedy text"
+    }
+   ],
+   "Retailers": [],
+   "Title": "Nimbletoy (fictional) Recalls Toys Due to Hazard",
+   "URL": "https://recalls.example/cpsc/FICT-CPSC-26C-005"
+  },
+  {
+   "ConsumerContact": "Hushlite Electronics (fictional) at support@hushlite.example",
+   "Description": "This recall involves Hushlite baby monitors (fictional product). Recalled units have lot codes 23A1 through 24C9. The model number and codes are printed on the parent unit.",
+   "Distributors": [],
+   "Hazards": [
+    {
+     "HazardType": "",
+     "HazardTypeID": "",
+     "Name": "The battery can overheat, posing a burn hazard."
+    }
+   ],
+   "Images": [],
+   "Importers": [],
+   "Inconjunctions": [],
+   "Injuries": [
+    {
+     "Name": "None reported (fictional notice)"
+    }
+   ],
+   "LastPublishDate": "2026-07-30T00:00:00",
+   "ManufacturerCountries": [
+    {
+     "Country": "United States"
+    }
+   ],
+   "Manufacturers": [
+    {
+     "CompanyID": "",
+     "Name": "Hushlite Electronics (fictional)"
+    }
+   ],
+   "ProductUPCs": [],
+   "Products": [
+    {
+     "CategoryID": "",
+     "Description": "Hushlite baby monitors (fictional product)",
+     "Model": "HM-8080",
+     "Name": "Hushlite baby monitors (fictional product)",
+     "NumberOfUnits": "About 6,700",
+     "Type": "Baby Monitors"
+    }
+   ],
+   "RecallDate": "2026-07-30T00:00:00",
+   "RecallID": 900006,
+   "RecallNumber": "FICT-CPSC-26C-006",
+   "Remedies": [
+    {
+     "Name": "Consumers should stop using the parent units and contact Hushlite for a free replacement battery."
+    }
+   ],
+   "RemedyOptions": [
+    {
+     "Option": "See remedy text"
+    }
+   ],
+   "Retailers": [],
+   "Title": "Hushlite (fictional) Recalls Baby Monitors Due to Hazard",
+   "URL": "https://recalls.example/cpsc/FICT-CPSC-26C-006"
+  },
+  {
+   "ConsumerContact": "Brightbud Outdoors (fictional) at support@brightbud.example",
+   "Description": "This recall involves Brightbud children's bicycle helmets (fictional product). Recalled units have lot codes L2601 through L2612. Model numbers may appear with or without the hyphen. The model number and codes are printed on a sticker inside the shell.",
+   "Distributors": [],
+   "Hazards": [
+    {
+     "HazardType": "",
+     "HazardTypeID": "",
+     "Name": "The helmets do not meet impact requirements, posing a head injury hazard."
+    }
+   ],
+   "Images": [],
+   "Importers": [],
+   "Inconjunctions": [],
+   "Injuries": [
+    {
+     "Name": "None reported (fictional notice)"
+    }
+   ],
+   "LastPublishDate": "2026-12-01T00:00:00",
+   "ManufacturerCountries": [
+    {
+     "Country": "United States"
+    }
+   ],
+   "Manufacturers": [
+    {
+     "CompanyID": "",
+     "Name": "Brightbud Outdoors (fictional)"
+    }
+   ],
+   "ProductUPCs": [],
+   "Products": [
+    {
+     "CategoryID": "",
+     "Description": "Brightbud children's bicycle helmets (fictional product)",
+     "Model": "BH-12, BH-14",
+     "Name": "Brightbud children's bicycle helmets (fictional product)",
+     "NumberOfUnits": "About 18,200",
+     "Type": "Helmets"
+    }
+   ],
+   "RecallDate": "2026-12-01T00:00:00",
+   "RecallID": 900007,
+   "RecallNumber": "FICT-CPSC-26C-007",
+   "Remedies": [
+    {
+     "Name": "Consumers should immediately stop using the helmets and contact Brightbud for a free replacement helmet."
+    }
+   ],
+   "RemedyOptions": [
+    {
+     "Option": "See remedy text"
+    }
+   ],
+   "Retailers": [],
+   "Title": "Brightbud (fictional) Recalls Helmets Due to Hazard",
+   "URL": "https://recalls.example/cpsc/FICT-CPSC-26C-007"
+  },
+  {
+   "ConsumerContact": "Snugwell Baby (fictional) at support@snugwell.example",
+   "Description": "This recall involves Snugwell infant sleepers (fictional product). Recalled units were manufactured from 2025-10-01 to 2026-02-15. The model number and codes are printed on the sewn-in label.",
+   "Distributors": [],
+   "Hazards": [
+    {
+     "HazardType": "",
+     "HazardTypeID": "",
+     "Name": "The incline can cause infants to roll, posing a suffocation hazard."
+    }
+   ],
+   "Images": [],
+   "Importers": [],
+   "Inconjunctions": [],
+   "Injuries": [
+    {
+     "Name": "None reported (fictional notice)"
+    }
+   ],
+   "LastPublishDate": "2026-06-10T00:00:00",
+   "ManufacturerCountries": [
+    {
+     "Country": "United States"
+    }
+   ],
+   "Manufacturers": [
+    {
+     "CompanyID": "",
+     "Name": "Snugwell Baby (fictional)"
+    }
+   ],
+   "ProductUPCs": [],
+   "Products": [
+    {
+     "CategoryID": "",
+     "Description": "Snugwell infant sleepers (fictional product)",
+     "Model": "SW-3",
+     "Name": "Snugwell infant sleepers (fictional product)",
+     "NumberOfUnits": "About 41,000",
+     "Type": "Infant Sleepers"
+    }
+   ],
+   "RecallDate": "2026-06-10T00:00:00",
+   "RecallID": 900008,
+   "RecallNumber": "FICT-CPSC-26C-008",
+   "Remedies": [
+    {
+     "Name": "Consumers should stop using the sleepers immediately and contact Snugwell for a full refund."
+    }
+   ],
+   "RemedyOptions": [
+    {
+     "Option": "See remedy text"
+    }
+   ],
+   "Retailers": [],
+   "Title": "Snugwell (fictional) Recalls Infant Sleepers Due to Hazard",
+   "URL": "https://recalls.example/cpsc/FICT-CPSC-26C-008"
+  },
+  {
+   "ConsumerContact": "Brewlane Kitchen (fictional) at support@brewlane.example",
+   "Description": "This recall involves Brewlane Duo espresso machines (fictional product). Recalled units have lot codes B2601 through B2612. The model number and codes are printed on the nameplate under the water tank.",
+   "Distributors": [],
+   "Hazards": [
+    {
+     "HazardType": "",
+     "HazardTypeID": "",
+     "Name": "The steam wand can detach under pressure, posing a burn hazard."
+    }
+   ],
+   "Images": [],
+   "Importers": [],
+   "Inconjunctions": [],
+   "Injuries": [
+    {
+     "Name": "None reported (fictional notice)"
+    }
+   ],
+   "LastPublishDate": "2026-11-28T00:00:00",
+   "ManufacturerCountries": [
+    {
+     "Country": "United States"
+    }
+   ],
+   "Manufacturers": [
+    {
+     "CompanyID": "",
+     "Name": "Brewlane Kitchen (fictional)"
+    }
+   ],
+   "ProductUPCs": [],
+   "Products": [
+    {
+     "CategoryID": "",
+     "Description": "Brewlane Duo espresso machines (fictional product)",
+     "Model": "CM-4410",
+     "Name": "Brewlane Duo espresso machines (fictional product)",
+     "NumberOfUnits": "About 7,400",
+     "Type": "Coffee Makers"
+    }
+   ],
+   "RecallDate": "2026-11-28T00:00:00",
+   "RecallID": 900009,
+   "RecallNumber": "FICT-CPSC-26P-009",
+   "Remedies": [
+    {
+     "Name": "Consumers should stop using the steam wand and contact Brewlane for a free replacement wand and installation guide."
+    }
+   ],
+   "RemedyOptions": [
+    {
+     "Option": "See remedy text"
+    }
+   ],
+   "Retailers": [],
+   "Title": "Brewlane (fictional) Recalls Coffee Makers Due to Hazard",
+   "URL": "https://recalls.example/cpsc/FICT-CPSC-26P-009"
+  },
+  {
+   "ConsumerContact": "Ovenmate Appliances (fictional) at support@ovenmate.example",
+   "Description": "This recall involves Ovenmate Slim toaster ovens (fictional product). Recalled units include all lot codes. The model number and codes are printed on the bottom panel.",
+   "Distributors": [],
+   "Hazards": [
+    {
+     "HazardType": "",
+     "HazardTypeID": "",
+     "Name": "The door glass can shatter, posing a laceration hazard."
+    }
+   ],
+   "Images": [],
+   "Importers": [],
+   "Inconjunctions": [],
+   "Injuries": [
+    {
+     "Name": "None reported (fictional notice)"
+    }
+   ],
+   "LastPublishDate": "2026-05-19T00:00:00",
+   "ManufacturerCountries": [
+    {
+     "Country": "United States"
+    }
+   ],
+   "Manufacturers": [
+    {
+     "CompanyID": "",
+     "Name": "Ovenmate Appliances (fictional)"
+    }
+   ],
+   "ProductUPCs": [],
+   "Products": [
+    {
+     "CategoryID": "",
+     "Description": "Ovenmate Slim toaster ovens (fictional product)",
+     "Model": "TO-9",
+     "Name": "Ovenmate Slim toaster ovens (fictional product)",
+     "NumberOfUnits": "About 15,000",
+     "Type": "Toaster Ovens"
+    }
+   ],
+   "RecallDate": "2026-05-19T00:00:00",
+   "RecallID": 900010,
+   "RecallNumber": "FICT-CPSC-26P-010",
+   "Remedies": [
+    {
+     "Name": "Consumers should unplug the toaster ovens and contact Ovenmate for a full refund."
+    }
+   ],
+   "RemedyOptions": [
+    {
+     "Option": "See remedy text"
+    }
+   ],
+   "Retailers": [],
+   "Title": "Ovenmate (fictional) Recalls Toaster Ovens Due to Hazard",
+   "URL": "https://recalls.example/cpsc/FICT-CPSC-26P-010"
+  },
+  {
+   "ConsumerContact": "Puddlejump Kids (fictional) at support@puddlejump.example",
+   "Description": "This recall involves Puddlejump activity bouncers (fictional product). Recalled units have lots 2401-09. The model number and codes are printed on the frame.",
+   "Distributors": [],
+   "Hazards": [
+    {
+     "HazardType": "",
+     "HazardTypeID": "",
+     "Name": "The frame can collapse, posing a fall hazard."
+    }
+   ],
+   "Images": [],
+   "Importers": [],
+   "Inconjunctions": [],
+   "Injuries": [
+    {
+     "Name": "None reported (fictional notice)"
+    }
+   ],
+   "LastPublishDate": "2026-04-22T00:00:00",
+   "ManufacturerCountries": [
+    {
+     "Country": "United States"
+    }
+   ],
+   "Manufacturers": [
+    {
+     "CompanyID": "",
+     "Name": "Puddlejump Kids (fictional)"
+    }
+   ],
+   "ProductUPCs": [],
+   "Products": [
+    {
+     "CategoryID": "",
+     "Description": "Puddlejump activity bouncers (fictional product)",
+     "Model": "PJ-40",
+     "Name": "Puddlejump activity bouncers (fictional product)",
+     "NumberOfUnits": "About 3,900",
+     "Type": "Bouncers"
+    }
+   ],
+   "RecallDate": "2026-04-22T00:00:00",
+   "RecallID": 900011,
+   "RecallNumber": "FICT-CPSC-26C-011",
+   "Remedies": [
+    {
+     "Name": "Consumers should stop using the bouncers and contact Puddlejump for a free repair."
+    }
+   ],
+   "RemedyOptions": [
+    {
+     "Option": "See remedy text"
+    }
+   ],
+   "Retailers": [],
+   "Title": "Puddlejump (fictional) Recalls Bouncers Due to Hazard",
+   "URL": "https://recalls.example/cpsc/FICT-CPSC-26C-011"
+  }
+ ]
+}

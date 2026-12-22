@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Store Policy Book — what the store's policy says | Counter</title>
+<meta name="description" content="Keep a store's return policy once and look up its rule any time, with the store's own words beside it.">
+<link rel="icon" type="image/svg+xml" href="/assets/counter.svg">
+<link rel="stylesheet" href="/assets/app.css">
+<link rel="stylesheet" href="/policybook/policybook.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
+  <h1 id="page-h">What does the store's policy say?</h1>
+  <p class="lead hidden" id="add-lead">Paste it once. Look up the rule any time, with the store's own words beside it.</p>
+  <section id="add" class="book hidden" aria-labelledby="page-h">
+    <div id="add-note" aria-live="polite"></div>
+    <form id="add-form" class="panel" autocomplete="off">
+      <div class="pair">
+        <div><label for="name">Store</label>
+          <input id="name" name="name" type="text" required maxlength="120" placeholder="Store name"></div>
+        <div><label for="url">Link to its policy page</label>
+          <input id="url" name="url" type="url" placeholder="https://"></div>
+      </div>
+      <label for="text">Policy text</label>
+      <textarea id="text" name="text" placeholder="Copy the whole policy page and paste it here"></textarea>
+      <div class="pair">
+        <div><label for="effective_date">In effect since</label>
+          <input id="effective_date" name="effective_date" type="date" aria-describedby="eff-hint">
+          <p class="small muted hint" id="eff-hint">Leave empty if the text says it</p></div>
+        <div><label for="add-channel">Covers</label>
+          <select id="add-channel" name="channel">
+            <option value="both">Online and in store</option><option value="online">Online orders</option><option value="store">In-store purchases</option>
+          </select></div>
+      </div>
+      <div class="go-row"><button type="submit" id="go">Next: check the values</button>
+        <button type="button" class="secondary" id="example">Try an example</button>
+        <button type="button" class="secondary hidden" id="cancel-add">Cancel</button></div>
+    </form>
+    <div id="review" aria-live="polite"></div>
+  </section>
+
+  <section id="book" class="book hidden" aria-labelledby="page-h">
+    <form id="lookup-form" class="panel">
+      <div class="ask4">
+        <div><label for="merchant">Store</label>
+          <input id="merchant" name="merchant" type="text" list="store-names" required placeholder="Store name"><datalist id="store-names"></datalist></div>
+        <div><label for="date">Bought on</label><input id="date" name="date" type="date"></div>
+        <div><label for="channel">Where</label>
+          <select id="channel" name="channel"><option value="online">Online</option><option value="store">In store</option></select></div>
+        <div><label for="seller">Sold by</label>
+          <select id="seller" name="seller"><option value="first_party">The store</option><option value="third_party">Independent seller</option></select></div>
+      </div>
+      <div class="go-row"><button type="submit" id="lookup-go">Look up</button></div>
+    </form>
+    <div id="result" aria-live="polite"></div>
+    <section id="note-box" class="panel hidden" aria-labelledby="note-h">
+      <h2 id="note-h">What does the seller say?</h2>
+      <form id="note-form">
+        <label for="note_text">The seller's return note for this order</label>
+        <textarea id="note_text" name="note_text" required placeholder="Paste the seller's note"></textarea>
+        <div class="go-row"><button type="submit" id="note-go">Read the note</button></div>
+      </form>
+      <div id="note-result" aria-live="polite"></div>
+    </section>
+    <section id="history" class="hidden" aria-labelledby="hist-h">
+      <h2 id="hist-h">Versions</h2>
+      <div id="hist-body"></div>
+      <div id="diff-body" aria-live="polite"></div>
+    </section>
+    <details id="stores-box" class="panel when-empty">
+      <summary>Your stores<span class="count"></span></summary>
+      <ul id="stores" class="plain"></ul>
+    </details>
+    <div class="row"><button type="button" class="secondary" id="add-btn">Add a store</button></div>
+  </section>
+
+  <details class="fold importer">
+    <summary>Save or load a file</summary>
+    <div class="row">
+      <button type="button" class="secondary" data-export="json">Save as JSON</button>
+      <button type="button" class="secondary" data-export="csv">Save as CSV</button>
+      <button type="button" class="secondary" data-export="jsonld">Save as schema.org</button></div>
+    <form id="import-form" class="hidden">
+      <label for="import-file">Load a saved book (JSON)</label>
+      <input id="import-file" type="file" accept=".json,application/json">
+    </form>
+    <div id="import-out" aria-live="polite"></div>
+  </details>
+</main>
+<script src="/assets/route.js"></script>
+<script src="/assets/app.js"></script>
+<script src="/assets/examples.js"></script>
+<script src="/policybook/policybook.js"></script>
+</body>
+</html>

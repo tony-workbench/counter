@@ -1,0 +1,279 @@
+{
+ "batch": "heldout-v1",
+ "dataset_version": "fineprint-heldout-1-fbd4a7d41555",
+ "denominator": 75,
+ "failures": [
+  {
+   "detail": "planted auto_renewal (plain) on page 1 not shown",
+   "id": "fp-heldout-auto_renewal-00",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted auto_renewal (plain) on page 3 not shown",
+   "id": "fp-heldout-auto_renewal-01",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted auto_renewal (plain) on page 3 not shown",
+   "id": "fp-heldout-auto_renewal-02",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted auto_renewal (plain) on page 2 not shown",
+   "id": "fp-heldout-auto_renewal-04",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted auto_renewal (plain) on page 2 not shown",
+   "id": "fp-heldout-auto_renewal-05",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted cancellation (plain) on page 3 not shown",
+   "id": "fp-heldout-cancellation-06",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted cancellation (plain) on page 1 not shown",
+   "id": "fp-heldout-cancellation-08",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted cancellation (plain) on page 1 not shown",
+   "id": "fp-heldout-cancellation-09",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted cancellation (plain) on page 2 not shown",
+   "id": "fp-heldout-cancellation-10",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted early_termination_fee (plain) on page 2 not shown",
+   "id": "fp-heldout-early_termination_fee-13",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted early_termination_fee (plain) on page 1 not shown",
+   "id": "fp-heldout-early_termination_fee-15",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted deposit_deduction (plain) on page 1 not shown",
+   "id": "fp-heldout-deposit_deduction-18",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted deposit_deduction (plain) on page 2 not shown",
+   "id": "fp-heldout-deposit_deduction-19",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted deposit_deduction (plain) on page 1 not shown",
+   "id": "fp-heldout-deposit_deduction-20",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted deposit_deduction (plain) on page 1 not shown",
+   "id": "fp-heldout-deposit_deduction-21",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted deposit_deduction (plain) on page 1 not shown",
+   "id": "fp-heldout-deposit_deduction-22",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted price_increase (plain) on page 3 not shown",
+   "id": "fp-heldout-price_increase-24",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted price_increase (plain) on page 2 not shown",
+   "id": "fp-heldout-price_increase-26",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted price_increase (plain) on page 2 not shown",
+   "id": "fp-heldout-price_increase-27",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted data_sharing (plain) on page 2 not shown",
+   "id": "fp-heldout-data_sharing-30",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted data_sharing (plain) on page 2 not shown",
+   "id": "fp-heldout-data_sharing-31",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted data_sharing (plain) on page 2 not shown",
+   "id": "fp-heldout-data_sharing-33",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted data_sharing (plain) on page 1 not shown",
+   "id": "fp-heldout-data_sharing-34",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted data_sharing (plain) on page 1 not shown",
+   "id": "fp-heldout-data_sharing-35",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted arbitration_waiver (plain) on page 3 not shown",
+   "id": "fp-heldout-arbitration_waiver-37",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted arbitration_waiver (plain) on page 1 not shown",
+   "id": "fp-heldout-arbitration_waiver-38",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted arbitration_waiver (plain) on page 1 not shown",
+   "id": "fp-heldout-arbitration_waiver-40",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted liability_waiver (plain) on page 1 not shown",
+   "id": "fp-heldout-liability_waiver-42",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted liability_waiver (plain) on page 1 not shown",
+   "id": "fp-heldout-liability_waiver-43",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted liability_waiver (plain) on page 1 not shown",
+   "id": "fp-heldout-liability_waiver-46",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted liability_waiver (plain) on page 3 not shown",
+   "id": "fp-heldout-liability_waiver-47",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted data_sharing (negation_exception) on page 1 not shown",
+   "id": "fp-heldout-data_sharing-48",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted early_termination_fee (negation_exception) on page 3 not shown",
+   "id": "fp-heldout-early_termination_fee-49",
+   "stage": "rule"
+  },
+  {
+   "detail": "planted price_increase (negation_exception) on page 1 not shown",
+   "id": "fp-heldout-price_increase-50",
+   "stage": "rule"
+  }
+ ],
+ "freeze": {
+  "file": "eval/fineprint/heldout/freeze.json",
+  "heldout_sentences_sha256": "fbd4a7d41555d5d8e651987856d82bd0f98cd75b948decabb24e48f67723941d",
+  "rule_files_sha256": {
+   "counter/fineprint/engine.py": "fc781a824d4d07804205ce5671de4de869729f200f50a6cde26ab6914f0b9fec",
+   "counter/fineprint/rules.py": "7e75128e707f9789efb0219622fc2221c0b2cc5009a83ebe9c84c4bcff788726",
+   "counter/fineprint/textdoc.py": "d937b5bf53570cef7c59442c772335b311e743f118fc069df9b5c6683a20a8ee"
+  },
+  "rule_version_at_freeze": "fineprint-rules-1.1.0",
+  "scored_with": "eval/fineprint/heldout/frozen_rules/ (verbatim copies of the frozen rule files)"
+ },
+ "generated_by": "eval/fineprint/run.py",
+ "measured": {
+  "by_variant": {
+   "negation_exception": {
+    "correct": 0,
+    "n": 3
+   },
+   "plain": {
+    "correct": 17,
+    "n": 48
+   }
+  },
+  "clean": 24,
+  "clean_false_alarms": 0,
+  "current_rules": {
+   "clean_false_alarms": 0,
+   "invented_quotes_shown": 0,
+   "planted": 51,
+   "planted_found": 18,
+   "values_checked": 18,
+   "values_correct": 8
+  },
+  "frozen_rule_copies_match_freeze": true,
+  "heldout_file_unchanged_since_freeze": true,
+  "invented_quotes_shown": 0,
+  "min_recall_per_type": 0.1429,
+  "planted": 51,
+  "planted_found": 17,
+  "rules_unchanged_since_freeze": false,
+  "values_checked": 18,
+  "values_correct": 8
+ },
+ "met": {
+  "clean_false_alarm_rate": true,
+  "invented_quotes": true,
+  "recall_per_type": false,
+  "values_correct_rate": false
+ },
+ "notes": "Synthetic, made-up documents read by the clause rules alone. Reported separately from the development set and never used to tune rules: a miss here is listed under failures and stays a miss. The headline numbers are scored with verbatim copies of the rule files as frozen (frozen_rule_copies_match_freeze), so later rule changes cannot move them; measured.current_rules shows the current rules on the same set, which is no longer held-out once rules_unchanged_since_freeze is false.",
+ "per_class": {
+  "arbitration_waiver": {
+   "correct": 3,
+   "n": 6,
+   "rate": 0.5
+  },
+  "auto_renewal": {
+   "correct": 1,
+   "n": 6,
+   "rate": 0.1667
+  },
+  "cancellation": {
+   "correct": 2,
+   "n": 6,
+   "rate": 0.3333
+  },
+  "data_sharing": {
+   "correct": 1,
+   "n": 7,
+   "rate": 0.1429
+  },
+  "deposit_deduction": {
+   "correct": 1,
+   "n": 6,
+   "rate": 0.1667
+  },
+  "early_termination_fee": {
+   "correct": 4,
+   "n": 7,
+   "rate": 0.5714
+  },
+  "liability_waiver": {
+   "correct": 2,
+   "n": 6,
+   "rate": 0.3333
+  },
+  "price_increase": {
+   "correct": 3,
+   "n": 7,
+   "rate": 0.4286
+  }
+ },
+ "product": "fineprint",
+ "rule_version": "fineprint-rules-1.2.0",
+ "sample_source": "synthetic, fictional held-out set written separately from the development set; eval/fineprint/heldout/sentences.json",
+ "targets": {
+  "clean_false_alarm_rate": "false alarms on clean documents <= 5%",
+  "invented_quotes": "invented quotes shown = 0",
+  "recall_per_type": "recall >= 95% per type",
+  "values_correct_rate": "amounts and periods all correct"
+ },
+ "undecidable": 0
+}

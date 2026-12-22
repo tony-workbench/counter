@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help — how to use Counter and delete your data | Counter</title>
+<meta name="description" content="How Counter works, what it will not do, and how to delete everything you entered.">
+<link rel="icon" type="image/svg+xml" href="/assets/counter.svg">
+<link rel="stylesheet" href="/assets/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
+  <h1>Help</h1>
+
+  <section aria-labelledby="what-h">
+    <h2 id="what-h">What the five tools do</h2>
+    <p>Every tool starts empty; Try an example fills one marked example. You fill in your own quote, contract, store policy, order or label; nothing comes with the five buyer tools.</p>
+    <ul>
+      <li><a href="/haggle/">Haggle</a>: enter your budget and paste a seller's quote; get the all-in price, blocked if it is over your budget, with every number tied to the quote's words. Nothing is bought without your approval.</li>
+      <li><a href="/fineprint/">Fine Print</a>: paste your contract or terms; get the renewal, cancellation, fee, price, data and dispute clauses, each with its page and exact words, and the questions to ask before signing.</li>
+      <li><a href="/policybook/">Store Policy Book</a>: add a store and paste its policy; each value is proposed with the sentence it comes from, and you look up the rule for the day you bought something.</li>
+      <li><a href="/returnby/">Return By</a>: fill in an order and the store's return rules; get the last day to request, ship or deliver a return, per item, with a reminder and refund follow-up.</li>
+      <li><a href="/recallcheck/">Recall Check</a>: compares the values on your label with the recall notices you enter, condition by condition, and says what is still missing.</li>
+    </ul>
+    <h3 id="links">Links between the tools</h3>
+    <p>A result can offer a few of its fields to the next tool: a Haggle quote to Fine Print, Store Policy Book or Return By; a
+      contract or a store's policy version to Return By; a Return By order to Store Policy Book or Recall Check. Only the listed fields pass, and only after you say yes on
+      <a href="/dossier/">Your purchases and links</a>. A hand-off file carries a link to another copy of this program.</p>
+    <p>When something is not stated in the evidence a tool says so instead of guessing.</p>
+  </section>
+
+  <section aria-labelledby="wont-h">
+    <h2 id="wont-h">What Counter won't do</h2>
+    <ul>
+      <li>Pay, order, sign, cancel or ask for a refund in your name, or contact anyone outside the deal.</li>
+      <li>Accept a quote without the buyer's own yes on the exact total.</li>
+      <li>Go under the owner's lowest price.</li>
+      <li>Send a sentence the owner did not approve.</li>
+      <li>Compare two currencies.</li>
+      <li>Let a model decide a price, a date or an approval.</li>
+      <li>Give legal, medical or safety advice.</li>
+      <li>Call a product safe on a model's word.</li>
+<!-- local:start -->
+      <li>Send anything off this computer unless you switched on a reader or a live look-up. Then every request is listed
+        <a href="/under-the-hood/">under the hood</a>.</li>
+<!-- local:end -->
+<!-- online:start
+      <li>Send anything off this computer. The online version has no model, and what is listed
+        <a href="/under-the-hood/">under the hood</a> stays empty.</li>
+online:end -->
+    </ul>
+  </section>
+
+  <section aria-labelledby="names-h">
+    <h2 id="names-h">Market</h2>
+    <p>The intended market is the United States; amounts are in US dollars.</p>
+  </section>
+
+  <section aria-labelledby="move-h">
+    <h2 id="move-h">Keep or move your data</h2>
+    <p>Your workspace opens only in this browser, with its own random token; there is no account, name or password. Before you clear
+      the browser's data or change computers, export each tool's data as JSON on its page, then import the file in the new place.</p>
+  </section>
+
+  <section aria-labelledby="delete-h">
+    <h2 id="delete-h">Leave and delete everything</h2>
+    <p>Deleting removes what you entered, everything read from it, reminders, links between tools and the search index.
+<!-- local:start -->
+      Restoring an old backup does not bring them back.
+<!-- local:end -->
+    </p>
+    <form id="del" class="panel">
+      <label for="confirm">Type <strong>delete everything</strong> to confirm</label>
+      <input id="confirm" name="confirm" autocomplete="off">
+      <div class="go-row"><button type="submit" class="danger">Delete my workspace</button></div>
+      <div id="del-out" aria-live="polite"></div>
+    </form>
+  </section>
+
+<!-- online:start
+  <section aria-labelledby="where-h">
+    <h2 id="where-h">Where this page runs</h2>
+    <p>Counter runs inside your browser. What you enter is kept in this browser on this device, and is not sent anywhere.
+      A browser can clear the data of a site you have not opened for a while (Safari after about a week), so save a copy with each
+      tool's save or export button.
+      The recorded purchase on the first page plays at once. The first step anywhere else downloads about __START_MB__ MB; after that
+      the browser reuses it.</p>
+    <p>The online version has no model: the buyer asks in lines of item and quantity, and every answer is made by rule.
+      To switch a reader on, or to use the HTTP API, the command line or the Skills, run Counter on your own computer.</p>
+  </section>
+online:end -->
+<!-- local:start -->
+  <section aria-labelledby="support-h">
+    <h2 id="support-h">Ask for help</h2>
+    <form id="support" class="panel">
+      <label for="topic">Topic</label>
+      <select id="topic" name="topic">
+        <option value="wrong_result">A result looks wrong</option>
+        <option value="delete_my_data">Delete my data</option>
+        <option value="other">Something else</option>
+      </select>
+      <label for="message">What happened</label>
+      <textarea id="message" name="message" required placeholder="Say which result, what you expected and what you saw. Leave out passwords and card numbers."></textarea>
+      <div class="go-row"><button type="submit">Send</button></div>
+      <div id="support-out" aria-live="polite"></div>
+    </form>
+  </section>
+
+  <section aria-labelledby="ops-h">
+    <h2 id="ops-h">When something goes wrong on our side</h2>
+    <p>Any single rule or data source can be switched off on its own, a store policy version can be withdrawn and the earlier
+      version applies again, and people who relied on it get a to-do. A capability that reads another workspace's data, submits an
+      unapproved transaction, calls a product safe, forges a quote or shows an unknown rule as a firm deadline is paused until the
+      impact is reviewed, fixed and retested. See <a href="/status.html">service status</a>.</p>
+  </section>
+<!-- local:end -->
+</main>
+<script src="/assets/app.js"></script>
+<script src="/assets/help.js"></script>
+</body>
+</html>

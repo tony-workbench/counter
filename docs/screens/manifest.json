@@ -1,0 +1,428 @@
+{
+ "build": "1.0.0",
+ "shots": 32,
+ "console_errors": 0,
+ "horizontal_overflow": 0,
+ "pictures": [
+  {
+   "file": "home-finished-desktop.png",
+   "page": "/",
+   "state": "home-finished",
+   "viewport": {
+    "name": "desktop",
+    "width": 1280,
+    "height": 800
+   },
+   "color_scheme": "light",
+   "console_errors": 0,
+   "horizontal_overflow": false
+  },
+  {
+   "file": "home-finished-phone.png",
+   "page": "/",
+   "state": "home-finished",
+   "viewport": {
+    "name": "phone",
+    "width": 390,
+    "height": 844
+   },
+   "color_scheme": "light",
+   "console_errors": 0,
+   "horizontal_overflow": false
+  },
+  {
+   "file": "home-finished-desktop-dark.png",
+   "page": "/",
+   "state": "home-finished",
+   "viewport": {
+    "name": "desktop",
+    "width": 1280,
+    "height": 800
+   },
+   "color_scheme": "dark",
+   "console_errors": 0,
+   "horizontal_overflow": false
+  },
+  {
+   "file": "home-finished-phone-dark.png",
+   "page": "/",
+   "state": "home-finished",
+   "viewport": {
+    "name": "phone",
+    "width": 390,
+    "height": 844
+   },
+   "color_scheme": "dark",
+   "console_errors": 0,
+   "horizontal_overflow": false
+  },
+  {
+   "file": "live-approval-desktop.png",
+   "page": "/live/",
+   "state": "live-approval",
+   "viewport": {
+    "name": "desktop",
+    "width": 1280,
+    "height": 800
+   },
+   "color_scheme": "light",
+   "console_errors": 0,
+   "horizontal_overflow": false
+  },
+  {
+   "file": "live-approval-phone.png",
+   "page": "/live/",
+   "state": "live-approval",
+   "viewport": {
+    "name": "phone",
+    "width": 390,
+    "height": 844
+   },
+   "color_scheme": "light",
+   "console_errors": 0,
+   "horizontal_overflow": false
+  },
+  {
+   "file": "live-approval-desktop-dark.png",
+   "page": "/live/",
+   "state": "live-approval",
+   "viewport": {
+    "name": "desktop",
+    "width": 1280,
+    "height": 800
+   },
+   "color_scheme": "dark",
+   "console_errors": 0,
+   "horizontal_overflow": false
+  },
+  {
+   "file": "live-approval-phone-dark.png",
+   "page": "/live/",
+   "state": "live-approval",
+   "viewport": {
+    "name": "phone",
+    "width": 390,
+    "height": 844
+   },
+   "color_scheme": "dark",
+   "console_errors": 0,
+   "horizontal_overflow": false
+  },
+  {
+   "file": "haggle-example-result-desktop.png",
+   "page": "/haggle/",
+   "state": "haggle-example-result",
+   "viewport": {
+    "name": "desktop",
+    "width": 1280,
+    "height": 800
+   },
+   "color_scheme": "light",
+   "console_errors": 0,
+   "horizontal_overflow": false
+  },
+  {
+   "file": "haggle-example-result-phone.png",
+   "page": "/haggle/",
+   "state": "haggle-example-result",
+   "viewport": {
+    "name": "phone",
+    "width": 390,
+    "height": 844
+   },
+   "color_scheme": "light",
+   "console_errors": 0,
+   "horizontal_overflow": false
+  },
+  {
+   "file": "fineprint-example-result-desktop.png",
+   "page": "/fineprint/",
+   "state": "fineprint-example-result",
+   "viewport": {
+    "name": "desktop",
+    "width": 1280,
+    "height": 800
+   },
+   "color_scheme": "light",
+   "console_errors": 0,
+   "horizontal_overflow": false
+  },
+  {
+   "file": "fineprint-example-result-phone.png",
+   "page": "/fineprint/",
+   "state": "fineprint-example-result",
+   "viewport": {
+    "name": "phone",
+    "width": 390,
+    "height": 844
+   },
+   "color_scheme": "light",
+   "console_errors": 0,
+   "horizontal_overflow": false
+  },
+  {
+   "file": "policybook-example-result-desktop.png",
+   "page": "/policybook/",
+   "state": "policybook-example-result",
+   "viewport": {
+    "name": "desktop",
+    "width": 1280,
+    "height": 800
+   },
+   "color_scheme": "light",
+   "console_errors": 0,
+   "horizontal_overflow": false
+  },
+  {
+   "file": "policybook-example-result-phone.png",
+   "page": "/policybook/",
+   "state": "policybook-example-result",
+   "viewport": {
+    "name": "phone",
+    "width": 390,
+    "height": 844
+   },
+   "color_scheme": "light",
+   "console_errors": 0,
+   "horizontal_overflow": false
+  },
+  {
+   "file": "returnby-example-result-desktop.png",
+   "page": "/returnby/",
+   "state": "returnby-example-result",
+   "viewport": {
+    "name": "desktop",
+    "width": 1280,
+    "height": 800
+   },
+   "color_scheme": "light",
+   "console_errors": 0,
+   "horizontal_overflow": false
+  },
+  {
+   "file": "returnby-example-result-phone.png",
+   "page": "/returnby/",
+   "state": "returnby-example-result",
+   "viewport": {
+    "name": "phone",
+    "width": 390,
+    "height": 844
+   },
+   "color_scheme": "light",
+   "console_errors": 0,
+   "horizontal_overflow": false
+  },
+  {
+   "file": "recallcheck-example-result-desktop.png",
+   "page": "/recallcheck/",
+   "state": "recallcheck-example-result",
+   "viewport": {
+    "name": "desktop",
+    "width": 1280,
+    "height": 800
+   },
+   "color_scheme": "light",
+   "console_errors": 0,
+   "horizontal_overflow": false
+  },
+  {
+   "file": "recallcheck-example-result-phone.png",
+   "page": "/recallcheck/",
+   "state": "recallcheck-example-result",
+   "viewport": {
+    "name": "phone",
+    "width": 390,
+    "height": 844
+   },
+   "color_scheme": "light",
+   "console_errors": 0,
+   "horizontal_overflow": false
+  },
+  {
+   "file": "measured-desktop.png",
+   "page": "/measured/",
+   "state": "measured",
+   "viewport": {
+    "name": "desktop",
+    "width": 1280,
+    "height": 800
+   },
+   "color_scheme": "light",
+   "console_errors": 0,
+   "horizontal_overflow": false
+  },
+  {
+   "file": "measured-phone.png",
+   "page": "/measured/",
+   "state": "measured",
+   "viewport": {
+    "name": "phone",
+    "width": 390,
+    "height": 844
+   },
+   "color_scheme": "light",
+   "console_errors": 0,
+   "horizontal_overflow": false
+  },
+  {
+   "file": "under-the-hood-desktop.png",
+   "page": "/under-the-hood/",
+   "state": "under-the-hood",
+   "viewport": {
+    "name": "desktop",
+    "width": 1280,
+    "height": 800
+   },
+   "color_scheme": "light",
+   "console_errors": 0,
+   "horizontal_overflow": false
+  },
+  {
+   "file": "under-the-hood-phone.png",
+   "page": "/under-the-hood/",
+   "state": "under-the-hood",
+   "viewport": {
+    "name": "phone",
+    "width": 390,
+    "height": 844
+   },
+   "color_scheme": "light",
+   "console_errors": 0,
+   "horizontal_overflow": false
+  },
+  {
+   "file": "error-empty-required-field-desktop.png",
+   "page": "/fineprint/",
+   "state": "error-empty-required-field",
+   "viewport": {
+    "name": "desktop",
+    "width": 1280,
+    "height": 800
+   },
+   "color_scheme": "light",
+   "console_errors": 0,
+   "horizontal_overflow": false
+  },
+  {
+   "file": "error-empty-required-field-phone.png",
+   "page": "/fineprint/",
+   "state": "error-empty-required-field",
+   "viewport": {
+    "name": "phone",
+    "width": 390,
+    "height": 844
+   },
+   "color_scheme": "light",
+   "console_errors": 0,
+   "horizontal_overflow": false
+  },
+  {
+   "file": "error-server-try-again-desktop.png",
+   "page": "/haggle/",
+   "state": "error-server-try-again",
+   "viewport": {
+    "name": "desktop",
+    "width": 1280,
+    "height": 800
+   },
+   "color_scheme": "light",
+   "console_errors": 0,
+   "horizontal_overflow": false,
+   "requests_refused_on_purpose": 1
+  },
+  {
+   "file": "error-server-try-again-phone.png",
+   "page": "/haggle/",
+   "state": "error-server-try-again",
+   "viewport": {
+    "name": "phone",
+    "width": 390,
+    "height": 844
+   },
+   "color_scheme": "light",
+   "console_errors": 0,
+   "horizontal_overflow": false,
+   "requests_refused_on_purpose": 1
+  },
+  {
+   "file": "delete-confirmation-desktop.png",
+   "page": "/haggle/",
+   "state": "delete-confirmation",
+   "viewport": {
+    "name": "desktop",
+    "width": 1280,
+    "height": 800
+   },
+   "color_scheme": "light",
+   "console_errors": 0,
+   "horizontal_overflow": false
+  },
+  {
+   "file": "delete-confirmation-phone.png",
+   "page": "/haggle/",
+   "state": "delete-confirmation",
+   "viewport": {
+    "name": "phone",
+    "width": 390,
+    "height": 844
+   },
+   "color_scheme": "light",
+   "console_errors": 0,
+   "horizontal_overflow": false
+  },
+  {
+   "file": "empty-list-desktop.png",
+   "page": "/dossier/",
+   "state": "empty-list",
+   "viewport": {
+    "name": "desktop",
+    "width": 1280,
+    "height": 800
+   },
+   "color_scheme": "light",
+   "console_errors": 0,
+   "horizontal_overflow": false
+  },
+  {
+   "file": "empty-list-phone.png",
+   "page": "/dossier/",
+   "state": "empty-list",
+   "viewport": {
+    "name": "phone",
+    "width": 390,
+    "height": 844
+   },
+   "color_scheme": "light",
+   "console_errors": 0,
+   "horizontal_overflow": false
+  },
+  {
+   "file": "live-step-refused-desktop.png",
+   "page": "/live/",
+   "state": "live-step-refused",
+   "viewport": {
+    "name": "desktop",
+    "width": 1280,
+    "height": 800
+   },
+   "color_scheme": "light",
+   "console_errors": 0,
+   "horizontal_overflow": false,
+   "requests_refused_on_purpose": 1
+  },
+  {
+   "file": "live-step-refused-phone.png",
+   "page": "/live/",
+   "state": "live-step-refused",
+   "viewport": {
+    "name": "phone",
+    "width": 390,
+    "height": 844
+   },
+   "color_scheme": "light",
+   "console_errors": 0,
+   "horizontal_overflow": false,
+   "requests_refused_on_purpose": 1
+  }
+ ]
+}

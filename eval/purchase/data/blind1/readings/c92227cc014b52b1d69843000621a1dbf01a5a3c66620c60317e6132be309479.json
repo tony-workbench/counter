@@ -1,0 +1,32 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "gear tune",
+    "part": 3,
+    "quantity": 2,
+    "quote": "the gears sorted out so they shift smoothly on 2 bikes"
+   },
+   {
+    "item": "tyre fitting",
+    "part": 4,
+    "quantity": 2,
+    "quote": "2 tyres that need putting onto the wheels"
+   },
+   {
+    "item": "full safety check",
+    "part": 5,
+    "quantity": 3,
+    "quote": "look over 3 bikes from top to bottom to make sure everything is safe to ride"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   2,
+   6
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

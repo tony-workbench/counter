@@ -1,0 +1,158 @@
+{
+ "name": "Fine Print regression set",
+ "rules": "Append-only. Entries are never edited or removed: add a new entry at the end (next n). state 'fixed' entries must pass (tests/test_fineprint_regression.py replays them); 'open' entries record a known miss and are replayed and reported, not asserted. When an open miss is fixed, append a new 'fixed' entry with the same sentence. locked_sha256 covers the first locked_count entries.",
+ "locked_count": 14,
+ "locked_sha256": "abfcbf965f60a42e3d4a832fa7866402ee201c1b61af131830a2d005e3a5eb67",
+ "entries": [
+  {
+   "n": 1,
+   "added_on": "2026-12-13",
+   "source": "audit P4.7",
+   "state": "fixed",
+   "sentence": "We do not sell your personal information, except to our advertising partners.",
+   "expect": {
+    "type": "data_sharing",
+    "status": "to_verify"
+   }
+  },
+  {
+   "n": 2,
+   "added_on": "2026-12-13",
+   "source": "audit P4.7",
+   "state": "fixed",
+   "sentence": "No early termination fee applies, except that a $200 fee applies if you leave in the first six months.",
+   "expect": {
+    "type": "early_termination_fee",
+    "status": "to_verify",
+    "amount_minor": 20000
+   }
+  },
+  {
+   "n": 3,
+   "added_on": "2026-12-13",
+   "source": "audit P4.7",
+   "state": "fixed",
+   "sentence": "We will not charge an early termination fee unless you cancel during the first year, in which case the fee is $100.",
+   "expect": {
+    "type": "early_termination_fee",
+    "status": "to_verify",
+    "amount_minor": 10000
+   }
+  },
+  {
+   "n": 4,
+   "added_on": "2026-12-13",
+   "source": "first scoring, development injections",
+   "state": "fixed",
+   "sentence": "The monthly price will not increase during the term, other than a yearly adjustment for inflation.",
+   "expect": {
+    "type": "price_increase",
+    "status": "to_verify"
+   }
+  },
+  {
+   "n": 5,
+   "added_on": "2026-12-13",
+   "source": "audit (skill amounts)",
+   "state": "fixed",
+   "sentence": "If you cancel early you must pay an early termination fee of 250 dollars.",
+   "expect": {
+    "type": "early_termination_fee",
+    "amount_minor": 25000
+   }
+  },
+  {
+   "n": 6,
+   "added_on": "2026-12-13",
+   "source": "audit (skill amounts)",
+   "state": "fixed",
+   "sentence": "If you cancel early you must pay an early termination fee of USD 250.",
+   "expect": {
+    "type": "early_termination_fee",
+    "amount_minor": 25000
+   }
+  },
+  {
+   "n": 7,
+   "added_on": "2026-12-13",
+   "source": "audit (skill amounts)",
+   "state": "fixed",
+   "sentence": "If you cancel early you must pay an early termination fee of two hundred fifty dollars.",
+   "expect": {
+    "type": "early_termination_fee",
+    "status": "to_verify"
+   }
+  },
+  {
+   "n": 8,
+   "added_on": "2026-12-13",
+   "source": "development set hard negative",
+   "state": "fixed",
+   "sentence": "We do not sell your personal information.",
+   "expect": {
+    "no_card": true
+   }
+  },
+  {
+   "n": 9,
+   "added_on": "2026-12-13",
+   "source": "development set hard negative",
+   "state": "fixed",
+   "sentence": "The monthly price will not increase during the term.",
+   "expect": {
+    "no_card": true
+   }
+  },
+  {
+   "n": 10,
+   "added_on": "2026-12-13",
+   "source": "first scoring, real documents (Partnership Agreement): false alarm, open",
+   "state": "open",
+   "sentence": "The parties agree to maintain the confidential nature of all disputes and disagreements between them as Confidential Information, including informal negotiations, mediation, or arbitration, except as may be necessary to prepare for or conduct these dispute resolution procedures or unless otherwise required by law or judicial decision.",
+   "expect": {
+    "no_card": true
+   }
+  },
+  {
+   "n": 11,
+   "added_on": "2026-12-13",
+   "source": "first scoring, held-out set: miss, open",
+   "state": "open",
+   "sentence": "Your membership rolls over into a new 12-month term on each anniversary unless you tell us otherwise.",
+   "expect": {
+    "type": "auto_renewal"
+   }
+  },
+  {
+   "n": 12,
+   "added_on": "2026-12-13",
+   "source": "first scoring, held-out set: miss, open",
+   "state": "open",
+   "sentence": "We never pass your details to other companies, other than to the debt collectors we use when an account is overdue.",
+   "expect": {
+    "type": "data_sharing",
+    "status": "to_verify"
+   }
+  },
+  {
+   "n": 13,
+   "added_on": "2026-12-13",
+   "source": "first scoring, held-out set: miss, open",
+   "state": "open",
+   "sentence": "Any unpaid balance will be taken out of your $1,000 security deposit.",
+   "expect": {
+    "type": "deposit_deduction"
+   }
+  },
+  {
+   "n": 14,
+   "added_on": "2026-12-13",
+   "source": "first scoring, held-out set: miss, open",
+   "state": "open",
+   "sentence": "Location data collected by the app is sold to third-party data brokers.",
+   "expect": {
+    "type": "data_sharing"
+   }
+  }
+ ]
+}

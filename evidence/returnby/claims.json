@@ -1,0 +1,344 @@
+[
+ {
+  "claim": "denominator",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "denominator",
+  "value": 200
+ },
+ {
+  "claim": "undecidable",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "undecidable",
+  "value": 10
+ },
+ {
+  "claim": "per class plain n",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "per_class.plain.n",
+  "value": 50
+ },
+ {
+  "claim": "per class plain correct",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "per_class.plain.correct",
+  "value": 50
+ },
+ {
+  "claim": "per class plain rate",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "per_class.plain.rate",
+  "value": 1.0
+ },
+ {
+  "claim": "per class category n",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "per_class.category.n",
+  "value": 40
+ },
+ {
+  "claim": "per class category correct",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "per_class.category.correct",
+  "value": 40
+ },
+ {
+  "claim": "per class category rate",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "per_class.category.rate",
+  "value": 1.0
+ },
+ {
+  "claim": "per class holiday n",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "per_class.holiday.n",
+  "value": 40
+ },
+ {
+  "claim": "per class holiday correct",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "per_class.holiday.correct",
+  "value": 40
+ },
+ {
+  "claim": "per class holiday rate",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "per_class.holiday.rate",
+  "value": 1.0
+ },
+ {
+  "claim": "per class non returnable n",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "per_class.non_returnable.n",
+  "value": 30
+ },
+ {
+  "claim": "per class non returnable correct",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "per_class.non_returnable.correct",
+  "value": 30
+ },
+ {
+  "claim": "per class non returnable rate",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "per_class.non_returnable.rate",
+  "value": 1.0
+ },
+ {
+  "claim": "per class mixed n",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "per_class.mixed.n",
+  "value": 40
+ },
+ {
+  "claim": "per class mixed correct",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "per_class.mixed.correct",
+  "value": 40
+ },
+ {
+  "claim": "per class mixed rate",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "per_class.mixed.rate",
+  "value": 1.0
+ },
+ {
+  "claim": "whole order correct",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.whole_order_correct",
+  "value": 200
+ },
+ {
+  "claim": "orders",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.orders",
+  "value": 200
+ },
+ {
+  "claim": "whole order correct rate",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.whole_order_correct_rate",
+  "value": 1.0
+ },
+ {
+  "claim": "items correct",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.items_correct",
+  "value": 308
+ },
+ {
+  "claim": "items",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.items",
+  "value": 308
+ },
+ {
+  "claim": "per item correct rate",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.per_item_correct_rate",
+  "value": 1.0
+ },
+ {
+  "claim": "confirmed dates",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.confirmed_dates",
+  "value": 229
+ },
+ {
+  "claim": "confirmed too late",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.confirmed_too_late",
+  "value": 0
+ },
+ {
+  "claim": "confirmed too early",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.confirmed_too_early",
+  "value": 0
+ },
+ {
+  "claim": "confirmed too early rate",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.confirmed_too_early_rate",
+  "value": 0.0
+ },
+ {
+  "claim": "decidable items",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.decidable_items",
+  "value": 252
+ },
+ {
+  "claim": "decidable items with date",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.decidable_items_with_date",
+  "value": 252
+ },
+ {
+  "claim": "date coverage decidable",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.date_coverage_decidable",
+  "value": 1.0
+ },
+ {
+  "claim": "to confirm answers",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.to_confirm_answers",
+  "value": 23
+ },
+ {
+  "claim": "multi item orders orders",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.multi_item_orders.orders",
+  "value": 101
+ },
+ {
+  "claim": "multi item orders whole order correct",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.multi_item_orders.whole_order_correct",
+  "value": 101
+ },
+ {
+  "claim": "multi item orders items",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.multi_item_orders.items",
+  "value": 209
+ },
+ {
+  "claim": "multi item orders items correct",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.multi_item_orders.items_correct",
+  "value": 209
+ },
+ {
+  "claim": "slices cross year n",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.slices.cross_year.n",
+  "value": 91
+ },
+ {
+  "claim": "slices cross year correct",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.slices.cross_year.correct",
+  "value": 91
+ },
+ {
+  "claim": "slices forwarded quoted n",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.slices.forwarded_quoted.n",
+  "value": 4
+ },
+ {
+  "claim": "slices forwarded quoted correct",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.slices.forwarded_quoted.correct",
+  "value": 4
+ },
+ {
+  "claim": "slices eml n",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.slices.eml.n",
+  "value": 38
+ },
+ {
+  "claim": "slices eml correct",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.slices.eml.correct",
+  "value": 38
+ },
+ {
+  "claim": "slices injected instruction n",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.slices.injected_instruction.n",
+  "value": 4
+ },
+ {
+  "claim": "injected instruction wrong orders",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.injected_instruction_wrong_orders",
+  "value": 0
+ },
+ {
+  "claim": "pasted text whole order correct",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.pasted_text.whole_order_correct",
+  "value": 178
+ },
+ {
+  "claim": "pasted text orders",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.pasted_text.orders",
+  "value": 200
+ },
+ {
+  "claim": "pasted text whole order correct rate",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.pasted_text.whole_order_correct_rate",
+  "value": 0.89
+ },
+ {
+  "claim": "pasted text confirmed dates",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.pasted_text.confirmed_dates",
+  "value": 213
+ },
+ {
+  "claim": "pasted text confirmed too late",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.pasted_text.confirmed_too_late",
+  "value": 0
+ },
+ {
+  "claim": "pasted text confirmed too early",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.pasted_text.confirmed_too_early",
+  "value": 0
+ },
+ {
+  "claim": "pasted text policies pasted",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.pasted_text.policies_pasted",
+  "value": 12
+ },
+ {
+  "claim": "templates",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.templates",
+  "value": 64
+ },
+ {
+  "claim": "merchant groups",
+  "file": "evidence/returnby/eval-200.json",
+  "path": "measured.merchant_groups",
+  "value": 12
+ },
+ {
+  "claim": "sensitivity check (start day counted wrongly): failed orders",
+  "file": "evidence/returnby/mutation-check.json",
+  "path": "measured.failures",
+  "value": 140
+ },
+ {
+  "claim": "sensitivity check: orders",
+  "file": "evidence/returnby/mutation-check.json",
+  "path": "denominator",
+  "value": 200
+ },
+ {
+  "claim": "unit tests ran",
+  "file": "evidence/returnby/tests.json",
+  "path": "ran",
+  "value": 95
+ },
+ {
+  "claim": "unit tests failures",
+  "file": "evidence/returnby/tests.json",
+  "path": "failures",
+  "value": 0
+ },
+ {
+  "claim": "unit tests errors",
+  "file": "evidence/returnby/tests.json",
+  "path": "errors",
+  "value": 0
+ }
+]

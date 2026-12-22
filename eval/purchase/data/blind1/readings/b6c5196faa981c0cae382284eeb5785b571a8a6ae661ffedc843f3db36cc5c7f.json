@@ -1,0 +1,33 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "tyre fitting",
+    "part": 2,
+    "quantity": 6,
+    "quote": "6 tyres put onto the rims"
+   },
+   {
+    "item": "gear tune",
+    "part": 3,
+    "quantity": 2,
+    "quote": "2 bikes that need their gears adjusted"
+   },
+   {
+    "item": "brake service",
+    "part": 3,
+    "quantity": 5,
+    "quote": "5 bikes needing a full brake check and adjustment"
+   }
+  ],
+  "not_on_list": [
+   4
+  ],
+  "not_requests": [
+   1,
+   5
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

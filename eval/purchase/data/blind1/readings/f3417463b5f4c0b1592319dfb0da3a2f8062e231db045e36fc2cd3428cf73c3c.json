@@ -1,0 +1,25 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "lawn mowing",
+    "part": 2,
+    "quantity": 1,
+    "quote": "1 lawn cut"
+   },
+   {
+    "item": "leaf collection",
+    "part": 3,
+    "quantity": 4,
+    "quote": "4 bags of leaves picked up"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   4
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

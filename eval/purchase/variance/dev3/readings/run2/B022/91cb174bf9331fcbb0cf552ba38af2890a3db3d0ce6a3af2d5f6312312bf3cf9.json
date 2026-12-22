@@ -1,0 +1,17 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "answers": [
+   {
+    "item": "fruit tray",
+    "n": 1
+   }
+  ]
+ },
+ "task": "quotedesk_confirm_items",
+ "usage": {
+  "cached_input_tokens": 0,
+  "input_tokens": 352,
+  "output_tokens": 181
+ }
+}

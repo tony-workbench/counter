@@ -1,0 +1,54 @@
+{
+ "batch": "rule-checks",
+ "dataset_version": "policybook-synthetic-150-v2",
+ "denominator": 1350,
+ "errors": {
+  "drawn": {
+   "added_date_as_effective": 42,
+   "copy_injected": 3,
+   "drop_conflict": 6,
+   "invented_quote": 7,
+   "not_stated_as_not_offered": 5,
+   "wrong_number": 5
+  },
+  "rates": {
+   "added_date_as_effective": 0.3,
+   "copy_injected": 1.0,
+   "drop_conflict": 0.3,
+   "invented_quote": 0.04,
+   "not_stated_as_not_offered": 0.04,
+   "wrong_number": 0.05
+  },
+  "seed": 11
+ },
+ "failures": [],
+ "generated_by": "eval/policybook/run.py",
+ "measured": {
+  "after_checks_added_day_as_date": 0,
+  "after_checks_handed_to_buyer": 26,
+  "after_checks_invented_quotes": 0,
+  "after_checks_wrong": 0,
+  "as_proposed_added_day_as_date": 5,
+  "as_proposed_handed_to_buyer": 0,
+  "as_proposed_invented_quotes": 7,
+  "as_proposed_wrong": 19,
+  "errors_put_in": 68,
+  "fields": 1350
+ },
+ "met": {
+  "after_checks_added_day_as_date": true,
+  "after_checks_invented_quotes": true,
+  "after_checks_wrong": true
+ },
+ "notes": "The errors are put in on purpose at seeded rates; this measures the checks, not how often any reader or model is wrong.",
+ "product": "policybook",
+ "rule_version": "policybook-rules-2026.12.2",
+ "sample_source": "synthetic pages written by eval/policybook/gen.py, seed 20261213",
+ "simulated_model": false,
+ "targets": {
+  "after_checks_added_day_as_date": "the day added never stands in for the date",
+  "after_checks_invented_quotes": "no sentence that is not in the text",
+  "after_checks_wrong": "no wrong value is shown as read"
+ },
+ "undecidable": 0
+}

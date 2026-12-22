@@ -1,0 +1,14 @@
+{
+ "note": "Rule set hash per RULE_VERSION, recorded before scoring. Append-only: changing counter/haggle/engine.py, amounts.py, reading.py or transactions.py needs a new RULE_VERSION. Checked by eval/haggle/check.py and tests/test_haggle_regression.py.",
+ "versions": {
+  "haggle-rules-2026.12.1": "sha256:e926ade5795e1a1f3f5fcdc8fdbee63901a0485c85ca3433e41db750db11195a",
+  "haggle-rules-2026.12.2": "sha256:cebcd5af8b99b6826dddad05d1d29fdb5df5428eb04764484cf9a08d973f77ef",
+  "haggle-rules-2026.12.3": "sha256:6c685ebec3da882a67e240ca4c4e650fedf0cf764114810e237130a5d3238d3d",
+  "haggle-rules-2026.12.4": "sha256:ae865b2f65d42952238c12f58f8aa11500e4b6f6ee1620f5b18a20d7323a8855",
+  "haggle-rules-2026.12.5": "sha256:dd8018264a6426753b73e6b71129362b3e17e241487bad3661471633452cb32c",
+  "haggle-rules-2026.12.6": "sha256:2b7f2921a2a0a5c1d1983f71eb8831f206c6df3c19e9e0bd990f3cc80ec69b75",
+  "haggle-rules-2026.12.7": "sha256:299e93331ad96919ae816dd718a0bf9e2f959b5c235413c0ab0b5bc87ef21ced",
+  "haggle-rules-2026.12.8": "sha256:50929d207bc0625dfb82b90555acd89dabcb26c1e5eaf4260ba2d5e0f4412f38",
+  "haggle-rules-2026.12.9": "sha256:1d264b71cced76502c7f3408683b6b250e4c89166f572574586904bfcb6475c5"
+ }
+}

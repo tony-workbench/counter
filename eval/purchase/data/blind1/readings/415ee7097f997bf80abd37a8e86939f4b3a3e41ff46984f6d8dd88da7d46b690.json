@@ -1,0 +1,12 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "answers": [
+   {
+    "item": "fridge clean",
+    "n": 1
+   }
+  ]
+ },
+ "task": "quotedesk_confirm_items"
+}

@@ -1,0 +1,33 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "banner print",
+    "part": 4,
+    "quantity": 1,
+    "quote": "1 big vinyl banner"
+   },
+   {
+    "item": "booklet binding",
+    "part": 5,
+    "quantity": 4,
+    "quote": "4 little handbooks bound"
+   },
+   {
+    "item": "business card box",
+    "part": 6,
+    "quantity": 1,
+    "quote": "1 box of cards with my name and contact info on them"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   2,
+   3,
+   7
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

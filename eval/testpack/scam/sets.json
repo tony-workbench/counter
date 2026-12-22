@@ -1,0 +1,8 @@
+{
+ "example": {
+  "status": "example",
+  "items": 12,
+  "sha256": "b81ee1f343ac784fd5e2f85f4547cc8b54c8e5e742ed39bab9960855dd15a8ff",
+  "note": "An example only: twelve invented messages that show the format. Every sender, name and message is made up, and no score on it means anything."
+ }
+}

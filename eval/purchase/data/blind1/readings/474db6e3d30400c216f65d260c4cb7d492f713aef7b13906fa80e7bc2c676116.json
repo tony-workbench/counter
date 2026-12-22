@@ -1,0 +1,27 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "chain replacement",
+    "part": 2,
+    "quantity": 5,
+    "quote": "5 new chains put on"
+   },
+   {
+    "item": "brake service",
+    "part": 3,
+    "quantity": 3,
+    "quote": "3 bikes that need their brakes tuned up"
+   }
+  ],
+  "not_on_list": [
+   4
+  ],
+  "not_requests": [
+   1,
+   5
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

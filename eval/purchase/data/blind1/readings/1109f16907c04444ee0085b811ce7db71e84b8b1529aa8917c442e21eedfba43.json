@@ -1,0 +1,32 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "wheel truing",
+    "part": 3,
+    "quantity": 6,
+    "quote": "6 wobbly wheels that need straightening"
+   },
+   {
+    "item": "chain replacement",
+    "part": 4,
+    "quantity": 1,
+    "quote": "1 rusty chain swapped out for a fresh one"
+   },
+   {
+    "item": "gear tune",
+    "part": 5,
+    "quantity": 3,
+    "quote": "3 bikes need their shifting adjusted"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   2,
+   6
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

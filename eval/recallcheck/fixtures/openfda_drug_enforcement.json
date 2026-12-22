@@ -1,0 +1,81 @@
+{
+ "_fixture": {
+  "fictional": true,
+  "label": "FICTIONAL notices for the evaluation and the tests. Brands, models and notice numbers are invented; the JSON layout follows the real API response so the adapter code is the same.",
+  "live": false,
+  "records": 2,
+  "shape_of": "https://api.fda.gov/drug/enforcement.json",
+  "snapshot_at": "2026-12-12T00:00:00Z",
+  "source": "openfda_drug_enforcement",
+  "version": "fixture-2026-12-12.2"
+ },
+ "response": {
+  "meta": {
+   "disclaimer": "Fictional fixture shaped like an openFDA enforcement response; not FDA data.",
+   "last_updated": "2026-12-12",
+   "license": "https://open.fda.gov/license/",
+   "results": {
+    "limit": 100,
+    "skip": 0,
+    "total": 2
+   },
+   "terms": "https://open.fda.gov/terms/"
+  },
+  "results": [
+   {
+    "address_1": "1 Example Way",
+    "address_2": "",
+    "center_classification_date": "20261015",
+    "city": "Exampleville",
+    "classification": "Class II",
+    "code_info": "Lot codes CL2604 and CL2605",
+    "country": "United States",
+    "distribution_pattern": "Nationwide (fictional)",
+    "event_id": "FICT-001",
+    "initial_firm_notification": "Press Release",
+    "more_code_info": "",
+    "openfda": {},
+    "postal_code": "00000",
+    "product_description": "Clearleaf Allergy Relief Tablets (fictional product), 10 mg, 30-count bottles",
+    "product_quantity": "Fictional quantity",
+    "product_type": "Drugs",
+    "reason_for_recall": "Failed dissolution specifications.",
+    "recall_initiation_date": "20261015",
+    "recall_number": "FICT-FDA-26D-001",
+    "recalling_firm": "Clearleaf Pharma (fictional)",
+    "report_date": "20261015",
+    "state": "XX",
+    "status": "Ongoing",
+    "termination_date": "",
+    "voluntary_mandated": "Voluntary: Firm initiated"
+   },
+   {
+    "address_1": "1 Example Way",
+    "address_2": "",
+    "center_classification_date": "20261102",
+    "city": "Exampleville",
+    "classification": "Class II",
+    "code_info": "Lot codes NF1001 through NF1040",
+    "country": "United States",
+    "distribution_pattern": "Nationwide (fictional)",
+    "event_id": "FICT-002",
+    "initial_firm_notification": "Press Release",
+    "more_code_info": "",
+    "openfda": {},
+    "postal_code": "00000",
+    "product_description": "Northfen Cough Syrup (fictional product), 4 fl oz bottles",
+    "product_quantity": "Fictional quantity",
+    "product_type": "Drugs",
+    "reason_for_recall": "Microbial contamination.",
+    "recall_initiation_date": "20261102",
+    "recall_number": "FICT-FDA-26D-002",
+    "recalling_firm": "Northfen Labs (fictional)",
+    "report_date": "20261102",
+    "state": "XX",
+    "status": "Ongoing",
+    "termination_date": "",
+    "voluntary_mandated": "Voluntary: Firm initiated"
+   }
+  ]
+ }
+}

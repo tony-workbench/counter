@@ -1,0 +1,21 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "answers": [
+   {
+    "item": "cheese board",
+    "n": 1
+   },
+   {
+    "item": "fruit tray",
+    "n": 2
+   }
+  ]
+ },
+ "task": "quotedesk_confirm_items",
+ "usage": {
+  "cached_input_tokens": 0,
+  "input_tokens": 369,
+  "output_tokens": 183
+ }
+}

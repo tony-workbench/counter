@@ -1,0 +1,28 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "oven clean",
+    "part": 4,
+    "quantity": 2,
+    "quote": "2 ovens thoroughly scrubbed inside"
+   },
+   {
+    "item": "fridge clean",
+    "part": 5,
+    "quantity": 4,
+    "quote": "4 refrigerators wiped down inside and out"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   2,
+   3,
+   6,
+   7
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

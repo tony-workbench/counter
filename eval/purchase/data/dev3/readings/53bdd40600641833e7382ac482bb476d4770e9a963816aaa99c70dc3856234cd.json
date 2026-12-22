@@ -1,0 +1,25 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "gear tune",
+    "part": 2,
+    "quantity": 1,
+    "quote": "the gears adjusted on 1 bike"
+   },
+   {
+    "item": "full safety check",
+    "part": 3,
+    "quantity": 6,
+    "quote": "a thorough top to bottom inspection on 6 bikes to make sure they re safe to ride"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   4
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

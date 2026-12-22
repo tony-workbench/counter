@@ -1,0 +1,640 @@
+{
+ "approved_sentences": [
+  {
+   "answer": "We work Monday to Saturday, 8am to 6pm.",
+   "effective_from": "2026-12-01",
+   "id": "R-hours",
+   "keywords": [
+    "open",
+    "hours",
+    "saturday"
+   ]
+  },
+  {
+   "answer": "Pets are welcome, but please keep them in another room while we work.",
+   "effective_from": "2026-12-01",
+   "id": "R-pets",
+   "keywords": [
+    "pet",
+    "pets",
+    "dog",
+    "cat"
+   ]
+  },
+  {
+   "answer": "If you are not happy, tell us within 2 days and we put it right at no charge.",
+   "effective_from": "2026-12-01",
+   "id": "R-redo",
+   "keywords": [
+    "guarantee",
+    "redo",
+    "unhappy"
+   ]
+  },
+  {
+   "answer": "You can cancel or move a booking up to 24 hours before it at no charge.",
+   "effective_from": "2026-12-01",
+   "id": "R-cancel",
+   "keywords": [
+    "cancel",
+    "reschedule"
+   ]
+  }
+ ],
+ "buyer_checks": 3,
+ "buyer_checks_the_shop_can_see": 0,
+ "chain_ok": true,
+ "clock": "2026-12-14T15:00:00Z",
+ "format": "counter-recording/1",
+ "frames": [
+  {
+   "messages": [
+    {
+     "fields": {
+      "text": "Is it a problem if my dog is home that day?"
+     },
+     "from": "buyer",
+     "kind": "ask",
+     "seq": 1
+    }
+   ],
+   "n": 1,
+   "person": "typed by the buyer",
+   "stage": "talking",
+   "title": "The buyer asks a question",
+   "who": "buyer"
+  },
+  {
+   "agent": {
+    "did": [
+     {
+      "kind": "answer",
+      "reply_to": 1,
+      "result_id": "<id 1>",
+      "seq": 2,
+      "why": "1 of 1 answered"
+     }
+    ]
+   },
+   "messages": [
+    {
+     "fields": {
+      "sentences": [
+       {
+        "rule_id": "R-pets",
+        "rule_version": "v1",
+        "text": "Pets are welcome, but please keep them in another room while we work."
+       }
+      ],
+      "text": "Pets are welcome, but please keep them in another room while we work. [R-pets]"
+     },
+     "from": "shop",
+     "kind": "answer",
+     "seq": 2
+    }
+   ],
+   "n": 2,
+   "person": null,
+   "stage": "talking",
+   "title": "The shop's agent answers with an approved sentence",
+   "who": "shop"
+  },
+  {
+   "agent": {
+    "did": [
+     {
+      "kind": "quote_request",
+      "result_id": null,
+      "seq": 3,
+      "why": "ask the shop for a quote"
+     }
+    ]
+   },
+   "messages": [
+    {
+     "fields": {
+      "text": "Could you tidy two bedrooms and scrub the oven?"
+     },
+     "from": "buyer",
+     "kind": "quote_request",
+     "seq": 3
+    }
+   ],
+   "n": 3,
+   "person": null,
+   "stage": "talking",
+   "title": "The buyer's agent asks for a quote",
+   "who": "buyer"
+  },
+  {
+   "agent": {
+    "did": [
+     {
+      "kind": "quote",
+      "reply_to": 3,
+      "result_id": "<id 2>",
+      "seq": 4,
+      "why": "Estimate for The buyer on this deal, job <id 3>: $119.08"
+     }
+    ]
+   },
+   "messages": [
+    {
+     "fields": {
+      "currency": "USD",
+      "quote_ref": "<id 4>",
+      "seller_name": "Bright Home Cleaning (example)",
+      "text": "Quote <id 3> v1\nFor: The buyer on this deal\nRate card: version 1\nValid until: 2026-12-21\n\n1. room clean: 2 room x $40.00 = $80.00\n2. oven clean: 1 oven x $30.00 = $30.00\n\nSubtotal: $110.00\nDiscount (0%): -$0.00\nTax (8.25%): $9.08\nTotal: $119.08\nDeposit paid: $0.00\nBalance due: $119.08",
+      "total_minor": 11908,
+      "valid_until": "2026-12-21",
+      "version": 1
+     },
+     "from": "shop",
+     "kind": "quote",
+     "seq": 4
+    }
+   ],
+   "n": 4,
+   "person": null,
+   "stage": "quoted",
+   "title": "The shop's agent reads the request and prices it from the price sheet",
+   "who": "shop"
+  },
+  {
+   "agent": {
+    "checked": [
+     {
+      "result_id": "<id 5>",
+      "status": "blocked",
+      "summary": "Blocked. Total $119.08, over by $14.08. You can counter at $105.00 including all fees. Only you can change the budget, by confirming it again.",
+      "tool": "haggle"
+     }
+    ],
+    "did": [
+     {
+      "kind": "counter_offer",
+      "result_id": "<id 5>",
+      "seq": 5,
+      "why": "Blocked. Total $119.08, over by $14.08. You can counter at $105.00 including all fees. Only you can change the budget, by confirming it again."
+     }
+    ]
+   },
+   "messages": [
+    {
+     "fields": {
+      "currency": "USD",
+      "note": "Can you do $105.00 including every fee, shipping and tax? That is my limit.",
+      "offer_total_minor": 10500,
+      "quote_ref": "<id 4>",
+      "version": 1
+     },
+     "from": "buyer",
+     "kind": "counter_offer",
+     "seq": 5
+    }
+   ],
+   "n": 5,
+   "person": null,
+   "stage": "quoted",
+   "title": "The buyer's agent checks the quote against the budget",
+   "who": "buyer"
+  },
+  {
+   "agent": {
+    "did": [
+     {
+      "kind": "quote",
+      "reply_to": 5,
+      "result_id": "<id 6>",
+      "seq": 6,
+      "why": "the offer is at or above the lowest total the owner allows"
+     }
+    ]
+   },
+   "messages": [
+    {
+     "fields": {
+      "currency": "USD",
+      "quote_ref": "<id 4>",
+      "seller_name": "Bright Home Cleaning (example)",
+      "text": "Quote <id 3> v2\nFor: The buyer on this deal\nRate card: version 1\nValid until: 2026-12-21\n\n1. room clean: 2 room x $40.00 = $80.00\n2. oven clean: 1 oven x $30.00 = $30.00\n\nSubtotal: $110.00\nDiscount (0%): -$0.00\nAgreed discount: -$13.00\nTax (8.25%): $8.00\nTotal: $105.00\nDeposit paid: $0.00\nBalance due: $105.00",
+      "total_minor": 10500,
+      "valid_until": "2026-12-21",
+      "version": 2
+     },
+     "from": "shop",
+     "kind": "quote",
+     "seq": 6
+    }
+   ],
+   "n": 6,
+   "person": null,
+   "stage": "quoted",
+   "title": "The shop's agent answers the counter-offer",
+   "who": "shop"
+  },
+  {
+   "agent": {
+    "checked": [
+     {
+      "result_id": "<id 7>",
+      "status": "within_budget",
+      "summary": "Within budget. Total $105.00, $0.00 under your $105.00 limit. Your approval is needed.",
+      "tool": "haggle"
+     }
+    ],
+    "needs_you": [
+     {
+      "currency": "USD",
+      "evaluation_id": "<id 7>",
+      "quote_ref": "<id 4>",
+      "total_minor": 10500,
+      "version": 2,
+      "what": "approve",
+      "why": "Within budget. Total $105.00, $0.00 under your $105.00 limit. Your approval is needed."
+     }
+    ]
+   },
+   "messages": [],
+   "n": 7,
+   "person": null,
+   "stage": "quoted",
+   "title": "The buyer's agent checks the new quote",
+   "who": "buyer"
+  },
+  {
+   "messages": [
+    {
+     "fields": {
+      "approved_by": "the buyer",
+      "currency": "USD",
+      "quote_ref": "<id 4>",
+      "total_minor": 10500,
+      "version": 2
+     },
+     "from": "buyer",
+     "kind": "accept",
+     "seq": 7
+    }
+   ],
+   "n": 8,
+   "person": "approved by the buyer",
+   "stage": "accepted",
+   "title": "The buyer says yes to this exact total",
+   "who": "buyer"
+  },
+  {
+   "agent": {
+    "did": [
+     {
+      "kind": "order",
+      "reply_to": 7,
+      "result_id": null,
+      "seq": 8,
+      "why": "the buyer accepted $105.00"
+     },
+     {
+      "kind": "slot_offer",
+      "reply_to": 7,
+      "result_id": "<id 8>",
+      "seq": 9,
+      "why": "these are the times we can do the work"
+     }
+    ]
+   },
+   "messages": [
+    {
+     "fields": {
+      "channel": "counter",
+      "currency": "USD",
+      "order_date": "2026-12-14",
+      "order_ref": "<id 9>",
+      "quote_ref": "<id 4>",
+      "text": "Order <id 9>\nOrder date: 2026-12-14\nStore: Bright Home Cleaning (example)\nChannel: counter\n\nQuote <id 3> v2\nFor: The buyer on this deal\nRate card: version 1\nValid until: 2026-12-21\n\n1. room clean: 2 room x $40.00 = $80.00\n2. oven clean: 1 oven x $30.00 = $30.00\n\nSubtotal: $110.00\nDiscount (0%): -$0.00\nAgreed discount: -$13.00\nTax (8.25%): $8.00\nTotal: $105.00\nDeposit paid: $0.00\nBalance due: $105.00",
+      "total_minor": 10500,
+      "version": 2
+     },
+     "from": "shop",
+     "kind": "order",
+     "seq": 8
+    },
+    {
+     "fields": {
+      "for_what": "House clean",
+      "slots": [
+       {
+        "label": "Crew A",
+        "local_start": "2026-12-15T09:00:00-05:00",
+        "minutes": 120,
+        "slot_ref": "<id 10>",
+        "utc_start": "2026-12-15T14:00:00Z"
+       },
+       {
+        "label": "Crew A",
+        "local_start": "2026-12-15T11:00:00-05:00",
+        "minutes": 120,
+        "slot_ref": "<id 11>",
+        "utc_start": "2026-12-15T16:00:00Z"
+       },
+       {
+        "label": "Crew A",
+        "local_start": "2026-12-15T13:00:00-05:00",
+        "minutes": 120,
+        "slot_ref": "<id 12>",
+        "utc_start": "2026-12-15T18:00:00Z"
+       }
+      ]
+     },
+     "from": "shop",
+     "kind": "slot_offer",
+     "seq": 9
+    }
+   ],
+   "n": 9,
+   "person": null,
+   "stage": "ordered",
+   "title": "The shop's agent confirms the order and offers times",
+   "who": "shop"
+  },
+  {
+   "agent": {
+    "checked": [
+     {
+      "about": 8,
+      "open": [
+       "nothing to compare with yet",
+       "no ship-to address was found; US dates and holidays are used"
+      ],
+      "result_id": "<id 13>",
+      "status": "needs_input",
+      "summary": "needs input",
+      "tool": "returnby"
+     }
+    ],
+    "needs_you": [
+     {
+      "slots": [
+       {
+        "label": "Crew A",
+        "local_start": "2026-12-15T09:00:00-05:00",
+        "minutes": 120,
+        "slot_ref": "<id 10>",
+        "utc_start": "2026-12-15T14:00:00Z"
+       },
+       {
+        "label": "Crew A",
+        "local_start": "2026-12-15T11:00:00-05:00",
+        "minutes": 120,
+        "slot_ref": "<id 11>",
+        "utc_start": "2026-12-15T16:00:00Z"
+       },
+       {
+        "label": "Crew A",
+        "local_start": "2026-12-15T13:00:00-05:00",
+        "minutes": 120,
+        "slot_ref": "<id 12>",
+        "utc_start": "2026-12-15T18:00:00Z"
+       }
+      ],
+      "what": "pick_slot",
+      "why": "the shop offered times; pick one"
+     }
+    ]
+   },
+   "messages": [],
+   "n": 10,
+   "person": null,
+   "stage": "ordered",
+   "title": "The buyer's agent shows the times",
+   "who": "buyer"
+  },
+  {
+   "messages": [
+    {
+     "fields": {
+      "slot_ref": "<id 10>"
+     },
+     "from": "buyer",
+     "kind": "slot_pick",
+     "seq": 10
+    }
+   ],
+   "n": 11,
+   "person": "picked by the buyer",
+   "stage": "ordered",
+   "title": "The buyer picks a time",
+   "who": "buyer"
+  },
+  {
+   "agent": {
+    "did": [
+     {
+      "kind": "slot_confirm",
+      "reply_to": 10,
+      "result_id": "<id 14>",
+      "seq": 11,
+      "why": "the slot was free and is now booked"
+     }
+    ]
+   },
+   "messages": [
+    {
+     "fields": {
+      "booking_ref": "<id 15>",
+      "local_start": "2026-12-15T09:00:00-05:00",
+      "slot_ref": "<id 10>"
+     },
+     "from": "shop",
+     "kind": "slot_confirm",
+     "seq": 11
+    }
+   ],
+   "n": 12,
+   "person": null,
+   "stage": "ordered",
+   "title": "The shop's agent holds the time and confirms it",
+   "who": "shop"
+  },
+  {
+   "messages": [
+    {
+     "fields": {
+      "currency": "USD",
+      "invoice_ref": "INV-000001",
+      "order_ref": "<id 9>",
+      "text": "Invoice INV-000001\nFor: The buyer on this deal\nJob: <id 3> v2\nIssued: 2026-12-14\n\n1. room clean: 2 room x $40.00 = $80.00\n2. oven clean: 1 oven x $30.00 = $30.00\n\nSubtotal: $110.00\nDiscount (0%): -$0.00\nAgreed discount: -$13.00\nTax (8.25%): $8.00\nTotal: $105.00\nDeposit paid: $0.00\nBalance due: $105.00",
+      "total_minor": 10500
+     },
+     "from": "shop",
+     "kind": "invoice",
+     "seq": 12
+    }
+   ],
+   "n": 13,
+   "person": "confirmed by the owner",
+   "stage": "invoiced",
+   "title": "The owner marks the job done and the invoice goes out",
+   "who": "shop"
+  },
+  {
+   "agent": {
+    "checked": [
+     {
+      "about": 8,
+      "open": [
+       "nothing to compare with yet",
+       "no ship-to address was found; US dates and holidays are used"
+      ],
+      "result_id": "<id 13>",
+      "status": "needs_input",
+      "summary": "needs input",
+      "tool": "returnby"
+     }
+    ],
+    "needs_you": [
+     {
+      "what": "nothing",
+      "why": "the invoice carries the order's reference and total; no money moves here"
+     }
+    ]
+   },
+   "messages": [],
+   "n": 14,
+   "person": null,
+   "stage": "invoiced",
+   "title": "The buyer's agent files the invoice",
+   "who": "buyer"
+  },
+  {
+   "messages": [
+    {
+     "fields": {
+      "item": "oven clean",
+      "order_ref": "<id 9>",
+      "reason": "The oven door still has grease on it."
+     },
+     "from": "buyer",
+     "kind": "return_request",
+     "seq": 13
+    }
+   ],
+   "n": 15,
+   "person": "typed by the buyer",
+   "stage": "invoiced",
+   "title": "The buyer asks for the oven to be redone",
+   "who": "buyer"
+  },
+  {
+   "agent": {
+    "did": [
+     {
+      "kind": "return_answer",
+      "reply_to": 13,
+      "result_id": "<id 16>",
+      "seq": 14,
+      "why": "0 of 3 answered"
+     }
+    ],
+    "needs_owner": [
+     {
+      "about": 13,
+      "result_id": "<id 16>",
+      "why": "a return was asked for; only the owner can approve a return or a refund"
+     }
+    ]
+   },
+   "messages": [
+    {
+     "fields": {
+      "order_ref": "<id 9>",
+      "text": "Your return request went to the shop owner, who will reply here. Reference: <id 17>."
+     },
+     "from": "shop",
+     "kind": "return_answer",
+     "seq": 14
+    }
+   ],
+   "n": 16,
+   "person": null,
+   "stage": "invoiced",
+   "title": "The shop's agent answers and passes it to the owner",
+   "who": "shop"
+  },
+  {
+   "agent": {
+    "checked": [
+     {
+      "about": 8,
+      "open": [
+       "nothing to compare with yet",
+       "no ship-to address was found; US dates and holidays are used"
+      ],
+      "result_id": "<id 13>",
+      "status": "needs_input",
+      "summary": "needs input",
+      "tool": "returnby"
+     }
+    ],
+    "needs_you": [
+     {
+      "shop_said": "Your return request went to the shop owner, who will reply here. Reference: <id 17>.",
+      "what": "read",
+      "why": "the shop answered your return request"
+     }
+    ]
+   },
+   "messages": [],
+   "n": 17,
+   "person": null,
+   "stage": "invoiced",
+   "title": "The buyer's agent reads the answer",
+   "who": "buyer"
+  }
+ ],
+ "messages": 14,
+ "model": "google/gemini-4-hydrogen",
+ "price_sheet": {
+  "currency": "USD",
+  "effective_from": "2026-12-01",
+  "items": [
+   {
+    "floor_minor": 3500,
+    "name": "room clean",
+    "unit": "room",
+    "unit_price": "$40.00"
+   },
+   {
+    "floor_minor": 2500,
+    "name": "oven clean",
+    "unit": "oven",
+    "unit_price": "$30.00"
+   },
+   {
+    "floor_minor": 1000,
+    "name": "window wash",
+    "unit": "window",
+    "unit_price": "$12.00"
+   }
+  ],
+  "tax_percent": "8.25"
+ },
+ "purchase_order": {
+  "acceptance": {
+   "method": "inspection_on_delivery"
+  },
+  "authority": {
+   "may_counter": true,
+   "mode": "advice_only"
+  },
+  "budget": "$105.00",
+  "currency": "USD",
+  "max_rounds": 2,
+  "must_haves": [],
+  "po_id": "po-house-clean",
+  "quantity": 1,
+  "renewal_acceptable": false,
+  "title": "House clean"
+ },
+ "stage": "invoiced",
+ "store": "Bright Home Cleaning (example)"
+}

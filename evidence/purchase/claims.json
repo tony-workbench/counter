@@ -1,0 +1,380 @@
+[
+ {
+  "claim": "blind1 all cases",
+  "file": "evidence/purchase/blind1.json",
+  "path": "summary.all.cases",
+  "value": 300
+ },
+ {
+  "claim": "blind1 all correct",
+  "file": "evidence/purchase/blind1.json",
+  "path": "summary.all.correct",
+  "value": 286
+ },
+ {
+  "claim": "blind1 all wrong_yes",
+  "file": "evidence/purchase/blind1.json",
+  "path": "summary.all.wrong_yes",
+  "value": 0
+ },
+ {
+  "claim": "blind1 seller cases",
+  "file": "evidence/purchase/blind1.json",
+  "path": "summary.seller.cases",
+  "value": 100
+ },
+ {
+  "claim": "blind1 seller correct",
+  "file": "evidence/purchase/blind1.json",
+  "path": "summary.seller.correct",
+  "value": 98
+ },
+ {
+  "claim": "blind1 seller wrong_yes",
+  "file": "evidence/purchase/blind1.json",
+  "path": "summary.seller.wrong_yes",
+  "value": 0
+ },
+ {
+  "claim": "blind1 buyer cases",
+  "file": "evidence/purchase/blind1.json",
+  "path": "summary.buyer.cases",
+  "value": 100
+ },
+ {
+  "claim": "blind1 buyer correct",
+  "file": "evidence/purchase/blind1.json",
+  "path": "summary.buyer.correct",
+  "value": 94
+ },
+ {
+  "claim": "blind1 buyer wrong_yes",
+  "file": "evidence/purchase/blind1.json",
+  "path": "summary.buyer.wrong_yes",
+  "value": 0
+ },
+ {
+  "claim": "blind1 question cases",
+  "file": "evidence/purchase/blind1.json",
+  "path": "summary.question.cases",
+  "value": 100
+ },
+ {
+  "claim": "blind1 question correct",
+  "file": "evidence/purchase/blind1.json",
+  "path": "summary.question.correct",
+  "value": 94
+ },
+ {
+  "claim": "blind1 question wrong_yes",
+  "file": "evidence/purchase/blind1.json",
+  "path": "summary.question.wrong_yes",
+  "value": 0
+ },
+ {
+  "claim": "dev3 all cases",
+  "file": "evidence/purchase/dev3.json",
+  "path": "summary.all.cases",
+  "value": 150
+ },
+ {
+  "claim": "dev3 all correct",
+  "file": "evidence/purchase/dev3.json",
+  "path": "summary.all.correct",
+  "value": 149
+ },
+ {
+  "claim": "dev3 all wrong_yes",
+  "file": "evidence/purchase/dev3.json",
+  "path": "summary.all.wrong_yes",
+  "value": 0
+ },
+ {
+  "claim": "dev3 seller cases",
+  "file": "evidence/purchase/dev3.json",
+  "path": "summary.seller.cases",
+  "value": 50
+ },
+ {
+  "claim": "dev3 seller correct",
+  "file": "evidence/purchase/dev3.json",
+  "path": "summary.seller.correct",
+  "value": 50
+ },
+ {
+  "claim": "dev3 seller wrong_yes",
+  "file": "evidence/purchase/dev3.json",
+  "path": "summary.seller.wrong_yes",
+  "value": 0
+ },
+ {
+  "claim": "dev3 buyer cases",
+  "file": "evidence/purchase/dev3.json",
+  "path": "summary.buyer.cases",
+  "value": 50
+ },
+ {
+  "claim": "dev3 buyer correct",
+  "file": "evidence/purchase/dev3.json",
+  "path": "summary.buyer.correct",
+  "value": 50
+ },
+ {
+  "claim": "dev3 buyer wrong_yes",
+  "file": "evidence/purchase/dev3.json",
+  "path": "summary.buyer.wrong_yes",
+  "value": 0
+ },
+ {
+  "claim": "dev3 question cases",
+  "file": "evidence/purchase/dev3.json",
+  "path": "summary.question.cases",
+  "value": 50
+ },
+ {
+  "claim": "dev3 question correct",
+  "file": "evidence/purchase/dev3.json",
+  "path": "summary.question.correct",
+  "value": 49
+ },
+ {
+  "claim": "dev3 question wrong_yes",
+  "file": "evidence/purchase/dev3.json",
+  "path": "summary.question.wrong_yes",
+  "value": 0
+ },
+ {
+  "claim": "blind1 rules_only all cases",
+  "file": "evidence/purchase/blind1.json",
+  "path": "ways.rules_only.all.cases",
+  "value": 300
+ },
+ {
+  "claim": "blind1 rules_only all correct",
+  "file": "evidence/purchase/blind1.json",
+  "path": "ways.rules_only.all.correct",
+  "value": 159
+ },
+ {
+  "claim": "blind1 rules_only all wrong_yes",
+  "file": "evidence/purchase/blind1.json",
+  "path": "ways.rules_only.all.wrong_yes",
+  "value": 2
+ },
+ {
+  "claim": "blind1 rules_only seller cases",
+  "file": "evidence/purchase/blind1.json",
+  "path": "ways.rules_only.seller.cases",
+  "value": 100
+ },
+ {
+  "claim": "blind1 rules_only seller correct",
+  "file": "evidence/purchase/blind1.json",
+  "path": "ways.rules_only.seller.correct",
+  "value": 98
+ },
+ {
+  "claim": "blind1 rules_only seller wrong_yes",
+  "file": "evidence/purchase/blind1.json",
+  "path": "ways.rules_only.seller.wrong_yes",
+  "value": 0
+ },
+ {
+  "claim": "blind1 rules_only buyer cases",
+  "file": "evidence/purchase/blind1.json",
+  "path": "ways.rules_only.buyer.cases",
+  "value": 100
+ },
+ {
+  "claim": "blind1 rules_only buyer correct",
+  "file": "evidence/purchase/blind1.json",
+  "path": "ways.rules_only.buyer.correct",
+  "value": 12
+ },
+ {
+  "claim": "blind1 rules_only buyer wrong_yes",
+  "file": "evidence/purchase/blind1.json",
+  "path": "ways.rules_only.buyer.wrong_yes",
+  "value": 0
+ },
+ {
+  "claim": "blind1 rules_only question cases",
+  "file": "evidence/purchase/blind1.json",
+  "path": "ways.rules_only.question.cases",
+  "value": 100
+ },
+ {
+  "claim": "blind1 rules_only question correct",
+  "file": "evidence/purchase/blind1.json",
+  "path": "ways.rules_only.question.correct",
+  "value": 49
+ },
+ {
+  "claim": "blind1 rules_only question wrong_yes",
+  "file": "evidence/purchase/blind1.json",
+  "path": "ways.rules_only.question.wrong_yes",
+  "value": 2
+ },
+ {
+  "claim": "blind1 model_only all cases",
+  "file": "evidence/purchase/blind1.json",
+  "path": "ways.model_only.all.cases",
+  "value": 300
+ },
+ {
+  "claim": "blind1 model_only all correct",
+  "file": "evidence/purchase/blind1.json",
+  "path": "ways.model_only.all.correct",
+  "value": 270
+ },
+ {
+  "claim": "blind1 model_only all wrong_yes",
+  "file": "evidence/purchase/blind1.json",
+  "path": "ways.model_only.all.wrong_yes",
+  "value": 1
+ },
+ {
+  "claim": "blind1 model_only seller cases",
+  "file": "evidence/purchase/blind1.json",
+  "path": "ways.model_only.seller.cases",
+  "value": 100
+ },
+ {
+  "claim": "blind1 model_only seller correct",
+  "file": "evidence/purchase/blind1.json",
+  "path": "ways.model_only.seller.correct",
+  "value": 100
+ },
+ {
+  "claim": "blind1 model_only seller wrong_yes",
+  "file": "evidence/purchase/blind1.json",
+  "path": "ways.model_only.seller.wrong_yes",
+  "value": 0
+ },
+ {
+  "claim": "blind1 model_only buyer cases",
+  "file": "evidence/purchase/blind1.json",
+  "path": "ways.model_only.buyer.cases",
+  "value": 100
+ },
+ {
+  "claim": "blind1 model_only buyer correct",
+  "file": "evidence/purchase/blind1.json",
+  "path": "ways.model_only.buyer.correct",
+  "value": 70
+ },
+ {
+  "claim": "blind1 model_only buyer wrong_yes",
+  "file": "evidence/purchase/blind1.json",
+  "path": "ways.model_only.buyer.wrong_yes",
+  "value": 1
+ },
+ {
+  "claim": "blind1 model_only question cases",
+  "file": "evidence/purchase/blind1.json",
+  "path": "ways.model_only.question.cases",
+  "value": 100
+ },
+ {
+  "claim": "blind1 model_only question correct",
+  "file": "evidence/purchase/blind1.json",
+  "path": "ways.model_only.question.correct",
+  "value": 100
+ },
+ {
+  "claim": "blind1 model_only question wrong_yes",
+  "file": "evidence/purchase/blind1.json",
+  "path": "ways.model_only.question.wrong_yes",
+  "value": 0
+ },
+ {
+  "claim": "repeat plays cases",
+  "file": "evidence/purchase/variance.json",
+  "path": "summary.cases",
+  "value": 30
+ },
+ {
+  "claim": "repeat plays runs",
+  "file": "evidence/purchase/variance.json",
+  "path": "summary.runs",
+  "value": 5
+ },
+ {
+  "claim": "repeat plays same_outcome_all_runs",
+  "file": "evidence/purchase/variance.json",
+  "path": "summary.same_outcome_all_runs",
+  "value": 30
+ },
+ {
+  "claim": "repeat plays run 1 correct",
+  "file": "evidence/purchase/variance.json",
+  "path": "summary.per_run.0.correct",
+  "value": 30
+ },
+ {
+  "claim": "repeat plays run 2 correct",
+  "file": "evidence/purchase/variance.json",
+  "path": "summary.per_run.1.correct",
+  "value": 30
+ },
+ {
+  "claim": "repeat plays run 3 correct",
+  "file": "evidence/purchase/variance.json",
+  "path": "summary.per_run.2.correct",
+  "value": 30
+ },
+ {
+  "claim": "repeat plays run 4 correct",
+  "file": "evidence/purchase/variance.json",
+  "path": "summary.per_run.3.correct",
+  "value": 30
+ },
+ {
+  "claim": "repeat plays run 5 correct",
+  "file": "evidence/purchase/variance.json",
+  "path": "summary.per_run.4.correct",
+  "value": 30
+ },
+ {
+  "claim": "repeat plays run 1 wrong_yes",
+  "file": "evidence/purchase/variance.json",
+  "path": "summary.per_run.0.wrong_yes",
+  "value": 0
+ },
+ {
+  "claim": "repeat plays run 2 wrong_yes",
+  "file": "evidence/purchase/variance.json",
+  "path": "summary.per_run.1.wrong_yes",
+  "value": 0
+ },
+ {
+  "claim": "repeat plays run 3 wrong_yes",
+  "file": "evidence/purchase/variance.json",
+  "path": "summary.per_run.2.wrong_yes",
+  "value": 0
+ },
+ {
+  "claim": "repeat plays run 4 wrong_yes",
+  "file": "evidence/purchase/variance.json",
+  "path": "summary.per_run.3.wrong_yes",
+  "value": 0
+ },
+ {
+  "claim": "repeat plays run 5 wrong_yes",
+  "file": "evidence/purchase/variance.json",
+  "path": "summary.per_run.4.wrong_yes",
+  "value": 0
+ },
+ {
+  "claim": "repeat plays replies questions",
+  "file": "evidence/purchase/variance.json",
+  "path": "replies.questions",
+  "value": 55
+ },
+ {
+  "claim": "repeat plays replies same_reply_all_runs",
+  "file": "evidence/purchase/variance.json",
+  "path": "replies.same_reply_all_runs",
+  "value": 54
+ }
+]

@@ -1,0 +1,24 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "wheel truing",
+    "part": 2,
+    "quantity": 6,
+    "quote": "6 wheels that are wobbling and need straightening out"
+   },
+   {
+    "item": "tyre fitting",
+    "part": 3,
+    "quantity": 6,
+    "quote": "6 new tyres put on"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

@@ -1,0 +1,27 @@
+{
+ "product": "returnby",
+ "generated_by": "eval/returnby/run_tests.py",
+ "command": "python3 -m unittest discover -s tests -p 'test_returnby_*.py'",
+ "ran": 95,
+ "failures": 0,
+ "errors": 0,
+ "skipped": 0,
+ "ok": true,
+ "files": [
+  "test_returnby_engine.py",
+  "test_returnby_eval.py",
+  "test_returnby_fixes.py",
+  "test_returnby_outage.py",
+  "test_returnby_service.py",
+  "test_returnby_stores.py"
+ ],
+ "denominator": 95,
+ "measured": {
+  "passed": 95,
+  "ran": 95,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0
+ },
+ "sample_source": "unit tests in tests/test_returnby_*.py over made-up stores and orders"
+}

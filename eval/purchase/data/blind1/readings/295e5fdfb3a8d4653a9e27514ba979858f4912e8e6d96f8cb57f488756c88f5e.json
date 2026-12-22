@@ -1,0 +1,25 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "brake service",
+    "part": 2,
+    "quantity": 2,
+    "quote": "the brakes checked and adjusted on 2 bikes"
+   },
+   {
+    "item": "tyre fitting",
+    "part": 3,
+    "quantity": 3,
+    "quote": "3 tyres put onto the wheels"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   4
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

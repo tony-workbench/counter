@@ -1,0 +1,19 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "sticker sheet",
+    "part": 1,
+    "quantity": 1,
+    "quote": "1 sheet of custom stickers"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   2,
+   3
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

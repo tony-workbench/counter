@@ -1,0 +1,35 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "business card box",
+    "part": 4,
+    "quantity": 1,
+    "quote": "1 box of business cards"
+   },
+   {
+    "item": "flyer bundle",
+    "part": 5,
+    "quantity": 6,
+    "quote": "6 bundles of flyers"
+   },
+   {
+    "item": "booklet binding",
+    "part": 6,
+    "quantity": 1,
+    "quote": "1 booklet bound"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   2,
+   3,
+   7,
+   8,
+   9
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

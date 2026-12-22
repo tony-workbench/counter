@@ -1,0 +1,29 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "balcony sweep",
+    "part": 3,
+    "quantity": 1,
+    "quote": "1 balcony swept"
+   },
+   {
+    "item": "fridge clean",
+    "part": 4,
+    "quantity": 2,
+    "quote": "2 refrigerators cleaned out"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   2,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

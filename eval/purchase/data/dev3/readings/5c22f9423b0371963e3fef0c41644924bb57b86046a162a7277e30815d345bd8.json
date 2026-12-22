@@ -1,0 +1,31 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "weed clearing",
+    "part": 2,
+    "quantity": 5,
+    "quote": "weeds pulled out of 5 flower beds"
+   },
+   {
+    "item": "tree pruning",
+    "part": 3,
+    "quantity": 1,
+    "quote": "branches cut back on 1 tree"
+   },
+   {
+    "item": "hedge trimming",
+    "part": 3,
+    "quantity": 6,
+    "quote": "6 hedges need clipping"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   4
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

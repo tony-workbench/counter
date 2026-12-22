@@ -1,0 +1,19 @@
+{
+ "source": "FDA, Food Allergies: the nine major food allergens named in the Federal Food, Drug, and Cosmetic Act",
+ "snapshot": "2026-12-16",
+ "url": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+ "quote": "The major food allergens are milk, eggs, fish, Crustacean shellfish, tree nuts, peanuts, wheat, soybeans, and sesame.",
+ "label_rule": {"url": "https://www.fda.gov/media/117410/download", "quote": "Section 403(w) of the FD&C Act requires that the specific type of tree nut be declared (e.g., almonds, pecans, walnuts). It also requires that the species be declared for fish (e.g., bass, flounder, cod) and Crustacean shellfish (e.g., crab, lobster, shrimp)"},
+ "allergens": {
+  "milk": {"label_names": ["milk"]},
+  "egg": {"label_names": ["egg", "eggs"]},
+  "fish": {"label_names": ["fish"]},
+  "shellfish": {"label_names": ["shellfish", "crustacean"]},
+  "tree nuts": {"label_names": ["tree nut", "tree nuts", "almond", "almonds", "black walnut", "brazil nut", "brazil nuts", "california walnut", "cashew", "cashews", "filbert", "filberts", "hazelnut", "hazelnuts", "heartnut", "japanese walnut", "macadamia", "bush nut", "pecan", "pecans", "pine nut", "pine nuts", "pinon nut", "pistachio", "pistachios", "walnut", "walnuts"],
+                "names_source": "FDA Guidance for Industry: Questions and Answers Regarding Food Allergen Labeling (Edition 5), Table 1. Tree Nuts FDA Considers as Major Food Allergens"},
+  "peanuts": {"label_names": ["peanut", "peanuts"]},
+  "wheat": {"label_names": ["wheat"]},
+  "soy": {"label_names": ["soy", "soya", "soybean", "soybeans"]},
+  "sesame": {"label_names": ["sesame"]}
+ }
+}

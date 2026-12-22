@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Try it live — both sides of one real deal | Counter</title>
+<meta name="description" content="Set up a shop, join as the buyer and click through one whole purchase, with both agents working on your own computer.">
+<link rel="icon" type="image/svg+xml" href="/assets/counter.svg">
+<link rel="stylesheet" href="/assets/app.css">
+<link rel="stylesheet" href="/assets/counter.css">
+</head>
+<body class="live">
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
+  <h1>Both sides of one live deal</h1>
+  <div class="nextbar" role="status">
+    <p id="next-text">Opening two workspaces</p>
+    <button type="button" id="next-go" hidden>Show me</button>
+  </div>
+  <div class="stage">
+    <section class="side buyer" id="side-buyer" aria-labelledby="buyer-h">
+      <h2 id="buyer-h">Buyer</h2>
+      <div id="buyer-error" aria-live="assertive"></div>
+      <div id="buyer-body" class="block"></div>
+    </section>
+    <section class="thread" aria-labelledby="deal-h">
+      <h2 id="deal-h">The deal as each side sees it</h2>
+      <div class="view" id="view" role="group" aria-label="Whose view of the deal" hidden>
+        <button type="button" id="view-buyer" aria-pressed="true">Buyer's view</button>
+        <button type="button" id="view-shop" aria-pressed="false">Shop's view</button>
+      </div>
+      <ol class="msgs" id="thread" tabindex="0" aria-labelledby="deal-h" aria-live="polite"></ol>
+      <p class="seen" id="seen"></p>
+    </section>
+    <section class="side shop" id="side-shop" aria-labelledby="shop-h">
+      <h2 id="shop-h">Shop</h2>
+      <div id="shop-error" aria-live="assertive"></div>
+      <div id="shop-body" class="block"></div>
+    </section>
+  </div>
+  <div class="over"><button type="button" class="secondary" id="over">Start over with two empty workspaces</button></div>
+</main>
+<script src="/assets/route.js"></script>
+<script src="/assets/app.js"></script>
+<script src="/assets/counter.js"></script>
+<script src="/live/live.js"></script>
+</body>
+</html>

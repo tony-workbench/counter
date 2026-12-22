@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your purchases and links — what belongs to one purchase | Counter</title>
+<meta name="description" content="One record for each purchase, and the links between tools that pass nothing without your yes.">
+<link rel="icon" type="image/svg+xml" href="/assets/counter.svg">
+<link rel="stylesheet" href="/assets/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
+  <h1>Your purchases and links</h1>
+  <p class="lead">One record per purchase. Nothing passes between tools without your yes.</p>
+  <section id="pending-box" class="when-empty" aria-labelledby="pending-h">
+    <h2 id="pending-h">Waiting for your decision</h2>
+    <div id="pending" aria-live="polite"><p class="muted">Reading your purchases</p></div>
+  </section>
+  <section aria-labelledby="carry-h">
+    <h2 id="carry-h">Bring a hand-off file</h2>
+    <p>A hand-off file carries a link from another copy of the five buyer tools: open it here, check its fields and say yes again.</p>
+    <form id="carry" class="panel">
+      <label for="handoff-file">Hand-off file (.json)</label>
+      <input id="handoff-file" name="handoff-file" type="file" accept=".json,application/json">
+      <div class="go-row"><button type="submit">Read the hand-off</button></div>
+      <div id="carry-out" aria-live="polite"></div>
+    </form>
+  </section>
+  <section aria-labelledby="list-h">
+    <h2 id="list-h">Purchases</h2>
+    <form id="new" class="row panel">
+      <label for="title" class="sr-only">Purchase name</label>
+      <input id="title" name="title" placeholder="What you bought" required>
+      <button type="submit">Start a purchase</button>
+    </form>
+    <div id="list"></div>
+    <div id="detail" aria-live="polite"></div>
+  </section>
+</main>
+<script src="/assets/app.js"></script>
+<script src="/dossier/dossier.js"></script>
+</body>
+</html>

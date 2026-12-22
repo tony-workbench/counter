@@ -1,0 +1,15 @@
+.counter-data/
+__pycache__/
+*.pyc
+.cache/
+*.local.json
+.DS_Store
+.mac-run/
+.env
+.env.*
+OUT/
+_site/
+.venv/
+.idea/
+.vscode/
+!.env.example

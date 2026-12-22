@@ -1,0 +1,14 @@
+/* What only Haggle's page draws. Everything else is /assets/app.css. */
+table.lines.lines { display: table; width: 100%; max-width: none; border-collapse: collapse; font-size: var(--t2); }
+.lines td { border-bottom: 1px solid var(--line); padding: var(--s-2); vertical-align: top; }
+.lines td.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.lines tr.total td { font-weight: 700; border-top: 2px solid var(--ink); }
+.lines .src { display: block; margin-top: var(--s-1); font-size: var(--t1); color: var(--muted); }
+.counter { font-size: var(--t4); font-weight: 700; }
+.asks li { margin: var(--s-1) 0; }
+.buy { border-top: 1px solid var(--line); padding: var(--s-2) 0; }
+.buy:first-child { border-top: 0; }
+.buy-head { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-3); align-items: baseline; justify-content: space-between; }
+.quote-row { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-3); align-items: center; justify-content: space-between; padding: var(--s-2) 0 var(--s-2) var(--s-3); border-left: 3px solid var(--line); margin: var(--s-2) 0; }
+.quote-row .row { gap: var(--s-2); }
+.compare-card { border: 1px solid var(--line); border-radius: var(--r-md); padding: var(--s-2); margin: var(--s-2) 0; background: var(--panel); }

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Haggle — is this quote within budget | Counter</title>
+<meta name="description" content="Enter your budget and a seller's quote to get the all-in price, with every number tied to the seller's own words.">
+<link rel="icon" type="image/svg+xml" href="/assets/counter.svg">
+<link rel="stylesheet" href="/assets/app.css">
+<link rel="stylesheet" href="/haggle/haggle.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
+  <section class="intro">
+    <h1>Is this quote within your budget?</h1>
+    <p class="lead">Enter your budget and the seller's quote. Get the all-in price, every number tied to the seller's words.</p>
+  </section>
+
+  <div id="out" aria-live="polite"></div>
+
+  <form id="fill" novalidate>
+    <div class="two-up">
+      <section class="panel fill" id="need-card" aria-labelledby="need-h">
+        <h2 id="need-h">1. What you need</h2>
+        <label for="title">Item</label>
+        <input type="text" id="title" name="title" placeholder="What you are buying">
+        <div class="pair">
+          <div><label for="budget">Budget, all-in</label><input type="text" id="budget" name="budget" inputmode="decimal" placeholder="Most you will pay"></div>
+          <div><label for="quantity">How many</label><input type="number" id="quantity" name="quantity" min="1" max="9999" value="1" inputmode="numeric"></div>
+        </div>
+        <p class="small muted">The budget includes every fee, shipping and tax. Only you can change it.</p>
+        <details class="more" id="need-more"><summary>Must-haves, renewal, how you will check it</summary>
+          <label for="currency">Currency</label>
+          <select id="currency" name="currency"><option value="USD">US dollars</option><option value="CAD">Canadian dollars</option><option value="EUR">Euros</option><option value="GBP">Pounds</option></select>
+          <label for="must-version">Model or version you need</label>
+          <input type="text" id="must-version" name="must_version" placeholder="Exact model, if it matters">
+          <label for="must-condition">Conditions you accept</label>
+          <input type="text" id="must-condition" name="must_condition" placeholder="For example: new, refurbished">
+          <label for="renewal">Something that renews automatically</label>
+          <select id="renewal" name="renewal"><option value="">Not decided</option><option value="no">Not acceptable</option><option value="yes">Acceptable</option></select>
+          <label for="acceptance">How you will check what you get</label>
+          <select id="acceptance" name="acceptance"><option value="inspection_on_delivery">Inspect it when it arrives</option><option value="delivery_sample">A first small delivery</option><option value="trial_call">A trial first</option><option value="">Not decided</option></select>
+        </details>
+      </section>
+
+      <section class="panel fill" id="quote-card" aria-labelledby="quote-h">
+        <h2 id="quote-h">2. What the seller wrote</h2>
+        <div class="switch" role="group" aria-label="How to enter the quote">
+          <button type="button" id="mode-paste" aria-pressed="true">Paste it</button>
+          <button type="button" id="mode-type" aria-pressed="false">Type it</button>
+        </div>
+        <div id="paste-part">
+          <label for="text">The seller's quote</label>
+          <textarea id="text" name="text" placeholder="Paste the whole message here"></textarea>
+        </div>
+        <div id="type-part" class="hidden">
+          <div class="pair">
+            <div><label for="l-price">Price for one</label><input type="text" id="l-price" name="l_price" inputmode="decimal" placeholder="Not stated"></div>
+            <div><label for="l-shipping">Shipping</label><input type="text" id="l-shipping" name="l_shipping" inputmode="decimal" placeholder="Not stated"></div>
+            <div><label for="l-tax">Sales tax</label><input type="text" id="l-tax" name="l_tax" inputmode="decimal" placeholder="Not stated"></div>
+            <div><label for="l-fee">Other fees</label><input type="text" id="l-fee" name="l_fee" inputmode="decimal" placeholder="Not stated"></div>
+          </div>
+          <p class="small muted">Leave a box empty if the seller did not say. Type 0 if there is none.</p>
+        </div>
+        <div class="pair">
+          <div><label for="seller">Seller</label><input type="text" id="seller" name="seller" placeholder="Who is selling"></div>
+          <div><label for="valid">Price holds until</label><input type="date" id="valid" name="valid"></div>
+        </div>
+      </section>
+    </div>
+    <div class="row go-row">
+      <button type="submit" id="go">Check this quote</button>
+      <button type="button" class="secondary" id="example">Try an example</button>
+      <button type="button" class="secondary hidden" id="new-quote">Start a new quote</button>
+    </div>
+  </form>
+
+  <details class="panel when-empty" id="buys-box">
+    <summary>Your purchases<span class="count"></span></summary>
+    <div id="buys"><p class="muted">None yet. A purchase appears here once you check a quote.</p></div>
+  </details>
+
+  <details id="todos" class="panel when-empty">
+    <summary>To do<span class="count"></span></summary>
+    <ul class="plain" id="today"></ul>
+  </details>
+
+  <details class="panel" id="file-box">
+    <summary>Save or load a file</summary>
+    <p class="small">Download what you entered to keep a copy, or to open it in another browser or on another computer.</p>
+    <div class="btnrow"><button type="button" class="secondary" id="export">Download my file</button></div>
+    <label for="import-file">Load a file</label>
+    <input type="file" id="import-file" accept=".json,application/json">
+    <div id="file-out" aria-live="polite"></div>
+  </details>
+</main>
+<script src="/assets/route.js"></script>
+<script src="/assets/app.js"></script>
+<script src="/assets/examples.js"></script>
+<script src="/haggle/haggle.js"></script>
+</body>
+</html>

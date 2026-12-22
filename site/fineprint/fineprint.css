@@ -1,0 +1,29 @@
+/* What only Fine Print's page draws. Everything else is /assets/app.css. */
+.reader .doc { max-height: 75vh; }
+@media (max-width: 820px) { .reader .doc { max-height: 40vh; } }
+.doc mark.hit { outline: 2px solid var(--ink); }
+.clause { width: 100%; text-align: left; font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--line); cursor: pointer; display: block; }
+.clause.selected { border-color: var(--edge); }
+.clause .head { display: flex; flex-wrap: wrap; gap: var(--s-2); align-items: center; margin-bottom: var(--s-1); }
+.clause .where { font-size: var(--t1); color: var(--muted); }
+.clause .orig { font-family: Georgia, serif; font-size: var(--t2); border-left: 3px solid var(--line); padding-left: var(--s-2); margin: var(--s-2) 0; }
+.clause dl { margin: var(--s-1) 0; }
+.card .asks { margin: var(--s-1) 0 0 var(--s-4); padding: 0; }
+.cmp { width: 100%; border-collapse: collapse; font-size: var(--t2); }
+.cmp td, .cmp th { border-top: 1px solid var(--line); padding: var(--s-2); vertical-align: top; }
+.cmp .q { font-family: Georgia, serif; }
+.changes li { margin: var(--s-1) 0; }
+#text { min-height: 240px; font: var(--t2)/1.5 Georgia, serif; }
+.doc-row { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-3); align-items: center; justify-content: space-between; border-top: 1px solid var(--line); padding: var(--s-2) 0; }
+.doc-row:first-child { border-top: 0; }
+.doc-row .row { gap: var(--s-2); }
+.under-pick { margin: 0 0 var(--s-3) var(--s-3); }   /* the note under the file picker, set in from its edge */
+@media (min-width: 900px) { .cards-pane { max-height: 75vh; overflow: auto; } }
+@media (max-width: 700px) {
+  /* the version comparison reads as one block per change on a phone, each side under its own label */
+  table.cmp.cmp, .cmp tbody, .cmp tr, .cmp td { display: block; width: auto; overflow: visible; }
+  .cmp thead { display: none; }
+  .cmp tr { border-top: 1px solid var(--line); padding: var(--s-2) 0; }
+  .cmp td { border: 0; padding: var(--s-1) 0; }
+  .cmp td[data-label]::before { content: attr(data-label); display: block; font-size: var(--t1); font-weight: 600; color: var(--muted); }
+}

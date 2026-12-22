@@ -1,0 +1,22 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "gear tune",
+    "part": 3,
+    "quantity": 5,
+    "quote": "5 gear adjustments"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   2,
+   4,
+   5,
+   6
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

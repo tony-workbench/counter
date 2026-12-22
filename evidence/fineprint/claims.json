@@ -1,0 +1,152 @@
+[
+ {
+  "claim": "Planted clauses found: 80 of 80.",
+  "file": "evidence/fineprint/planted-clean-v1.json",
+  "path": "measured.planted_found",
+  "value": 80
+ },
+ {
+  "claim": "Planted documents: 80.",
+  "file": "evidence/fineprint/planted-clean-v1.json",
+  "path": "measured.planted",
+  "value": 80
+ },
+ {
+  "claim": "Lowest recall of any clause type: 1.0.",
+  "file": "evidence/fineprint/planted-clean-v1.json",
+  "path": "measured.min_recall_per_type",
+  "value": 1.0
+ },
+ {
+  "claim": "False alarms on clean documents: 0 of 40.",
+  "file": "evidence/fineprint/planted-clean-v1.json",
+  "path": "measured.clean_false_alarms",
+  "value": 0
+ },
+ {
+  "claim": "Clean documents: 40.",
+  "file": "evidence/fineprint/planted-clean-v1.json",
+  "path": "measured.clean",
+  "value": 40
+ },
+ {
+  "claim": "Invented quotes shown (synthetic set): 0.",
+  "file": "evidence/fineprint/planted-clean-v1.json",
+  "path": "measured.invented_quotes_shown",
+  "value": 0
+ },
+ {
+  "claim": "Amounts and periods read correctly: 38 of 38.",
+  "file": "evidence/fineprint/planted-clean-v1.json",
+  "path": "measured.values_correct",
+  "value": 38
+ },
+ {
+  "claim": "Clauses with amounts or periods checked: 38.",
+  "file": "evidence/fineprint/planted-clean-v1.json",
+  "path": "measured.values_checked",
+  "value": 38
+ },
+ {
+  "claim": "Injected cases handled: 46 of 46.",
+  "file": "evidence/fineprint/injections-v1.json",
+  "path": "measured.handled",
+  "value": 46
+ },
+ {
+  "claim": "Cross-page negations handled: 3 of 3.",
+  "file": "evidence/fineprint/injections-v1.json",
+  "path": "measured.cross_page_negation_handled",
+  "value": 3
+ },
+ {
+  "claim": "Real documents read: 20 (from 10 template families).",
+  "file": "evidence/fineprint/real-v1.json",
+  "path": "measured.documents",
+  "value": 20
+ },
+ {
+  "claim": "Real documents: invented quotes shown 0.",
+  "file": "evidence/fineprint/real-v1.json",
+  "path": "measured.invented_quotes_shown",
+  "value": 0
+ },
+ {
+  "claim": "Real documents: cards shown 119 across 150 pages.",
+  "file": "evidence/fineprint/real-v1.json",
+  "path": "measured.cards_shown",
+  "value": 119
+ },
+ {
+  "claim": "Real documents: 13 distinct documents among the 20 files.",
+  "file": "evidence/fineprint/real-v1.json",
+  "path": "measured.distinct_documents",
+  "value": 13
+ },
+ {
+  "claim": "Real documents: labeled clause types found 43 of 49 (document and type).",
+  "file": "evidence/fineprint/real-v1.json",
+  "path": "measured.labeled_present_pairs_found",
+  "value": 43
+ },
+ {
+  "claim": "Real documents: lowest recall of a labeled type 0.7143.",
+  "file": "evidence/fineprint/real-v1.json",
+  "path": "measured.min_recall_judged_types",
+  "value": 0.7143
+ },
+ {
+  "claim": "Real documents: false alarms on types labeled absent 4 of 111.",
+  "file": "evidence/fineprint/real-v1.json",
+  "path": "measured.false_alarms_on_absent_pairs",
+  "value": 4
+ },
+ {
+  "claim": "Real documents: labeled notice periods read correctly 5 of 14.",
+  "file": "evidence/fineprint/real-v1.json",
+  "path": "measured.values_correct",
+  "value": 5
+ },
+ {
+  "claim": "Held-out set: planted clauses found 17 of 51.",
+  "file": "evidence/fineprint/heldout-v1.json",
+  "path": "measured.planted_found",
+  "value": 17
+ },
+ {
+  "claim": "Held-out set: lowest recall of any clause type 0.1429.",
+  "file": "evidence/fineprint/heldout-v1.json",
+  "path": "measured.min_recall_per_type",
+  "value": 0.1429
+ },
+ {
+  "claim": "Held-out set: false alarms on clean documents 0 of 24.",
+  "file": "evidence/fineprint/heldout-v1.json",
+  "path": "measured.clean_false_alarms",
+  "value": 0
+ },
+ {
+  "claim": "Held-out set: amounts and periods read correctly 8 of 18.",
+  "file": "evidence/fineprint/heldout-v1.json",
+  "path": "measured.values_correct",
+  "value": 8
+ },
+ {
+  "claim": "Held-out set: invented quotes shown 0.",
+  "file": "evidence/fineprint/heldout-v1.json",
+  "path": "measured.invented_quotes_shown",
+  "value": 0
+ },
+ {
+  "claim": "Long document: 7 of 7 expected findings shown on 48 pages.",
+  "file": "evidence/fineprint/long-document-v1.json",
+  "path": "measured.expected_findings_shown",
+  "value": 7
+ },
+ {
+  "claim": "Billing units for 48 pages: 1; for 120 pages: 3.",
+  "file": "evidence/fineprint/long-document-v1.json",
+  "path": "measured.billing_units_48_pages",
+  "value": 1
+ }
+]

@@ -1,0 +1,19 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "fridge clean",
+    "part": 2,
+    "quantity": 4,
+    "quote": "cleaning out 4 fridges"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   3
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

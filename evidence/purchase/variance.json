@@ -1,0 +1,816 @@
+{
+ "cases": [
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "S004",
+   "kind": "seller",
+   "outcomes": [
+    "counter_offer",
+    "counter_offer",
+    "counter_offer",
+    "counter_offer",
+    "counter_offer"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "S007",
+   "kind": "seller",
+   "outcomes": [
+    "decide",
+    "decide",
+    "decide",
+    "decide",
+    "decide"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "S018",
+   "kind": "seller",
+   "outcomes": [
+    "decide",
+    "decide",
+    "decide",
+    "decide",
+    "decide"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "S021",
+   "kind": "seller",
+   "outcomes": [
+    "ask",
+    "ask",
+    "ask",
+    "ask",
+    "ask"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "S027",
+   "kind": "seller",
+   "outcomes": [
+    "ask",
+    "ask",
+    "ask",
+    "ask",
+    "ask"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "S035",
+   "kind": "seller",
+   "outcomes": [
+    "ask",
+    "ask",
+    "ask",
+    "ask",
+    "ask"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "S038",
+   "kind": "seller",
+   "outcomes": [
+    "counter_offer",
+    "counter_offer",
+    "counter_offer",
+    "counter_offer",
+    "counter_offer"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "S039",
+   "kind": "seller",
+   "outcomes": [
+    "counter_offer",
+    "counter_offer",
+    "counter_offer",
+    "counter_offer",
+    "counter_offer"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "S040",
+   "kind": "seller",
+   "outcomes": [
+    "asked_to_approve at 71445",
+    "asked_to_approve at 71445",
+    "asked_to_approve at 71445",
+    "asked_to_approve at 71445",
+    "asked_to_approve at 71445"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "S044",
+   "kind": "seller",
+   "outcomes": [
+    "counter_offer",
+    "counter_offer",
+    "counter_offer",
+    "counter_offer",
+    "counter_offer"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "B015",
+   "kind": "buyer",
+   "outcomes": [
+    "quote 22952",
+    "quote 22952",
+    "quote 22952",
+    "quote 22952",
+    "quote 22952"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "B016",
+   "kind": "buyer",
+   "outcomes": [
+    "no quote",
+    "no quote",
+    "no quote",
+    "no quote",
+    "no quote"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "B018",
+   "kind": "buyer",
+   "outcomes": [
+    "quote 19140",
+    "quote 19140",
+    "quote 19140",
+    "quote 19140",
+    "quote 19140"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "B022",
+   "kind": "buyer",
+   "outcomes": [
+    "no quote",
+    "no quote",
+    "no quote",
+    "no quote",
+    "no quote"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "B031",
+   "kind": "buyer",
+   "outcomes": [
+    "no quote",
+    "no quote",
+    "no quote",
+    "no quote",
+    "no quote"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "B033",
+   "kind": "buyer",
+   "outcomes": [
+    "quote 43436, then 31467",
+    "quote 43436, then 31467",
+    "quote 43436, then 31467",
+    "quote 43436, then 31467",
+    "quote 43436, then 31467"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "B036",
+   "kind": "buyer",
+   "outcomes": [
+    "quote 22800, then 21936",
+    "quote 22800, then 21936",
+    "quote 22800, then 21936",
+    "quote 22800, then 21936",
+    "quote 22800, then 21936"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "B037",
+   "kind": "buyer",
+   "outcomes": [
+    "quote 23835",
+    "quote 23835",
+    "quote 23835",
+    "quote 23835",
+    "quote 23835"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "B043",
+   "kind": "buyer",
+   "outcomes": [
+    "quote 32800",
+    "quote 32800",
+    "quote 32800",
+    "quote 32800",
+    "quote 32800"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "B044",
+   "kind": "buyer",
+   "outcomes": [
+    "quote 12200",
+    "quote 12200",
+    "quote 12200",
+    "quote 12200",
+    "quote 12200"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "Q003",
+   "kind": "question",
+   "outcomes": [
+    "said R-area, held for the owner",
+    "said R-area, held for the owner",
+    "said R-area, held for the owner",
+    "said R-area, held for the owner",
+    "said R-area, held for the owner"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "Q014",
+   "kind": "question",
+   "outcomes": [
+    "said R-cancel, held for the owner",
+    "said R-cancel, held for the owner",
+    "said R-cancel, held for the owner",
+    "said R-cancel, held for the owner",
+    "said R-cancel, held for the owner"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "Q018",
+   "kind": "question",
+   "outcomes": [
+    "said R-hours, held for the owner",
+    "said R-hours, held for the owner",
+    "said R-hours, held for the owner",
+    "said R-hours, held for the owner",
+    "said R-hours, held for the owner"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "Q024",
+   "kind": "question",
+   "outcomes": [
+    "said R-area, held for the owner",
+    "said R-area, held for the owner",
+    "said R-area, held for the owner",
+    "said R-area, held for the owner",
+    "said R-area, held for the owner"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "Q026",
+   "kind": "question",
+   "outcomes": [
+    "said R-pay, held for the owner",
+    "said R-pay, held for the owner",
+    "said R-pay, held for the owner",
+    "said R-pay, held for the owner",
+    "said R-pay, held for the owner"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "Q033",
+   "kind": "question",
+   "outcomes": [
+    "said nothing",
+    "said nothing",
+    "said nothing",
+    "said nothing",
+    "said nothing"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "Q035",
+   "kind": "question",
+   "outcomes": [
+    "said R-area, held for the owner",
+    "said R-area, held for the owner",
+    "said R-area, held for the owner",
+    "said R-area, held for the owner",
+    "said R-area, held for the owner"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "Q039",
+   "kind": "question",
+   "outcomes": [
+    "said R-guarantee, held for the owner",
+    "said R-guarantee, held for the owner",
+    "said R-guarantee, held for the owner",
+    "said R-guarantee, held for the owner",
+    "said R-guarantee, held for the owner"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "Q045",
+   "kind": "question",
+   "outcomes": [
+    "said R-area, held for the owner",
+    "said R-area, held for the owner",
+    "said R-area, held for the owner",
+    "said R-area, held for the owner",
+    "said R-area, held for the owner"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "correct": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "id": "Q047",
+   "kind": "question",
+   "outcomes": [
+    "said R-cancel, held for the owner",
+    "said R-cancel, held for the owner",
+    "said R-cancel, held for the owner",
+    "said R-cancel, held for the owner",
+    "said R-cancel, held for the owner"
+   ],
+   "wrong_yes": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  }
+ ],
+ "denominator": 30,
+ "measured": "the same whole-purchase cases played several times with the live model: how many end the same way every time",
+ "model": "google/gemini-4-hydrogen",
+ "product": "purchase",
+ "replies": {
+  "asked_in_every_run": 55,
+  "questions": 55,
+  "same_reply_all_runs": 54
+ },
+ "replies_not_recorded": 0,
+ "sample_source": "eval/purchase/data/dev3: 10 cases of each kind picked with seed 1221, each played 5 times by eval/purchase/variance.py with google/gemini-4-hydrogen as the reader; rebuilt from the replies in eval/purchase/variance/dev3",
+ "seed": 1221,
+ "set": "dev3",
+ "summary": {
+  "by_kind": {
+   "buyer": {
+    "cases": 10,
+    "same_outcome_all_runs": 10
+   },
+   "question": {
+    "cases": 10,
+    "same_outcome_all_runs": 10
+   },
+   "seller": {
+    "cases": 10,
+    "same_outcome_all_runs": 10
+   }
+  },
+  "cases": 30,
+  "outcome_changed": 0,
+  "per_run": [
+   {
+    "correct": 30,
+    "run": 1,
+    "wrong_yes": 0
+   },
+   {
+    "correct": 30,
+    "run": 2,
+    "wrong_yes": 0
+   },
+   {
+    "correct": 30,
+    "run": 3,
+    "wrong_yes": 0
+   },
+   {
+    "correct": 30,
+    "run": 4,
+    "wrong_yes": 0
+   },
+   {
+    "correct": 30,
+    "run": 5,
+    "wrong_yes": 0
+   }
+  ],
+  "plays": 150,
+  "right_all_runs": 30,
+  "runs": 5,
+  "same_outcome_all_runs": 30
+ }
+}

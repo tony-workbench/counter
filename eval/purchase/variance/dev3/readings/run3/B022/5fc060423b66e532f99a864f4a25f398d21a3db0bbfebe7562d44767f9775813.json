@@ -1,0 +1,28 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "fruit tray",
+    "part": 4,
+    "quantity": 3,
+    "quote": "3 platters of fresh fruit"
+   }
+  ],
+  "not_on_list": [
+   5
+  ],
+  "not_requests": [
+   1,
+   2,
+   3,
+   6
+  ]
+ },
+ "task": "quotedesk_request_lines",
+ "usage": {
+  "cached_input_tokens": 0,
+  "input_tokens": 592,
+  "output_tokens": 540
+ }
+}

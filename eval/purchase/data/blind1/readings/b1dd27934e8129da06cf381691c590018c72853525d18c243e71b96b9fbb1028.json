@@ -1,0 +1,29 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "oven clean",
+    "part": 4,
+    "quantity": 3,
+    "quote": "deep cleaning 3 ovens"
+   },
+   {
+    "item": "window wash",
+    "part": 5,
+    "quantity": 4,
+    "quote": "four windows washed"
+   }
+  ],
+  "not_on_list": [
+   6
+  ],
+  "not_requests": [
+   1,
+   2,
+   3,
+   7
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

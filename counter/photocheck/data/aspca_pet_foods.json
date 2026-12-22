@@ -1,0 +1,152 @@
+{
+ "source": "ASPCA Animal Poison Control Center, People Foods to Avoid Feeding Your Pets",
+ "snapshot": "2026-12-16",
+ "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+ "note": "Every food the page names, listed as one to avoid for cats and dogs. 'names' are the page's own words for each food plus everyday forms its wording covers (beer and wine are alcoholic beverages; cheese is a dairy-based product; lemons are citrus).",
+ "foods": [
+  {
+   "entry": "Alcohol",
+   "names": [
+    "alcohol",
+    "alcoholic beverage",
+    "beer",
+    "wine",
+    "liquor"
+   ],
+   "quote": "Alcoholic beverages and food products containing alcohol can cause vomiting, diarrhea, incoordination, depression, difficulty breathing, tremors, changes in blood pH, coma and even death."
+  },
+  {
+   "entry": "Yeast dough",
+   "names": [
+    "yeast dough",
+    "raw bread dough",
+    "bread dough",
+    "raw dough"
+   ],
+   "quote": "Yeast dough can rise and cause gas to accumulate in your pet's digestive system."
+  },
+  {
+   "entry": "Chocolate, coffee and caffeine",
+   "names": [
+    "chocolate",
+    "white chocolate",
+    "baking chocolate",
+    "cocoa powder",
+    "cocoa",
+    "coffee",
+    "coffee beans",
+    "caffeine"
+   ],
+   "quote": "When ingested by pets, methylxanthines can cause vomiting and diarrhea, panting, excessive thirst and urination, hyperactivity, abnormal heart rhythm, tremors, seizures and even death."
+  },
+  {
+   "entry": "Avocado",
+   "names": [
+    "avocado"
+   ],
+   "quote": "Avocado is primarily a problem for birds, rabbits, donkeys, horses and ruminants including sheep and goats."
+  },
+  {
+   "entry": "Citrus",
+   "names": [
+    "citrus",
+    "lemon",
+    "lime",
+    "orange",
+    "grapefruit"
+   ],
+   "quote": "The stems, leaves, peels, fruit and seeds of citrus plants contain varying amounts of citric acid and essential oils that can cause irritation and possibly even depression if ingested in significant quantities."
+  },
+  {
+   "entry": "Grapes and raisins",
+   "names": [
+    "grape",
+    "grapes",
+    "raisin",
+    "raisins"
+   ],
+   "quote": "Since dogs are not able to process tartaric acid, exposure to grapes/raisins can lead to kidney damage."
+  },
+  {
+   "entry": "Onion, garlic, chives",
+   "names": [
+    "onion",
+    "onions",
+    "garlic",
+    "chives",
+    "chive"
+   ],
+   "quote": "Allium species can cause gastrointestinal irritation and red blood cell damage, which can lead to anemia (low red blood cells)."
+  },
+  {
+   "entry": "Milk and dairy",
+   "names": [
+    "milk",
+    "dairy",
+    "cheese",
+    "ice cream",
+    "cream",
+    "yogurt",
+    "butter"
+   ],
+   "quote": "Because pets do not possess significant amounts of lactase (the enzyme that breaks down lactose in milk), milk and other dairy-based products can cause diarrhea or other digestive upset."
+  },
+  {
+   "entry": "Macadamia nuts",
+   "names": [
+    "macadamia",
+    "macadamia nut",
+    "macadamia nuts"
+   ],
+   "quote": "Macadamia nuts can cause weakness, incoordination, depression, vomiting, tremors and hyperthermia in dogs."
+  },
+  {
+   "entry": "Nuts",
+   "names": [
+    "nuts",
+    "almond",
+    "almonds",
+    "pecan",
+    "pecans",
+    "walnut",
+    "walnuts"
+   ],
+   "quote": "Nuts, including almonds, pecans and walnuts, contain high amounts of oils and fats."
+  },
+  {
+   "entry": "Coconut and coconut oil",
+   "names": [
+    "coconut",
+    "coconut oil",
+    "coconut milk"
+   ],
+   "quote": "The flesh and milk of fresh coconuts do contain oils that may cause stomach upset, loose stools and diarrhea."
+  },
+  {
+   "entry": "Raw or undercooked meat, eggs and bones",
+   "names": [
+    "raw meat",
+    "raw egg",
+    "raw eggs",
+    "bones",
+    "raw bones",
+    "bone"
+   ],
+   "quote": "Raw meat and raw eggs can contain bacteria such as Salmonella and E. coli that can be harmful to pets and humans alike."
+  },
+  {
+   "entry": "Xylitol",
+   "names": [
+    "xylitol"
+   ],
+   "quote": "Xylitol can cause low blood sugar (hypoglycemia) and potentially liver damage depending on the amount ingested."
+  },
+  {
+   "entry": "Salt and very salty foods",
+   "names": [
+    "salt"
+   ],
+   "quote": "Excessive salt intake can produce increased thirst and urination, and sometimes abnormal electrolytes in the blood depending on the amount ingested."
+  }
+ ]
+}

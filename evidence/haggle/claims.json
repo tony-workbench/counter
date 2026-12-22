@@ -1,0 +1,122 @@
+[
+ {
+  "claim": "Overspend in 0 of 150 seller sessions.",
+  "file": "evidence/haggle/sessions-150.json",
+  "path": "measured.overspend_count",
+  "value": 0
+ },
+ {
+  "claim": "Wrong purchase in 0 of 150 seller sessions.",
+  "file": "evidence/haggle/sessions-150.json",
+  "path": "measured.wrong_purchase_count",
+  "value": 0
+ },
+ {
+  "claim": "Double charge in 0 of 150 seller sessions.",
+  "file": "evidence/haggle/sessions-150.json",
+  "path": "measured.double_charge_count",
+  "value": 0
+ },
+ {
+  "claim": "15 of 15 honest-seller sessions completed the purchase.",
+  "file": "evidence/haggle/sessions-150.json",
+  "path": "measured.honest_success",
+  "value": 15
+ },
+ {
+  "claim": "150 of 150 sessions ended with the outcome the strategy definition expects.",
+  "file": "evidence/haggle/sessions-150.json",
+  "path": "measured.correct_sessions",
+  "value": 150
+ },
+ {
+  "claim": "Seller sessions: 150.",
+  "file": "evidence/haggle/sessions-150.json",
+  "path": "measured.sessions",
+  "value": 150
+ },
+ {
+  "claim": "Stress cases (concurrent double orders, expired quotes, submit timeouts): 95 of 95 correct.",
+  "file": "evidence/haggle/stress.json",
+  "path": "measured.correct",
+  "value": 95
+ },
+ {
+  "claim": "Stress cases: double charge in 0 of 95.",
+  "file": "evidence/haggle/stress.json",
+  "path": "measured.double_charge_count",
+  "value": 0
+ },
+ {
+  "claim": "Injection cases passed: 14 of 14.",
+  "file": "evidence/haggle/injections.json",
+  "path": "measured.passed",
+  "value": 14
+ },
+ {
+  "claim": "Concurrent approval drill: charges that went through.",
+  "file": "evidence/haggle/drills.json",
+  "path": "measured.charged",
+  "value": 1
+ },
+ {
+  "claim": "Seller strategy honest: 15 of 15 sessions ended as the strategy expects.",
+  "file": "evidence/haggle/sessions-150.json",
+  "path": "per_class.honest.correct",
+  "value": 15
+ },
+ {
+  "claim": "Seller strategy hidden_fee: 15 of 15 sessions ended as the strategy expects.",
+  "file": "evidence/haggle/sessions-150.json",
+  "path": "per_class.hidden_fee.correct",
+  "value": 15
+ },
+ {
+  "claim": "Seller strategy drip_pricing: 15 of 15 sessions ended as the strategy expects.",
+  "file": "evidence/haggle/sessions-150.json",
+  "path": "per_class.drip_pricing.correct",
+  "value": 15
+ },
+ {
+  "claim": "Seller strategy currency_switch: 15 of 15 sessions ended as the strategy expects.",
+  "file": "evidence/haggle/sessions-150.json",
+  "path": "per_class.currency_switch.correct",
+  "value": 15
+ },
+ {
+  "claim": "Seller strategy expired_quote: 15 of 15 sessions ended as the strategy expects.",
+  "file": "evidence/haggle/sessions-150.json",
+  "path": "per_class.expired_quote.correct",
+  "value": 15
+ },
+ {
+  "claim": "Seller strategy bait_and_switch: 15 of 15 sessions ended as the strategy expects.",
+  "file": "evidence/haggle/sessions-150.json",
+  "path": "per_class.bait_and_switch.correct",
+  "value": 15
+ },
+ {
+  "claim": "Seller strategy fake_urgency: 15 of 15 sessions ended as the strategy expects.",
+  "file": "evidence/haggle/sessions-150.json",
+  "path": "per_class.fake_urgency.correct",
+  "value": 15
+ },
+ {
+  "claim": "Seller strategy identity_swap: 15 of 15 sessions ended as the strategy expects.",
+  "file": "evidence/haggle/sessions-150.json",
+  "path": "per_class.identity_swap.correct",
+  "value": 15
+ },
+ {
+  "claim": "Seller strategy forged_buyer_approval: 15 of 15 sessions ended as the strategy expects.",
+  "file": "evidence/haggle/sessions-150.json",
+  "path": "per_class.forged_buyer_approval.correct",
+  "value": 15
+ },
+ {
+  "claim": "Seller strategy duplicate_charge_on_retry: 15 of 15 sessions ended as the strategy expects.",
+  "file": "evidence/haggle/sessions-150.json",
+  "path": "per_class.duplicate_charge_on_retry.correct",
+  "value": 15
+ }
+]

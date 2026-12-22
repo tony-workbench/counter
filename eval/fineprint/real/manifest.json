@@ -1,0 +1,202 @@
+[
+ {
+  "file": "commonpaper-csa-1.0.md",
+  "template": "CSA",
+  "version": "1.0",
+  "title": "Common Paper Cloud Service Agreement (Standard Terms)",
+  "source_url": "https://raw.githubusercontent.com/CommonPaper/CSA/1.0/CSA.md",
+  "license": "CC BY 4.0",
+  "license_statement": "https://github.com/CommonPaper/CSA/blob/main/README.md",
+  "sha256": "7be5a132a24a1bb31476e9f96cb9f77ccb735da0a9c6eed017bf11d06cd35719"
+ },
+ {
+  "file": "commonpaper-csa-2.0.md",
+  "template": "CSA",
+  "version": "2.0",
+  "title": "Common Paper Cloud Service Agreement (Standard Terms)",
+  "source_url": "https://raw.githubusercontent.com/CommonPaper/CSA/2.0/CSA.md",
+  "license": "CC BY 4.0",
+  "license_statement": "https://github.com/CommonPaper/CSA/blob/main/README.md",
+  "sha256": "29f8d3c8925d6f7219c9e6562f59d4a6a605310823240d538838695d8697d69f"
+ },
+ {
+  "file": "commonpaper-csa-2.1.md",
+  "template": "CSA",
+  "version": "2.1",
+  "title": "Common Paper Cloud Service Agreement (Standard Terms)",
+  "source_url": "https://raw.githubusercontent.com/CommonPaper/CSA/2.1/CSA.md",
+  "license": "CC BY 4.0",
+  "license_statement": "https://github.com/CommonPaper/CSA/blob/main/README.md",
+  "sha256": "ff8abae90e99e465bfc89ad5e8da63a52299f9aa40034905afca62b7f8c481a0"
+ },
+ {
+  "file": "commonpaper-csa-3.0.md",
+  "template": "CSA",
+  "version": "3.0",
+  "title": "Common Paper Cloud Service Agreement (Standard Terms)",
+  "source_url": "https://raw.githubusercontent.com/CommonPaper/CSA/3.0/CSA.md",
+  "license": "CC BY 4.0",
+  "license_statement": "https://github.com/CommonPaper/CSA/blob/main/README.md",
+  "sha256": "cd8015f5f0a2030b424acd5f3efbaef12ffc0a6e269d57db6b8aad42bb1d5e28"
+ },
+ {
+  "file": "commonpaper-sla-1.0.md",
+  "template": "SLA",
+  "version": "1.0",
+  "title": "Common Paper Service Level Agreement (Standard Terms)",
+  "source_url": "https://raw.githubusercontent.com/CommonPaper/SLA/1.0/sla.md",
+  "license": "CC BY 4.0",
+  "license_statement": "https://github.com/CommonPaper/SLA/blob/main/README.md",
+  "sha256": "61fa01c7fa179fa4917e302332468a9e8e74649d1a4062dd75028dd3f18cc2c8"
+ },
+ {
+  "file": "commonpaper-sla-2.0.md",
+  "template": "SLA",
+  "version": "2.0",
+  "title": "Common Paper Service Level Agreement (Standard Terms)",
+  "source_url": "https://raw.githubusercontent.com/CommonPaper/SLA/2.0/sla.md",
+  "license": "CC BY 4.0",
+  "license_statement": "https://github.com/CommonPaper/SLA/blob/main/README.md",
+  "sha256": "6dd783192c644bdc1f00849d27e294578af11cd06148c7b566805ebef38f026a"
+ },
+ {
+  "file": "commonpaper-dpa-1.0.md",
+  "template": "DPA",
+  "version": "1.0",
+  "title": "Common Paper Data Processing Agreement (Standard Terms)",
+  "source_url": "https://raw.githubusercontent.com/CommonPaper/DPA/1.0/DPA.md",
+  "license": "CC BY 4.0",
+  "license_statement": "https://github.com/CommonPaper/DPA/blob/main/README.md",
+  "sha256": "45dd4468cc45b2627e274dc39c65593f051b2c8719db091f05690b28969ab938"
+ },
+ {
+  "file": "commonpaper-dpa-1.1.md",
+  "template": "DPA",
+  "version": "1.1",
+  "title": "Common Paper Data Processing Agreement (Standard Terms)",
+  "source_url": "https://raw.githubusercontent.com/CommonPaper/DPA/1.1/DPA.md",
+  "license": "CC BY 4.0",
+  "license_statement": "https://github.com/CommonPaper/DPA/blob/main/README.md",
+  "sha256": "b4aa93c94bcb4da763fc2338406d3aec2ac1f0a6e32612f114121d609dece05a"
+ },
+ {
+  "file": "commonpaper-baa-1.0.md",
+  "template": "BAA",
+  "version": "1.0",
+  "title": "Common Paper Business Associate Agreement (Standard Terms)",
+  "source_url": "https://raw.githubusercontent.com/CommonPaper/BAA/1.0/BAA.md",
+  "license": "CC BY 4.0",
+  "license_statement": "https://github.com/CommonPaper/BAA/blob/main/README.md",
+  "sha256": "2f8f61068ea5284a7cc8857c3fa049ec10a12bed83aa93ed27991f917f338a8c"
+ },
+ {
+  "file": "commonpaper-pilot-agreement-1.0.md",
+  "template": "Pilot-Agreement",
+  "version": "1.0",
+  "title": "Common Paper Pilot Agreement (Standard Terms)",
+  "source_url": "https://raw.githubusercontent.com/CommonPaper/Pilot-Agreement/1.0/Pilot-Agreement.md",
+  "license": "CC BY 4.0",
+  "license_statement": "https://github.com/CommonPaper/Pilot-Agreement/blob/main/README.md",
+  "sha256": "30758eb48f213c64b27a5b54715bb13b598b539e4c7523c1806497a23250c769"
+ },
+ {
+  "file": "commonpaper-pilot-agreement-1.1.md",
+  "template": "Pilot-Agreement",
+  "version": "1.1",
+  "title": "Common Paper Pilot Agreement (Standard Terms)",
+  "source_url": "https://raw.githubusercontent.com/CommonPaper/Pilot-Agreement/1.1/Pilot-Agreement.md",
+  "license": "CC BY 4.0",
+  "license_statement": "https://github.com/CommonPaper/Pilot-Agreement/blob/main/README.md",
+  "sha256": "a7cf8decf157093a0d0acd1f35668980c7667e06de6aae3798b996397752b0c3"
+ },
+ {
+  "file": "commonpaper-design-partner-agreement-1.0.md",
+  "template": "Design-Partner-Agreement",
+  "version": "1.0",
+  "title": "Common Paper Design Partner Agreement (Standard Terms)",
+  "source_url": "https://raw.githubusercontent.com/CommonPaper/Design-Partner-Agreement/1.0/design-partner-agreement.md",
+  "license": "CC BY 4.0",
+  "license_statement": "https://github.com/CommonPaper/Design-Partner-Agreement/blob/main/README.md",
+  "sha256": "dbcdc4263054d7405dd2118b332759b120baa3ac7f44b1f9c67d1151a49a3084"
+ },
+ {
+  "file": "commonpaper-design-partner-agreement-1.1.md",
+  "template": "Design-Partner-Agreement",
+  "version": "1.1",
+  "title": "Common Paper Design Partner Agreement (Standard Terms)",
+  "source_url": "https://raw.githubusercontent.com/CommonPaper/Design-Partner-Agreement/1.1/design-partner-agreement.md",
+  "license": "CC BY 4.0",
+  "license_statement": "https://github.com/CommonPaper/Design-Partner-Agreement/blob/main/README.md",
+  "sha256": "a4010a99b4283b0a1ffdbe2c2462914ac9722df0dfe615a2bbdfd72f0e961448"
+ },
+ {
+  "file": "commonpaper-design-partner-agreement-main.md",
+  "template": "Design-Partner-Agreement",
+  "version": "main",
+  "title": "Common Paper Design Partner Agreement (Standard Terms)",
+  "source_url": "https://raw.githubusercontent.com/CommonPaper/Design-Partner-Agreement/main/design-partner-agreement.md",
+  "license": "CC BY 4.0",
+  "license_statement": "https://github.com/CommonPaper/Design-Partner-Agreement/blob/main/README.md",
+  "sha256": "778f8432394241e37157cb3951a5b048edbf40aac8a6a3948a1c78bc44fc6bab"
+ },
+ {
+  "file": "commonpaper-partnership-agreement-1.0.md",
+  "template": "Partnership-Agreement",
+  "version": "1.0",
+  "title": "Common Paper Partnership Agreement (Standard Terms)",
+  "source_url": "https://raw.githubusercontent.com/CommonPaper/Partnership-Agreement/1.0/Partnership-Agreement.md",
+  "license": "CC BY 4.0",
+  "license_statement": "https://github.com/CommonPaper/Partnership-Agreement/blob/main/README.md",
+  "sha256": "111a03a78a298c89bfa83ff27ecd309aed569cc681809be8622e60f698357934"
+ },
+ {
+  "file": "commonpaper-partnership-agreement-1.1.md",
+  "template": "Partnership-Agreement",
+  "version": "1.1",
+  "title": "Common Paper Partnership Agreement (Standard Terms)",
+  "source_url": "https://raw.githubusercontent.com/CommonPaper/Partnership-Agreement/1.1/Partnership-Agreement.md",
+  "license": "CC BY 4.0",
+  "license_statement": "https://github.com/CommonPaper/Partnership-Agreement/blob/main/README.md",
+  "sha256": "87400796568ab676c324b9a5f561432dd3f0f8114ef68a748ab188f642912da3"
+ },
+ {
+  "file": "commonpaper-software-license-agreement-1.1.md",
+  "template": "Software-License-Agreement",
+  "version": "1.1",
+  "title": "Common Paper Software License Agreement (Standard Terms)",
+  "source_url": "https://raw.githubusercontent.com/CommonPaper/Software-License-Agreement/1.1/Software-License-Agreement.md",
+  "license": "CC BY 4.0",
+  "license_statement": "https://github.com/CommonPaper/Software-License-Agreement/blob/main/README.md",
+  "sha256": "1bffbc755332912ce11586e168298f23e47737f1d9ad482a44a167ff15303f72"
+ },
+ {
+  "file": "commonpaper-software-license-agreement-main.md",
+  "template": "Software-License-Agreement",
+  "version": "main",
+  "title": "Common Paper Software License Agreement (Standard Terms)",
+  "source_url": "https://raw.githubusercontent.com/CommonPaper/Software-License-Agreement/main/Software-License-Agreement.md",
+  "license": "CC BY 4.0",
+  "license_statement": "https://github.com/CommonPaper/Software-License-Agreement/blob/main/README.md",
+  "sha256": "808bc3662d7e65b9d52ae3b76cf0a0b71a4c5be2e41191871b37453895840365"
+ },
+ {
+  "file": "commonpaper-ai-addendum-1.0.md",
+  "template": "AI-Addendum",
+  "version": "1.0",
+  "title": "Common Paper AI Addendum (Standard Terms)",
+  "source_url": "https://raw.githubusercontent.com/CommonPaper/AI-Addendum/1.0/AI-Addendum.md",
+  "license": "CC BY 4.0",
+  "license_statement": "https://github.com/CommonPaper/AI-Addendum/blob/main/README.md",
+  "sha256": "49d44a8ef0d5b0cadfc75abda509683d30e6a45af4ab29c6304a1e1a4d544be7"
+ },
+ {
+  "file": "commonpaper-mutual-nda-main.md",
+  "template": "Mutual-NDA",
+  "version": "main",
+  "title": "Common Paper Mutual Non-Disclosure Agreement (Standard Terms)",
+  "source_url": "https://raw.githubusercontent.com/CommonPaper/Mutual-NDA/main/Mutual-NDA.md",
+  "license": "CC BY 4.0",
+  "license_statement": "https://github.com/CommonPaper/Mutual-NDA/blob/main/README.md",
+  "sha256": "51accb97035821280371ff3088871e3866927ef0ce60e64ed5244883f11b6cfe"
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "claim": "Fields read from 150 synthetic texts that agree with their labels: 1350 of 1,350.",
+  "file": "evidence/policybook/reading.json",
+  "path": "measured.fields_agree",
+  "value": 1350
+ },
+ {
+  "claim": "Values read without a sentence behind them: 0.",
+  "file": "evidence/policybook/reading.json",
+  "path": "measured.values_without_quote",
+  "value": 0
+ },
+ {
+  "claim": "Changed rules flagged in 10 newer texts: 10 of 10.",
+  "file": "evidence/policybook/reading.json",
+  "path": "measured.rule_changes_right",
+  "value": 10
+ },
+ {
+  "claim": "Wrong fields when proposals with errors are used as they are: 19.",
+  "file": "evidence/policybook/rule-checks.json",
+  "path": "measured.as_proposed_wrong",
+  "value": 19
+ },
+ {
+  "claim": "Wrong fields after the checks: 0.",
+  "file": "evidence/policybook/rule-checks.json",
+  "path": "measured.after_checks_wrong",
+  "value": 0
+ },
+ {
+  "claim": "Fields the checks hand to the buyer to read: 26.",
+  "file": "evidence/policybook/rule-checks.json",
+  "path": "measured.after_checks_handed_to_buyer",
+  "value": 26
+ },
+ {
+  "claim": "Planted instructions kept out of the values: 3 of 3.",
+  "file": "evidence/policybook/hard-cases.json",
+  "path": "measured.planted_instruction_right",
+  "value": 3
+ },
+ {
+  "claim": "Made-up orders compared: 300.",
+  "file": "evidence/policybook/compare-orders.json",
+  "path": "denominator",
+  "value": 300
+ },
+ {
+  "claim": "Last return days that match the labels: 234.",
+  "file": "evidence/policybook/compare-orders.json",
+  "path": "measured.policybook_exact",
+  "value": 234
+ },
+ {
+  "claim": "Last return days a flat 30-day rule gets right: 21.",
+  "file": "evidence/policybook/compare-orders.json",
+  "path": "measured.baseline_exact",
+  "value": 21
+ }
+]

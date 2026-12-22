@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Return By — can I still return it | Counter</title>
+<meta name="description" content="Fill in your order and the store's return rules to get the last day to return each item.">
+<link rel="icon" type="image/svg+xml" href="/assets/counter.svg">
+<link rel="stylesheet" href="/assets/app.css">
+<link rel="stylesheet" href="/returnby/returnby.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
+  <section class="intro">
+    <h1>Can I still return it?</h1>
+    <p class="lead">Fill in your order and the store's return rules. Get the last day for each item.</p>
+  </section>
+
+  <div id="out" aria-live="polite"></div>
+
+  <form id="fill" novalidate>
+    <div class="two-up">
+      <section class="panel fill" id="order-card" aria-labelledby="order-h">
+        <h2 id="order-h">1. Your order</h2>
+        <div class="switch" role="group" aria-label="How to enter the order">
+          <button type="button" id="mode-paste" aria-pressed="true">Paste it</button>
+          <button type="button" id="mode-type" aria-pressed="false">Type it</button>
+        </div>
+        <div id="paste-part">
+          <label for="text">Order email or receipt</label>
+          <textarea id="text" name="text" placeholder="Paste the whole text here"></textarea>
+          <label for="file">Or open an email file (.eml, .txt)</label>
+          <input type="file" id="file" name="file" accept=".eml,.txt,message/rfc822,text/plain">
+        </div>
+        <div id="type-part" class="hidden">
+          <label for="o-store">Store</label>
+          <input type="text" id="o-store" name="o_store" placeholder="Store name">
+          <div class="pair">
+            <div><label for="o-date">Order date</label><input type="date" id="o-date" name="o_date"></div>
+            <div><label for="o-number">Order number (optional)</label><input type="text" id="o-number" name="o_number"></div>
+          </div>
+          <div id="things"></div>
+          <div class="btnrow"><button type="button" class="secondary" id="add-thing">Add another item</button></div>
+        </div>
+        <details class="more"><summary>Membership or a seller's own terms</summary>
+          <label for="membership">Your membership at this store</label>
+          <input type="text" id="membership" name="membership" placeholder="Name of the membership">
+          <label for="note">What the seller wrote about returns for this order</label>
+          <input type="text" id="note" name="note" placeholder="Paste the seller's words">
+        </details>
+      </section>
+
+      <section class="panel fill" id="rules-card" aria-labelledby="rules-h">
+        <h2 id="rules-h">2. The store's return rules</h2>
+        <p class="notice info small hidden" id="known-store"></p>
+        <label for="r-store">Store</label>
+        <input type="text" id="r-store" name="r_store" placeholder="Store name">
+        <label for="r-text">Return policy text</label>
+        <textarea id="r-text" name="r_text" placeholder="Paste it from the store's return page"></textarea>
+        <div class="pair">
+          <div><label for="r-days">Or type the days</label><input type="number" id="r-days" name="r_days" min="0" max="3650" inputmode="numeric" placeholder="Number of days"></div>
+          <div><label for="r-start">Counted from</label>
+            <select id="r-start" name="r_start"><option value="">Not stated</option><option value="delivery">Delivery</option><option value="purchase">Order date</option></select></div>
+        </div>
+        <details class="more" id="r-more"><summary>Exceptions, final sale, holidays, start date</summary>
+          <div id="kinds"></div>
+          <div class="btnrow"><button type="button" class="secondary" id="add-kind">Add an exception</button></div>
+          <label for="r-none">Kinds that cannot be returned</label>
+          <input type="text" id="r-none" name="r_none" placeholder="Kinds, separated by commas">
+          <label class="tick" for="r-final"><input type="checkbox" id="r-final" name="r_final"> Final sale items cannot be returned</label>
+          <h3>Holiday orders</h3>
+          <div class="pair">
+            <div><label for="h-from">Ordered from</label><input type="text" id="h-from" name="h_from" placeholder="MM-DD"></div>
+            <div><label for="h-to">Ordered until</label><input type="text" id="h-to" name="h_to" placeholder="MM-DD"></div>
+            <div><label for="h-last">Return by</label><input type="text" id="h-last" name="h_last" placeholder="MM-DD"></div>
+          </div>
+          <h3>Members</h3>
+          <div class="pair">
+            <div><label for="m-tier">Membership</label><input type="text" id="m-tier" name="m_tier" placeholder="Name"></div>
+            <div><label for="m-days">Extra days</label><input type="number" id="m-days" name="m_days" min="0" max="3650" inputmode="numeric"></div>
+          </div>
+          <h3>How the days work</h3>
+          <div class="pair">
+            <div><label for="r-type">Kind of days</label>
+              <select id="r-type" name="r_type"><option value="">Not stated</option><option value="calendar">Calendar days</option><option value="business">Business days</option></select></div>
+            <div><label for="r-first">Day 1 is</label>
+              <select id="r-first" name="r_first"><option value="">Not stated</option><option value="yes">The same day</option><option value="no">The day after</option></select></div>
+            <div><label for="r-action">By the last day</label>
+              <select id="r-action" name="r_action"><option value="">Not stated</option><option value="request">Ask for the return</option><option value="ship">Ship it back</option><option value="deliver">It has arrived at the store</option></select></div>
+            <div><label for="r-since">Rules in effect since</label><input type="date" id="r-since" name="r_since"></div>
+          </div>
+          <label for="r-site">Store website</label>
+          <input type="url" id="r-site" name="r_site" placeholder="Address of the return page">
+        </details>
+      </section>
+    </div>
+    <div class="row go-row">
+      <button type="submit" id="go">Find my last day</button>
+      <button type="button" class="secondary" id="example">Try an example</button>
+      <button type="button" class="secondary hidden" id="stop-edit">Stop editing</button>
+    </div>
+  </form>
+
+  <details class="panel when-empty" id="stores-box">
+    <summary>Your stores<span class="count"></span></summary>
+    <div id="stores"><p class="muted">None yet. A store appears here once you enter its rules.</p></div>
+  </details>
+  <details class="panel when-empty" id="orders-box">
+    <summary>Your orders<span class="count"></span></summary>
+    <div id="orders"><p class="muted">None yet. An order appears here once you check it.</p></div>
+  </details>
+
+  <details id="todos" class="panel when-empty">
+    <summary>To do<span class="count"></span></summary>
+    <ul class="plain" id="today"></ul>
+    <details class="more"><summary>Done</summary><ul class="plain" id="handled"></ul></details>
+  </details>
+
+  <details class="panel" id="file-box">
+    <summary>Save or load a file</summary>
+    <p class="small">What you enter opens only in this browser. Download the file to keep a copy of your stores and orders, or to load them on another device.</p>
+    <div class="btnrow"><button type="button" class="secondary" id="export">Download my file</button></div>
+    <label for="import-file">Load a file</label>
+    <input type="file" id="import-file" accept=".json,application/json">
+    <div id="file-out" aria-live="polite"></div>
+  </details>
+  <details class="panel" id="batch-box">
+    <summary>Several orders at once</summary>
+    <p class="small">Open several email files, or paste several emails with a line of three dashes (<code>---</code>) between them. Up to 20.</p>
+    <label for="batch-files">Email files (.eml, .txt)</label>
+    <input type="file" id="batch-files" multiple accept=".eml,.txt,message/rfc822,text/plain">
+    <label for="batch-text">Or paste several emails</label>
+    <textarea id="batch-text"></textarea>
+    <label class="tick" for="batch-remind"><input type="checkbox" id="batch-remind"> Remind me for these orders</label>
+    <div class="btnrow"><button type="button" id="batch-go">Check all</button></div>
+    <div id="batch-out" aria-live="polite"></div>
+  </details>
+  <details class="panel limits">
+    <summary>How sure is a date?</summary>
+    <p>Every date says so in words. <em>Deadline from the policy text</em> or <em>from the rules you entered</em>: the rule leaves one reading.
+      <em>Conservative reminder</em>: the rule can be read more than one way and the earliest day is shown. <em>No date yet</em>: something is missing, and the page says what.</p>
+    <p>Return By reads and reminds. You send the return to the store yourself.</p>
+  </details>
+</main>
+<script src="/assets/route.js"></script>
+<script src="/assets/app.js"></script>
+<script src="/assets/examples.js"></script>
+<script src="/returnby/returnby.js"></script>
+</body>
+</html>

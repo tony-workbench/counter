@@ -1,0 +1,31 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "hedge trimming",
+    "part": 2,
+    "quantity": 6,
+    "quote": "6 hedges that need cutting back"
+   },
+   {
+    "item": "gutter clearing",
+    "part": 3,
+    "quantity": 2,
+    "quote": "2 gutters cleaned out"
+   },
+   {
+    "item": "lawn mowing",
+    "part": 3,
+    "quantity": 3,
+    "quote": "3 lawns that need the grass cut"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   4
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

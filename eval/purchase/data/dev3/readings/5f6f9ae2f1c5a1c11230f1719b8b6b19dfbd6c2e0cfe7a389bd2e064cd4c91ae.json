@@ -1,0 +1,26 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "reply": {
+  "lines": [
+   {
+    "item": "oven clean",
+    "part": 2,
+    "quantity": 2,
+    "quote": "2 ovens scrubbed out"
+   },
+   {
+    "item": "carpet shampoo",
+    "part": 3,
+    "quantity": 1,
+    "quote": "1 room s carpet deep washed"
+   }
+  ],
+  "not_on_list": [],
+  "not_requests": [
+   1,
+   4,
+   5
+  ]
+ },
+ "task": "quotedesk_request_lines"
+}

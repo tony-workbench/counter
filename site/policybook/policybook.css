@@ -1,0 +1,41 @@
+/* What only Store Policy Book's page draws. Everything else is /assets/app.css. */
+/* the book: one question, the answer, then everything behind it */
+.book .lead { font-size: var(--t4); }
+.book > form.panel { padding: var(--s-4); }
+.acts { margin-top: var(--s-4); }
+#diff-body, #stores-box + .row { margin-top: var(--s-4); }
+.hint { margin: var(--s-1) 0 0; }
+.pair, .ask4 { display: grid; gap: var(--s-1) var(--s-4); grid-template-columns: minmax(0, 1fr); }
+.pair > *, .ask4 > * { min-width: 0; }
+#add-form textarea { min-height: 200px; }
+.fields { display: grid; gap: var(--s-3); margin: var(--s-3) 0; }
+.fields > * { margin: 0; min-width: 0; }
+.field-head { display: flex; justify-content: space-between; gap: var(--s-2); align-items: center; }
+.field-head h3 { margin: 0; color: var(--muted); font-size: var(--t2); }
+.difft td { width: 39%; }
+.difft th { white-space: normal; }
+.plain.panel { padding: var(--s-1) var(--s-4); }
+.plain.panel li:last-child { border-bottom: 0; }
+.gap { display: flex; justify-content: space-between; align-items: center; gap: var(--s-2); }
+.editor { grid-column: 1 / -1; border-color: var(--edge); }
+.editor .parts { padding-bottom: var(--s-2); align-items: end; }
+.tick { display: flex; align-items: center; gap: var(--s-2); min-height: 44px; }
+.tick label { margin: 0; }
+.tick input { width: 20px; height: 20px; }
+.result h2 { margin: 0; font-size: var(--t3); color: var(--muted); }
+.headline { font-size: var(--t6); font-weight: 750; line-height: 1.2; letter-spacing: -.01em; margin: var(--s-2) 0 var(--s-3); }
+.ver { display: flex; flex-wrap: wrap; gap: var(--s-2); justify-content: space-between; align-items: center; }
+.ver[aria-current=true] { border-color: var(--edge); }
+@media (min-width: 700px) {
+  .pair { grid-template-columns: 1fr 1fr; }
+  .ask4 { grid-template-columns: 2fr 1.3fr 1fr 1.4fr; }
+  .fields { grid-template-columns: 1fr 1fr; }
+  .gap { border-bottom: 1px solid var(--line); padding-bottom: var(--s-2); }
+}
+@media (max-width: 640px) {
+  .difft thead { display: none; }
+  .difft, .difft tbody, .difft tr, .difft th, .difft td { display: block; width: auto; }
+  .difft tr { border-bottom: 1px solid var(--line); padding: var(--s-2) 0; }
+  .difft th, .difft td { border: 0; padding: var(--s-1) 0; }
+  .difft td::before { content: attr(data-when); display: block; color: var(--muted); font-size: var(--t1); }
+}
